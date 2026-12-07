@@ -1,0 +1,19 @@
+{
+  "schema": "mp-boundary-trajectories-v1",
+  "certificates": [
+    {
+      "prefix": 103,
+      "suffix_bits": 0,
+      "suffix": 0,
+      "attractor": "A2",
+      "trajectory": [103, 108, 54, 27, 31, 36, 18, 9, 11, 14, 7]
+    },
+    {
+      "prefix": 117,
+      "suffix_bits": 0,
+      "suffix": 0,
+      "attractor": "A2",
+      "trajectory": [117, 122, 61, 66, 33, 35, 38, 19, 22, 11, 14, 7]
+    }
+  ]
+}

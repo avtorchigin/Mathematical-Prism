@@ -1,0 +1,23 @@
+name: Alternative method or verification
+description: Propose a mathematical approach, algorithm, or verification method.
+title: "Method: "
+body:
+  - type: textarea
+    id: method
+    attributes:
+      label: Method and problem addressed
+      description: Describe assumptions, steps, and scope.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence, validation, and limitations
+      description: Include proof or reproducible tests as appropriate; distinguish established claims from expectations.
+    validations:
+      required: true
+  - type: textarea
+    id: attribution
+    attributes:
+      label: Contributions and relevant AI assistance
+      description: Acknowledge contributors and disclose relevant AI assistance or autonomous-system provenance, if applicable.

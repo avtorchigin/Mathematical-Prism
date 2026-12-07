@@ -1,0 +1,78 @@
+\begin{figure}[htbp]\centering
+\begin{tikzpicture}[>=stealth, every node/.style={font=\small}]
+\node (a1) at (0,0) {$1$}; \node (a2) at (1.7,0) {$2$};
+\draw[->,bend left=25] (a1) to (a2); \draw[->,bend left=25] (a2) to (a1);
+\node (b1) at (4,0) {$5$}; \node (b2) at (5.7,0) {$7$}; \node (b3) at (7.4,0) {$10$};
+\draw[->] (b1) -- (b2); \draw[->] (b2) -- (b3);
+\draw[->,bend left=35] (b3) to (b1);
+\end{tikzpicture}
+\caption{The two known cycles. A representative verified trajectory is $103\to108\to54\to27\to31\to36\to18\to9\to11\to14\to7$.}\label{fig:cycles}
+\end{figure}
+
+\begin{figure}[htbp]\centering
+\begin{tikzpicture}
+\begin{axis}[width=0.9\textwidth,height=6cm,grid=major,title={Recorded dyadic basin proportions (EXP-004)},xlabel={$k$ for $N=2^k$},ylabel={Proportion (percent)},legend style={font=\small},ymin=0,ymax=100,]
+\addplot+[mark=*,mark size=1pt] coordinates {(0,100) (1,100) (2,75) (3,50) (4,37.5) (5,25) (6,25) (7,21.09375) (8,20.3125) (9,19.53125) (10,18.9453125) (11,18.359375) (12,18.75) (13,18.7744140625) (14,18.6340332031) (15,18.5974121094) (16,18.5943603516) (17,18.5417175293) (18,18.5661315918) (19,18.5911178589) (20,18.598651886) (21,18.6100006104) (22,18.6121225357) (23,18.6173200607) (24,18.6178922653) (25,18.6234325171) (26,18.6220988631) (27,18.6231091619)};
+\addlegendentry{A1}
+\addplot+[mark=*,mark size=1pt] coordinates {(0,0) (1,0) (2,25) (3,50) (4,62.5) (5,75) (6,75) (7,78.90625) (8,79.6875) (9,80.46875) (10,81.0546875) (11,81.640625) (12,81.25) (13,81.2255859375) (14,81.3659667969) (15,81.4025878906) (16,81.4056396484) (17,81.4582824707) (18,81.4338684082) (19,81.4088821411) (20,81.401348114) (21,81.3899993896) (22,81.3878774643) (23,81.3826799393) (24,81.3821077347) (25,81.3765674829) (26,81.3779011369) (27,81.3768908381)};
+\addlegendentry{A2}
+\end{axis}\end{tikzpicture}
+\caption{Recorded dyadic basin proportions (EXP-004) Lines connect recorded data points only.}
+\label{fig:density}
+\end{figure}
+
+\begin{figure}[htbp]\centering
+\begin{tikzpicture}
+\begin{axis}[width=0.9\textwidth,height=6cm,grid=major,title={Recorded scale profiles (EXP-005)},xlabel={$x=N/2^k$},ylabel={A1 proportion (percent)},legend style={font=\small},xmin=1,xmax=2,ymin=0,ymax=40,]
+\addplot+[mark=*,mark size=1pt] coordinates {(1,18.598651886) (1.0625,17.5046135398) (1.125,16.9286939833) (1.1875,17.0647872122) (1.25,17.9309082031) (1.3125,21.1160568964) (1.375,23.428067294) (1.4375,24.546482252) (1.5,24.3497212728) (1.5625,23.4060058594) (1.625,22.5855313815) (1.6875,21.7490302192) (1.75,20.9722791399) (1.8125,20.2490971006) (1.875,19.6293640137) (1.9375,18.9961587229)};
+\addlegendentry{$k=20$}
+\addplot+[mark=*,mark size=1pt] coordinates {(1,18.6100006104) (1.0625,17.5152946921) (1.125,16.9415367974) (1.1875,17.0736614027) (1.25,17.932434082) (1.3125,21.1213974726) (1.375,23.4346563166) (1.4375,24.5604473612) (1.5,24.3590672811) (1.5625,23.4140319824) (1.625,22.5930727445) (1.6875,21.7562922725) (1.75,20.9792818342) (1.8125,20.2558583227) (1.875,19.6351877848) (1.9375,19.0017946305)};
+\addlegendentry{$k=21$}
+\addplot+[mark=*,mark size=1pt] coordinates {(1,18.6121225357) (1.0625,17.5172917983) (1.125,16.9441858927) (1.1875,17.0752475136) (1.25,17.9390907288) (1.3125,21.131442842) (1.375,23.4409679066) (1.4375,24.5652903681) (1.5,24.3675549825) (1.5625,23.4211578369) (1.625,22.6001152625) (1.6875,21.7630739565) (1.75,20.9858213152) (1.8125,20.2621723044) (1.875,19.6420923869) (1.9375,19.0084765034)};
+\addlegendentry{$k=22$}
+\end{axis}\end{tikzpicture}
+\caption{Recorded scale profiles (EXP-005) Lines connect recorded data points only.}
+\label{fig:scale}
+\end{figure}
+
+\begin{figure}[htbp]\centering
+\begin{tikzpicture}
+\begin{axis}[width=0.9\textwidth,height=6cm,grid=major,title={Sampled prefix-pair agreement (EXP-007)},xlabel={$k$},ylabel={Matching sampled pairs (percent)},legend style={font=\small},ymin=0,ymax=100,]
+\addplot+[mark=*,mark size=1pt] coordinates {(12,100) (13,100) (14,100) (15,100) (16,100) (17,100) (18,100) (19,100) (20,100) (21,100) (22,100) (23,100)};
+\addlegendentry{Matches}
+\end{axis}\end{tikzpicture}
+\caption{Sampled prefix-pair agreement (EXP-007) Lines connect recorded data points only.}
+\label{fig:symmetry}
+\end{figure}
+
+\begin{figure}[htbp]\centering
+\begin{tikzpicture}
+\begin{axis}[width=0.9\textwidth,height=6cm,grid=major,title={Finite-test cylinder weight (EXP-012)},xlabel={Prefix length},ylabel={Accepted cylinder weight (percent)},legend style={font=\small},ymin=0,ymax=100,]
+\addplot+[mark=*,mark size=1pt] coordinates {(7,45.3125) (8,47.65625) (9,49.609375) (10,51.7578125) (11,53.41796875) (12,55.517578125) (13,57.12890625) (14,58.8012695312) (15,60.1501464844) (16,61.4898681641)};
+\addlegendentry{Finite test}
+\end{axis}\end{tikzpicture}
+\caption{Finite-test cylinder weight (EXP-012) Lines connect recorded data points only.}
+\label{fig:coverage}
+\end{figure}
+
+\begin{figure}[htbp]\centering
+\begin{tikzpicture}[>=stealth, every node/.style={font=\small}]
+\node[draw,rounded corners] (a) at (0,0) {MP-005};
+\node[draw,rounded corners] (b) at (3,0) {MP-003};
+\node[draw,rounded corners] (c) at (6,0) {MP-002};
+\draw[->,thick] (a) -- (b); \draw[->,thick] (b) -- (c);
+\end{tikzpicture}
+\caption{Proven implications; none of the five conjectures is thereby proved.}\label{fig:implications}
+\end{figure}
+
+\begin{figure}[htbp]\centering
+\begin{tikzpicture}[>=stealth, every node/.style={font=\small,align=center}]
+\node[draw,rounded corners] (g) at (0,0) {Boundary hypotheses\\for all required $m$};
+\node[draw,rounded corners] (e) at (-3,-1.7) {Even interior suffix\\reduce $m$};
+\node[draw,rounded corners] (o) at (3,-1.7) {Odd interior suffix\\increase $r$, no carry};
+\node[draw,rounded corners] (b) at (0,-3.4) {Basin invariance\\and induction};
+\draw[->] (g) -- (e); \draw[->] (g) -- (o);
+\draw[->] (e) -- (b); \draw[->] (o) -- (b);
+\end{tikzpicture}
+\caption{Finite boundary-reduction proof scheme.}\label{fig:boundary}
+\end{figure}

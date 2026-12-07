@@ -1,0 +1,23 @@
+name: New conjecture
+description: Propose a precisely stated, open mathematical conjecture.
+title: "Conjecture: "
+body:
+  - type: textarea
+    id: statement
+    attributes:
+      label: Definitions and conjecture
+      description: State the full conjecture, domain, assumptions, and quantifiers.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence, related work, and limitations
+      description: Distinguish finite evidence from proof and identify sources and possible counterexamples.
+    validations:
+      required: true
+  - type: textarea
+    id: attribution
+    attributes:
+      label: Contributions and relevant AI assistance
+      description: Acknowledge contributors and disclose relevant AI assistance or autonomous-system provenance, if applicable.

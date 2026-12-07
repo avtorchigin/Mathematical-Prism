@@ -1,0 +1,25 @@
+{
+    "hypothesis_id": "MP-001",
+    "experiment_id": "EXP-001",
+    "tested_numbers": 100000,
+    "elapsed_seconds": 0.12541950400918722,
+    "cycles": [
+        {
+            "cycle": [
+                1,
+                2
+            ],
+            "count": 23828,
+            "percentage": 23.828
+        },
+        {
+            "cycle": [
+                5,
+                7,
+                10
+            ],
+            "count": 76172,
+            "percentage": 76.172
+        }
+    ]
+}

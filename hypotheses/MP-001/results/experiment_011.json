@@ -1,0 +1,1635 @@
+{
+    "hypothesis_id": "MP-004",
+    "experiment_id": "EXP-011",
+    "max_suffix_bits": 64,
+    "summary": {
+        "A1": [],
+        "A2": [
+            65,
+            66,
+            67,
+            68,
+            69,
+            99,
+            100,
+            102,
+            105,
+            106,
+            107,
+            108,
+            109,
+            110,
+            111,
+            112,
+            113,
+            114,
+            115,
+            116,
+            119,
+            120,
+            121,
+            122,
+            123
+        ],
+        "SPECIAL": [
+            64,
+            98,
+            104,
+            118
+        ],
+        "MIXED": [
+            70,
+            71,
+            72,
+            73,
+            74,
+            75,
+            76,
+            77,
+            78,
+            79,
+            80,
+            81,
+            82,
+            83,
+            84,
+            85,
+            86,
+            87,
+            88,
+            89,
+            90,
+            91,
+            92,
+            93,
+            94,
+            95,
+            96,
+            97,
+            101,
+            103,
+            117,
+            124,
+            125,
+            126,
+            127
+        ]
+    },
+    "results": [
+        {
+            "prefix": 64,
+            "binary": "1000000",
+            "popcount": 1,
+            "rule": "SPECIAL",
+            "checked": 2208,
+            "rejected_rules": {
+                "A2": {
+                    "suffix_bits": 0,
+                    "suffix": 0,
+                    "number": 64,
+                    "actual": 1
+                },
+                "A1": {
+                    "suffix_bits": 1,
+                    "suffix": 1,
+                    "number": 129,
+                    "actual": 2
+                }
+            }
+        },
+        {
+            "prefix": 65,
+            "binary": "1000001",
+            "popcount": 2,
+            "rule": "A2",
+            "checked": 2270,
+            "rejected_rules": {
+                "A1": {
+                    "suffix_bits": 0,
+                    "suffix": 0,
+                    "number": 65,
+                    "actual": 2
+                },
+                "SPECIAL": {
+                    "suffix_bits": 0,
+                    "suffix": 0,
+                    "number": 65,
+                    "actual": 2
+                }
+            }
+        },
+        {
+            "prefix": 66,
+            "binary": "1000010",
+            "popcount": 2,
+            "rule": "A2",
+            "checked": 2270,
+            "rejected_rules": {
+                "A1": {
+                    "suffix_bits": 0,
+                    "suffix": 0,
+                    "number": 66,
+                    "actual": 2
+                },
+                "SPECIAL": {
+                    "suffix_bits": 0,
+                    "suffix": 0,
+                    "number": 66,
+                    "actual": 2
+                }
+            }
+        },
+        {
+            "prefix": 67,
+            "binary": "1000011",
+            "popcount": 3,
+            "rule": "A2",
+            "checked": 2332,
+            "rejected_rules": {
+                "A1": {
+                    "suffix_bits": 0,
+                    "suffix": 0,
+                    "number": 67,
+                    "actual": 2
+                },
+                "SPECIAL": {
+                    "suffix_bits": 0,
+                    "suffix": 0,
+                    "number": 67,
+                    "actual": 2
+                }
+            }
+        },
+        {
+            "prefix": 68,
+            "binary": "1000100",
+            "popcount": 2,
+            "rule": "A2",
+            "checked": 2270,
+            "rejected_rules": {
+                "A1": {
+                    "suffix_bits": 0,
+                    "suffix": 0,
+                    "number": 68,
+                    "actual": 2
+                },
+                "SPECIAL": {
+                    "suffix_bits": 0,
+                    "suffix": 0,
+                    "number": 68,
+                    "actual": 2
+                }
+            }
+        },
+        {
+            "prefix": 69,
+            "binary": "1000101",
+            "popcount": 3,
+            "rule": "A2",
+            "checked": 2332,
+            "rejected_rules": {
+                "A1": {
+                    "suffix_bits": 0,
+                    "suffix": 0,
+                    "number": 69,
+                    "actual": 2
+                },
+                "SPECIAL": {
+                    "suffix_bits": 0,
+                    "suffix": 0,
+                    "number": 69,
+                    "actual": 2
+                }
+            }
+        },
+        {
+            "prefix": 70,
+            "binary": "1000110",
+            "popcount": 3,
+            "rule": "MIXED",
+            "checked": 14,
+            "rejected_rules": {
+                "A1": {
+                    "suffix_bits": 0,
+                    "suffix": 0,
+                    "number": 70,
+                    "actual": 2
+                },
+                "SPECIAL": {
+                    "suffix_bits": 0,
+                    "suffix": 0,
+                    "number": 70,
+                    "actual": 2
+                },
+                "A2": {
+                    "suffix_bits": 3,
+                    "suffix": 7,
+                    "number": 567,
+                    "actual": 1
+                }
+            }
+        },
+        {
+            "prefix": 71,
+            "binary": "1000111",
+            "popcount": 4,
+            "rule": "MIXED",
+            "checked": 13,
+            "rejected_rules": {
+                "A1": {
+                    "suffix_bits": 0,
+                    "suffix": 0,
+                    "number": 71,
+                    "actual": 2
+                },
+                "SPECIAL": {
+                    "suffix_bits": 0,
+                    "suffix": 0,
+                    "number": 71,
+                    "actual": 2
+                },
+                "A2": {
+                    "suffix_bits": 3,
+                    "suffix": 5,
+                    "number": 573,
+                    "actual": 1
+                }
+            }
+        },
+        {
+            "prefix": 72,
+            "binary": "1001000",
+            "popcount": 2,
+            "rule": "MIXED",
+            "checked": 9,
+            "rejected_rules": {
+                "A1": {
+                    "suffix_bits": 0,
+                    "suffix": 0,
+                    "number": 72,
+                    "actual": 2
+                },
+                "SPECIAL": {
+                    "suffix_bits": 0,
+                    "suffix": 0,
+                    "number": 72,
+                    "actual": 2
+                },
+                "A2": {
+                    "suffix_bits": 3,
+                    "suffix": 3,
+                    "number": 579,
+                    "actual": 1
+                }
+            }
+        },
+        {
+            "prefix": 73,
+            "binary": "1001001",
+            "popcount": 3,
+            "rule": "MIXED",
+            "checked": 3,
+            "rejected_rules": {
+                "A1": {
+                    "suffix_bits": 0,
+                    "suffix": 0,
+                    "number": 73,
+                    "actual": 2
+                },
+                "SPECIAL": {
+                    "suffix_bits": 0,
+                    "suffix": 0,
+                    "number": 73,
+                    "actual": 2
+                },
+                "A2": {
+                    "suffix_bits": 1,
+                    "suffix": 1,
+                    "number": 147,
+                    "actual": 1
+                }
+            }
+        },
+        {
+            "prefix": 74,
+            "binary": "1001010",
+            "popcount": 3,
+            "rule": "MIXED",
+            "checked": 20,
+            "rejected_rules": {
+                "A1": {
+                    "suffix_bits": 0,
+                    "suffix": 0,
+                    "number": 74,
+                    "actual": 2
+                },
+                "SPECIAL": {
+                    "suffix_bits": 0,
+                    "suffix": 0,
+                    "number": 74,
+                    "actual": 2
+                },
+                "A2": {
+                    "suffix_bits": 4,
+                    "suffix": 13,
+                    "number": 1197,
+                    "actual": 1
+                }
+            }
+        },
+        {
+            "prefix": 75,
+            "binary": "1001011",
+            "popcount": 4,
+            "rule": "MIXED",
+            "checked": 3,
+            "rejected_rules": {
+                "A1": {
+                    "suffix_bits": 0,
+                    "suffix": 0,
+                    "number": 75,
+                    "actual": 2
+                },
+                "SPECIAL": {
+                    "suffix_bits": 0,
+                    "suffix": 0,
+                    "number": 75,
+                    "actual": 2
+                },
+                "A2": {
+                    "suffix_bits": 1,
+                    "suffix": 1,
+                    "number": 151,
+                    "actual": 1
+                }
+            }
+        },
+        {
+            "prefix": 76,
+            "binary": "1001100",
+            "popcount": 3,
+            "rule": "MIXED",
+            "checked": 7,
+            "rejected_rules": {
+                "A1": {
+                    "suffix_bits": 0,
+                    "suffix": 0,
+                    "number": 76,
+                    "actual": 2
+                },
+                "SPECIAL": {
+                    "suffix_bits": 0,
+                    "suffix": 0,
+                    "number": 76,
+                    "actual": 2
+                },
+                "A2": {
+                    "suffix_bits": 2,
+                    "suffix": 3,
+                    "number": 307,
+                    "actual": 1
+                }
+            }
+        },
+        {
+            "prefix": 77,
+            "binary": "1001101",
+            "popcount": 4,
+            "rule": "MIXED",
+            "checked": 13,
+            "rejected_rules": {
+                "A1": {
+                    "suffix_bits": 0,
+                    "suffix": 0,
+                    "number": 77,
+                    "actual": 2
+                },
+                "SPECIAL": {
+                    "suffix_bits": 0,
+                    "suffix": 0,
+                    "number": 77,
+                    "actual": 2
+                },
+                "A2": {
+                    "suffix_bits": 3,
+                    "suffix": 5,
+                    "number": 621,
+                    "actual": 1
+                }
+            }
+        },
+        {
+            "prefix": 78,
+            "binary": "1001110",
+            "popcount": 4,
+            "rule": "MIXED",
+            "checked": 5,
+            "rejected_rules": {
+                "A2": {
+                    "suffix_bits": 0,
+                    "suffix": 0,
+                    "number": 78,
+                    "actual": 1
+                },
+                "A1": {
+                    "suffix_bits": 1,
+                    "suffix": 1,
+                    "number": 157,
+                    "actual": 2
+                },
+                "SPECIAL": {
+                    "suffix_bits": 2,
+                    "suffix": 1,
+                    "number": 313,
+                    "actual": 1
+                }
+            }
+        },
+        {
+            "prefix": 79,
+            "binary": "1001111",
+            "popcount": 5,
+            "rule": "MIXED",
+            "checked": 3,
+            "rejected_rules": {
+                "A1": {
+                    "suffix_bits": 0,
+                    "suffix": 0,
+                    "number": 79,
+                    "actual": 2
+                },
+                "SPECIAL": {
+                    "suffix_bits": 0,
+                    "suffix": 0,
+                    "number": 79,
+                    "actual": 2
+                },
+                "A2": {
+                    "suffix_bits": 1,
+                    "suffix": 1,
+                    "number": 159,
+                    "actual": 1
+                }
+            }
+        },
+        {
+            "prefix": 80,
+            "binary": "1010000",
+            "popcount": 2,
+            "rule": "MIXED",
+            "checked": 9,
+            "rejected_rules": {
+                "A1": {
+                    "suffix_bits": 0,
+                    "suffix": 0,
+                    "number": 80,
+                    "actual": 2
+                },
+                "SPECIAL": {
+                    "suffix_bits": 0,
+                    "suffix": 0,
+                    "number": 80,
+                    "actual": 2
+                },
+                "A2": {
+                    "suffix_bits": 3,
+                    "suffix": 3,
+                    "number": 643,
+                    "actual": 1
+                }
+            }
+        },
+        {
+            "prefix": 81,
+            "binary": "1010001",
+            "popcount": 3,
+            "rule": "MIXED",
+            "checked": 3,
+            "rejected_rules": {
+                "A1": {
+                    "suffix_bits": 0,
+                    "suffix": 0,
+                    "number": 81,
+                    "actual": 2
+                },
+                "SPECIAL": {
+                    "suffix_bits": 0,
+                    "suffix": 0,
+                    "number": 81,
+                    "actual": 2
+                },
+                "A2": {
+                    "suffix_bits": 1,
+                    "suffix": 1,
+                    "number": 163,
+                    "actual": 1
+                }
+            }
+        },
+        {
+            "prefix": 82,
+            "binary": "1010010",
+            "popcount": 3,
+            "rule": "MIXED",
+            "checked": 3,
+            "rejected_rules": {
+                "A1": {
+                    "suffix_bits": 0,
+                    "suffix": 0,
+                    "number": 82,
+                    "actual": 2
+                },
+                "SPECIAL": {
+                    "suffix_bits": 0,
+                    "suffix": 0,
+                    "number": 82,
+                    "actual": 2
+                },
+                "A2": {
+                    "suffix_bits": 1,
+                    "suffix": 1,
+                    "number": 165,
+                    "actual": 1
+                }
+            }
+        },
+        {
+            "prefix": 83,
+            "binary": "1010011",
+            "popcount": 4,
+            "rule": "MIXED",
+            "checked": 3,
+            "rejected_rules": {
+                "A1": {
+                    "suffix_bits": 0,
+                    "suffix": 0,
+                    "number": 83,
+                    "actual": 2
+                },
+                "SPECIAL": {
+                    "suffix_bits": 0,
+                    "suffix": 0,
+                    "number": 83,
+                    "actual": 2
+                },
+                "A2": {
+                    "suffix_bits": 1,
+                    "suffix": 1,
+                    "number": 167,
+                    "actual": 1
+                }
+            }
+        },
+        {
+            "prefix": 84,
+            "binary": "1010100",
+            "popcount": 3,
+            "rule": "MIXED",
+            "checked": 3,
+            "rejected_rules": {
+                "A1": {
+                    "suffix_bits": 0,
+                    "suffix": 0,
+                    "number": 84,
+                    "actual": 2
+                },
+                "SPECIAL": {
+                    "suffix_bits": 0,
+                    "suffix": 0,
+                    "number": 84,
+                    "actual": 2
+                },
+                "A2": {
+                    "suffix_bits": 1,
+                    "suffix": 1,
+                    "number": 169,
+                    "actual": 1
+                }
+            }
+        },
+        {
+            "prefix": 85,
+            "binary": "1010101",
+            "popcount": 4,
+            "rule": "MIXED",
+            "checked": 5,
+            "rejected_rules": {
+                "A2": {
+                    "suffix_bits": 0,
+                    "suffix": 0,
+                    "number": 85,
+                    "actual": 1
+                },
+                "A1": {
+                    "suffix_bits": 1,
+                    "suffix": 1,
+                    "number": 171,
+                    "actual": 2
+                },
+                "SPECIAL": {
+                    "suffix_bits": 2,
+                    "suffix": 1,
+                    "number": 341,
+                    "actual": 1
+                }
+            }
+        },
+        {
+            "prefix": 86,
+            "binary": "1010110",
+            "popcount": 4,
+            "rule": "MIXED",
+            "checked": 11,
+            "rejected_rules": {
+                "A2": {
+                    "suffix_bits": 0,
+                    "suffix": 0,
+                    "number": 86,
+                    "actual": 1
+                },
+                "SPECIAL": {
+                    "suffix_bits": 1,
+                    "suffix": 1,
+                    "number": 173,
+                    "actual": 1
+                },
+                "A1": {
+                    "suffix_bits": 3,
+                    "suffix": 3,
+                    "number": 691,
+                    "actual": 2
+                }
+            }
+        },
+        {
+            "prefix": 87,
+            "binary": "1010111",
+            "popcount": 5,
+            "rule": "MIXED",
+            "checked": 3,
+            "rejected_rules": {
+                "A1": {
+                    "suffix_bits": 0,
+                    "suffix": 0,
+                    "number": 87,
+                    "actual": 2
+                },
+                "SPECIAL": {
+                    "suffix_bits": 0,
+                    "suffix": 0,
+                    "number": 87,
+                    "actual": 2
+                },
+                "A2": {
+                    "suffix_bits": 1,
+                    "suffix": 1,
+                    "number": 175,
+                    "actual": 1
+                }
+            }
+        },
+        {
+            "prefix": 88,
+            "binary": "1011000",
+            "popcount": 3,
+            "rule": "MIXED",
+            "checked": 3,
+            "rejected_rules": {
+                "A1": {
+                    "suffix_bits": 0,
+                    "suffix": 0,
+                    "number": 88,
+                    "actual": 2
+                },
+                "SPECIAL": {
+                    "suffix_bits": 0,
+                    "suffix": 0,
+                    "number": 88,
+                    "actual": 2
+                },
+                "A2": {
+                    "suffix_bits": 1,
+                    "suffix": 1,
+                    "number": 177,
+                    "actual": 1
+                }
+            }
+        },
+        {
+            "prefix": 89,
+            "binary": "1011001",
+            "popcount": 4,
+            "rule": "MIXED",
+            "checked": 5,
+            "rejected_rules": {
+                "A2": {
+                    "suffix_bits": 0,
+                    "suffix": 0,
+                    "number": 89,
+                    "actual": 1
+                },
+                "A1": {
+                    "suffix_bits": 1,
+                    "suffix": 1,
+                    "number": 179,
+                    "actual": 2
+                },
+                "SPECIAL": {
+                    "suffix_bits": 2,
+                    "suffix": 1,
+                    "number": 357,
+                    "actual": 1
+                }
+            }
+        },
+        {
+            "prefix": 90,
+            "binary": "1011010",
+            "popcount": 4,
+            "rule": "MIXED",
+            "checked": 5,
+            "rejected_rules": {
+                "A2": {
+                    "suffix_bits": 0,
+                    "suffix": 0,
+                    "number": 90,
+                    "actual": 1
+                },
+                "SPECIAL": {
+                    "suffix_bits": 1,
+                    "suffix": 1,
+                    "number": 181,
+                    "actual": 1
+                },
+                "A1": {
+                    "suffix_bits": 2,
+                    "suffix": 1,
+                    "number": 361,
+                    "actual": 2
+                }
+            }
+        },
+        {
+            "prefix": 91,
+            "binary": "1011011",
+            "popcount": 5,
+            "rule": "MIXED",
+            "checked": 7,
+            "rejected_rules": {
+                "A1": {
+                    "suffix_bits": 0,
+                    "suffix": 0,
+                    "number": 91,
+                    "actual": 2
+                },
+                "SPECIAL": {
+                    "suffix_bits": 0,
+                    "suffix": 0,
+                    "number": 91,
+                    "actual": 2
+                },
+                "A2": {
+                    "suffix_bits": 2,
+                    "suffix": 3,
+                    "number": 367,
+                    "actual": 1
+                }
+            }
+        },
+        {
+            "prefix": 92,
+            "binary": "1011100",
+            "popcount": 4,
+            "rule": "MIXED",
+            "checked": 5,
+            "rejected_rules": {
+                "A1": {
+                    "suffix_bits": 0,
+                    "suffix": 0,
+                    "number": 92,
+                    "actual": 2
+                },
+                "SPECIAL": {
+                    "suffix_bits": 0,
+                    "suffix": 0,
+                    "number": 92,
+                    "actual": 2
+                },
+                "A2": {
+                    "suffix_bits": 2,
+                    "suffix": 1,
+                    "number": 369,
+                    "actual": 1
+                }
+            }
+        },
+        {
+            "prefix": 93,
+            "binary": "1011101",
+            "popcount": 5,
+            "rule": "MIXED",
+            "checked": 7,
+            "rejected_rules": {
+                "A2": {
+                    "suffix_bits": 0,
+                    "suffix": 0,
+                    "number": 93,
+                    "actual": 1
+                },
+                "SPECIAL": {
+                    "suffix_bits": 1,
+                    "suffix": 1,
+                    "number": 187,
+                    "actual": 1
+                },
+                "A1": {
+                    "suffix_bits": 2,
+                    "suffix": 3,
+                    "number": 375,
+                    "actual": 2
+                }
+            }
+        },
+        {
+            "prefix": 94,
+            "binary": "1011110",
+            "popcount": 5,
+            "rule": "MIXED",
+            "checked": 7,
+            "rejected_rules": {
+                "A2": {
+                    "suffix_bits": 0,
+                    "suffix": 0,
+                    "number": 94,
+                    "actual": 1
+                },
+                "A1": {
+                    "suffix_bits": 1,
+                    "suffix": 1,
+                    "number": 189,
+                    "actual": 2
+                },
+                "SPECIAL": {
+                    "suffix_bits": 2,
+                    "suffix": 3,
+                    "number": 379,
+                    "actual": 1
+                }
+            }
+        },
+        {
+            "prefix": 95,
+            "binary": "1011111",
+            "popcount": 6,
+            "rule": "MIXED",
+            "checked": 30,
+            "rejected_rules": {
+                "A1": {
+                    "suffix_bits": 0,
+                    "suffix": 0,
+                    "number": 95,
+                    "actual": 2
+                },
+                "SPECIAL": {
+                    "suffix_bits": 0,
+                    "suffix": 0,
+                    "number": 95,
+                    "actual": 2
+                },
+                "A2": {
+                    "suffix_bits": 5,
+                    "suffix": 23,
+                    "number": 3063,
+                    "actual": 1
+                }
+            }
+        },
+        {
+            "prefix": 96,
+            "binary": "1100000",
+            "popcount": 2,
+            "rule": "MIXED",
+            "checked": 3,
+            "rejected_rules": {
+                "A1": {
+                    "suffix_bits": 0,
+                    "suffix": 0,
+                    "number": 96,
+                    "actual": 2
+                },
+                "SPECIAL": {
+                    "suffix_bits": 0,
+                    "suffix": 0,
+                    "number": 96,
+                    "actual": 2
+                },
+                "A2": {
+                    "suffix_bits": 1,
+                    "suffix": 1,
+                    "number": 193,
+                    "actual": 1
+                }
+            }
+        },
+        {
+            "prefix": 97,
+            "binary": "1100001",
+            "popcount": 3,
+            "rule": "MIXED",
+            "checked": 10,
+            "rejected_rules": {
+                "A1": {
+                    "suffix_bits": 0,
+                    "suffix": 0,
+                    "number": 97,
+                    "actual": 2
+                },
+                "SPECIAL": {
+                    "suffix_bits": 0,
+                    "suffix": 0,
+                    "number": 97,
+                    "actual": 2
+                },
+                "A2": {
+                    "suffix_bits": 3,
+                    "suffix": 3,
+                    "number": 779,
+                    "actual": 1
+                }
+            }
+        },
+        {
+            "prefix": 98,
+            "binary": "1100010",
+            "popcount": 3,
+            "rule": "SPECIAL",
+            "checked": 2332,
+            "rejected_rules": {
+                "A2": {
+                    "suffix_bits": 0,
+                    "suffix": 0,
+                    "number": 98,
+                    "actual": 1
+                },
+                "A1": {
+                    "suffix_bits": 1,
+                    "suffix": 1,
+                    "number": 197,
+                    "actual": 2
+                }
+            }
+        },
+        {
+            "prefix": 99,
+            "binary": "1100011",
+            "popcount": 4,
+            "rule": "A2",
+            "checked": 2394,
+            "rejected_rules": {
+                "A1": {
+                    "suffix_bits": 0,
+                    "suffix": 0,
+                    "number": 99,
+                    "actual": 2
+                },
+                "SPECIAL": {
+                    "suffix_bits": 0,
+                    "suffix": 0,
+                    "number": 99,
+                    "actual": 2
+                }
+            }
+        },
+        {
+            "prefix": 100,
+            "binary": "1100100",
+            "popcount": 3,
+            "rule": "A2",
+            "checked": 2332,
+            "rejected_rules": {
+                "A1": {
+                    "suffix_bits": 0,
+                    "suffix": 0,
+                    "number": 100,
+                    "actual": 2
+                },
+                "SPECIAL": {
+                    "suffix_bits": 0,
+                    "suffix": 0,
+                    "number": 100,
+                    "actual": 2
+                }
+            }
+        },
+        {
+            "prefix": 101,
+            "binary": "1100101",
+            "popcount": 4,
+            "rule": "MIXED",
+            "checked": 3,
+            "rejected_rules": {
+                "A1": {
+                    "suffix_bits": 0,
+                    "suffix": 0,
+                    "number": 101,
+                    "actual": 2
+                },
+                "SPECIAL": {
+                    "suffix_bits": 0,
+                    "suffix": 0,
+                    "number": 101,
+                    "actual": 2
+                },
+                "A2": {
+                    "suffix_bits": 1,
+                    "suffix": 1,
+                    "number": 203,
+                    "actual": 1
+                }
+            }
+        },
+        {
+            "prefix": 102,
+            "binary": "1100110",
+            "popcount": 4,
+            "rule": "A2",
+            "checked": 2394,
+            "rejected_rules": {
+                "A1": {
+                    "suffix_bits": 0,
+                    "suffix": 0,
+                    "number": 102,
+                    "actual": 2
+                },
+                "SPECIAL": {
+                    "suffix_bits": 0,
+                    "suffix": 0,
+                    "number": 102,
+                    "actual": 2
+                }
+            }
+        },
+        {
+            "prefix": 103,
+            "binary": "1100111",
+            "popcount": 5,
+            "rule": "MIXED",
+            "checked": 19,
+            "rejected_rules": {
+                "A1": {
+                    "suffix_bits": 0,
+                    "suffix": 0,
+                    "number": 103,
+                    "actual": 2
+                },
+                "SPECIAL": {
+                    "suffix_bits": 0,
+                    "suffix": 0,
+                    "number": 103,
+                    "actual": 2
+                },
+                "A2": {
+                    "suffix_bits": 4,
+                    "suffix": 9,
+                    "number": 1657,
+                    "actual": 1
+                }
+            }
+        },
+        {
+            "prefix": 104,
+            "binary": "1101000",
+            "popcount": 3,
+            "rule": "SPECIAL",
+            "checked": 2332,
+            "rejected_rules": {
+                "A2": {
+                    "suffix_bits": 0,
+                    "suffix": 0,
+                    "number": 104,
+                    "actual": 1
+                },
+                "A1": {
+                    "suffix_bits": 1,
+                    "suffix": 1,
+                    "number": 209,
+                    "actual": 2
+                }
+            }
+        },
+        {
+            "prefix": 105,
+            "binary": "1101001",
+            "popcount": 4,
+            "rule": "A2",
+            "checked": 2394,
+            "rejected_rules": {
+                "A1": {
+                    "suffix_bits": 0,
+                    "suffix": 0,
+                    "number": 105,
+                    "actual": 2
+                },
+                "SPECIAL": {
+                    "suffix_bits": 0,
+                    "suffix": 0,
+                    "number": 105,
+                    "actual": 2
+                }
+            }
+        },
+        {
+            "prefix": 106,
+            "binary": "1101010",
+            "popcount": 4,
+            "rule": "A2",
+            "checked": 2394,
+            "rejected_rules": {
+                "A1": {
+                    "suffix_bits": 0,
+                    "suffix": 0,
+                    "number": 106,
+                    "actual": 2
+                },
+                "SPECIAL": {
+                    "suffix_bits": 0,
+                    "suffix": 0,
+                    "number": 106,
+                    "actual": 2
+                }
+            }
+        },
+        {
+            "prefix": 107,
+            "binary": "1101011",
+            "popcount": 5,
+            "rule": "A2",
+            "checked": 2455,
+            "rejected_rules": {
+                "A1": {
+                    "suffix_bits": 0,
+                    "suffix": 0,
+                    "number": 107,
+                    "actual": 2
+                },
+                "SPECIAL": {
+                    "suffix_bits": 0,
+                    "suffix": 0,
+                    "number": 107,
+                    "actual": 2
+                }
+            }
+        },
+        {
+            "prefix": 108,
+            "binary": "1101100",
+            "popcount": 4,
+            "rule": "A2",
+            "checked": 2394,
+            "rejected_rules": {
+                "A1": {
+                    "suffix_bits": 0,
+                    "suffix": 0,
+                    "number": 108,
+                    "actual": 2
+                },
+                "SPECIAL": {
+                    "suffix_bits": 0,
+                    "suffix": 0,
+                    "number": 108,
+                    "actual": 2
+                }
+            }
+        },
+        {
+            "prefix": 109,
+            "binary": "1101101",
+            "popcount": 5,
+            "rule": "A2",
+            "checked": 2455,
+            "rejected_rules": {
+                "A1": {
+                    "suffix_bits": 0,
+                    "suffix": 0,
+                    "number": 109,
+                    "actual": 2
+                },
+                "SPECIAL": {
+                    "suffix_bits": 0,
+                    "suffix": 0,
+                    "number": 109,
+                    "actual": 2
+                }
+            }
+        },
+        {
+            "prefix": 110,
+            "binary": "1101110",
+            "popcount": 5,
+            "rule": "A2",
+            "checked": 2455,
+            "rejected_rules": {
+                "A1": {
+                    "suffix_bits": 0,
+                    "suffix": 0,
+                    "number": 110,
+                    "actual": 2
+                },
+                "SPECIAL": {
+                    "suffix_bits": 0,
+                    "suffix": 0,
+                    "number": 110,
+                    "actual": 2
+                }
+            }
+        },
+        {
+            "prefix": 111,
+            "binary": "1101111",
+            "popcount": 6,
+            "rule": "A2",
+            "checked": 2516,
+            "rejected_rules": {
+                "A1": {
+                    "suffix_bits": 0,
+                    "suffix": 0,
+                    "number": 111,
+                    "actual": 2
+                },
+                "SPECIAL": {
+                    "suffix_bits": 0,
+                    "suffix": 0,
+                    "number": 111,
+                    "actual": 2
+                }
+            }
+        },
+        {
+            "prefix": 112,
+            "binary": "1110000",
+            "popcount": 3,
+            "rule": "A2",
+            "checked": 2332,
+            "rejected_rules": {
+                "A1": {
+                    "suffix_bits": 0,
+                    "suffix": 0,
+                    "number": 112,
+                    "actual": 2
+                },
+                "SPECIAL": {
+                    "suffix_bits": 0,
+                    "suffix": 0,
+                    "number": 112,
+                    "actual": 2
+                }
+            }
+        },
+        {
+            "prefix": 113,
+            "binary": "1110001",
+            "popcount": 4,
+            "rule": "A2",
+            "checked": 2394,
+            "rejected_rules": {
+                "A1": {
+                    "suffix_bits": 0,
+                    "suffix": 0,
+                    "number": 113,
+                    "actual": 2
+                },
+                "SPECIAL": {
+                    "suffix_bits": 0,
+                    "suffix": 0,
+                    "number": 113,
+                    "actual": 2
+                }
+            }
+        },
+        {
+            "prefix": 114,
+            "binary": "1110010",
+            "popcount": 4,
+            "rule": "A2",
+            "checked": 2394,
+            "rejected_rules": {
+                "A1": {
+                    "suffix_bits": 0,
+                    "suffix": 0,
+                    "number": 114,
+                    "actual": 2
+                },
+                "SPECIAL": {
+                    "suffix_bits": 0,
+                    "suffix": 0,
+                    "number": 114,
+                    "actual": 2
+                }
+            }
+        },
+        {
+            "prefix": 115,
+            "binary": "1110011",
+            "popcount": 5,
+            "rule": "A2",
+            "checked": 2455,
+            "rejected_rules": {
+                "A1": {
+                    "suffix_bits": 0,
+                    "suffix": 0,
+                    "number": 115,
+                    "actual": 2
+                },
+                "SPECIAL": {
+                    "suffix_bits": 0,
+                    "suffix": 0,
+                    "number": 115,
+                    "actual": 2
+                }
+            }
+        },
+        {
+            "prefix": 116,
+            "binary": "1110100",
+            "popcount": 4,
+            "rule": "A2",
+            "checked": 2394,
+            "rejected_rules": {
+                "A1": {
+                    "suffix_bits": 0,
+                    "suffix": 0,
+                    "number": 116,
+                    "actual": 2
+                },
+                "SPECIAL": {
+                    "suffix_bits": 0,
+                    "suffix": 0,
+                    "number": 116,
+                    "actual": 2
+                }
+            }
+        },
+        {
+            "prefix": 117,
+            "binary": "1110101",
+            "popcount": 5,
+            "rule": "MIXED",
+            "checked": 19,
+            "rejected_rules": {
+                "A1": {
+                    "suffix_bits": 0,
+                    "suffix": 0,
+                    "number": 117,
+                    "actual": 2
+                },
+                "SPECIAL": {
+                    "suffix_bits": 0,
+                    "suffix": 0,
+                    "number": 117,
+                    "actual": 2
+                },
+                "A2": {
+                    "suffix_bits": 4,
+                    "suffix": 9,
+                    "number": 1881,
+                    "actual": 1
+                }
+            }
+        },
+        {
+            "prefix": 118,
+            "binary": "1110110",
+            "popcount": 5,
+            "rule": "SPECIAL",
+            "checked": 2455,
+            "rejected_rules": {
+                "A2": {
+                    "suffix_bits": 0,
+                    "suffix": 0,
+                    "number": 118,
+                    "actual": 1
+                },
+                "A1": {
+                    "suffix_bits": 1,
+                    "suffix": 1,
+                    "number": 237,
+                    "actual": 2
+                }
+            }
+        },
+        {
+            "prefix": 119,
+            "binary": "1110111",
+            "popcount": 6,
+            "rule": "A2",
+            "checked": 2516,
+            "rejected_rules": {
+                "A1": {
+                    "suffix_bits": 0,
+                    "suffix": 0,
+                    "number": 119,
+                    "actual": 2
+                },
+                "SPECIAL": {
+                    "suffix_bits": 0,
+                    "suffix": 0,
+                    "number": 119,
+                    "actual": 2
+                }
+            }
+        },
+        {
+            "prefix": 120,
+            "binary": "1111000",
+            "popcount": 4,
+            "rule": "A2",
+            "checked": 2394,
+            "rejected_rules": {
+                "A1": {
+                    "suffix_bits": 0,
+                    "suffix": 0,
+                    "number": 120,
+                    "actual": 2
+                },
+                "SPECIAL": {
+                    "suffix_bits": 0,
+                    "suffix": 0,
+                    "number": 120,
+                    "actual": 2
+                }
+            }
+        },
+        {
+            "prefix": 121,
+            "binary": "1111001",
+            "popcount": 5,
+            "rule": "A2",
+            "checked": 2455,
+            "rejected_rules": {
+                "A1": {
+                    "suffix_bits": 0,
+                    "suffix": 0,
+                    "number": 121,
+                    "actual": 2
+                },
+                "SPECIAL": {
+                    "suffix_bits": 0,
+                    "suffix": 0,
+                    "number": 121,
+                    "actual": 2
+                }
+            }
+        },
+        {
+            "prefix": 122,
+            "binary": "1111010",
+            "popcount": 5,
+            "rule": "A2",
+            "checked": 2455,
+            "rejected_rules": {
+                "A1": {
+                    "suffix_bits": 0,
+                    "suffix": 0,
+                    "number": 122,
+                    "actual": 2
+                },
+                "SPECIAL": {
+                    "suffix_bits": 0,
+                    "suffix": 0,
+                    "number": 122,
+                    "actual": 2
+                }
+            }
+        },
+        {
+            "prefix": 123,
+            "binary": "1111011",
+            "popcount": 6,
+            "rule": "A2",
+            "checked": 2516,
+            "rejected_rules": {
+                "A1": {
+                    "suffix_bits": 0,
+                    "suffix": 0,
+                    "number": 123,
+                    "actual": 2
+                },
+                "SPECIAL": {
+                    "suffix_bits": 0,
+                    "suffix": 0,
+                    "number": 123,
+                    "actual": 2
+                }
+            }
+        },
+        {
+            "prefix": 124,
+            "binary": "1111100",
+            "popcount": 5,
+            "rule": "MIXED",
+            "checked": 21,
+            "rejected_rules": {
+                "A1": {
+                    "suffix_bits": 0,
+                    "suffix": 0,
+                    "number": 124,
+                    "actual": 2
+                },
+                "SPECIAL": {
+                    "suffix_bits": 0,
+                    "suffix": 0,
+                    "number": 124,
+                    "actual": 2
+                },
+                "A2": {
+                    "suffix_bits": 4,
+                    "suffix": 11,
+                    "number": 1995,
+                    "actual": 1
+                }
+            }
+        },
+        {
+            "prefix": 125,
+            "binary": "1111101",
+            "popcount": 6,
+            "rule": "MIXED",
+            "checked": 22,
+            "rejected_rules": {
+                "A1": {
+                    "suffix_bits": 0,
+                    "suffix": 0,
+                    "number": 125,
+                    "actual": 2
+                },
+                "SPECIAL": {
+                    "suffix_bits": 0,
+                    "suffix": 0,
+                    "number": 125,
+                    "actual": 2
+                },
+                "A2": {
+                    "suffix_bits": 4,
+                    "suffix": 11,
+                    "number": 2011,
+                    "actual": 1
+                }
+            }
+        },
+        {
+            "prefix": 126,
+            "binary": "1111110",
+            "popcount": 6,
+            "rule": "MIXED",
+            "checked": 5,
+            "rejected_rules": {
+                "A1": {
+                    "suffix_bits": 0,
+                    "suffix": 0,
+                    "number": 126,
+                    "actual": 2
+                },
+                "SPECIAL": {
+                    "suffix_bits": 0,
+                    "suffix": 0,
+                    "number": 126,
+                    "actual": 2
+                },
+                "A2": {
+                    "suffix_bits": 2,
+                    "suffix": 1,
+                    "number": 505,
+                    "actual": 1
+                }
+            }
+        },
+        {
+            "prefix": 127,
+            "binary": "1111111",
+            "popcount": 7,
+            "rule": "MIXED",
+            "checked": 44,
+            "rejected_rules": {
+                "A1": {
+                    "suffix_bits": 0,
+                    "suffix": 0,
+                    "number": 127,
+                    "actual": 2
+                },
+                "SPECIAL": {
+                    "suffix_bits": 0,
+                    "suffix": 0,
+                    "number": 127,
+                    "actual": 2
+                },
+                "A2": {
+                    "suffix_bits": 6,
+                    "suffix": 53,
+                    "number": 8181,
+                    "actual": 1
+                }
+            }
+        }
+    ],
+    "elapsed_seconds": 3.2267631300201174
+}

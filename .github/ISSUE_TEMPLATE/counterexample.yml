@@ -1,0 +1,23 @@
+name: Counterexample or disproof
+description: Submit an explicit counterexample or identify a mathematical error.
+title: "Counterexample: "
+body:
+  - type: textarea
+    id: claim
+    attributes:
+      label: Claim and assumptions
+      description: Identify the precise statement being challenged.
+    validations:
+      required: true
+  - type: textarea
+    id: example
+    attributes:
+      label: Counterexample or error
+      description: Provide exact values, logical steps, and independently checkable evidence.
+    validations:
+      required: true
+  - type: textarea
+    id: attribution
+    attributes:
+      label: Contributions and relevant AI assistance
+      description: Acknowledge contributors and disclose relevant AI assistance or autonomous-system provenance, if applicable.

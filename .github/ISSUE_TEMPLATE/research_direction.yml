@@ -1,0 +1,23 @@
+name: New research direction
+description: Suggest a mathematical structure, problem area, or new research direction.
+title: "Research direction: "
+body:
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Research direction
+      description: Describe the questions, definitions, and scope, including connections to existing work where relevant.
+    validations:
+      required: true
+  - type: textarea
+    id: approach
+    attributes:
+      label: Approach, evidence, and open questions
+      description: Identify initial methods, references, testability, and limitations; new directions need not involve the initial conjectures.
+    validations:
+      required: true
+  - type: textarea
+    id: attribution
+    attributes:
+      label: Contributions and relevant AI assistance
+      description: Acknowledge contributors and disclose relevant AI assistance or autonomous-system provenance, if applicable.

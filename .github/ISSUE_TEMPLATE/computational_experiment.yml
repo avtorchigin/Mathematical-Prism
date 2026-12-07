@@ -1,0 +1,23 @@
+name: Computational experiment
+description: Propose or report a reproducible computational investigation.
+title: "Experiment: "
+body:
+  - type: textarea
+    id: question
+    attributes:
+      label: Research question and scope
+      description: Define the question, inputs, finite bounds, and expected output.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Reproducibility and limitations
+      description: Supply code, parameters, run ID, code hash, environment, dates, duration, seed if relevant, outputs, anomalies, and resource limits where available. Do not include secrets or private paths.
+    validations:
+      required: true
+  - type: textarea
+    id: attribution
+    attributes:
+      label: Contributions and relevant AI assistance
+      description: Acknowledge contributors and disclose relevant AI assistance or autonomous-system provenance, if applicable.

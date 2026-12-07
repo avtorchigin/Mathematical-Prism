@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "Please cite the preferred research preprint below. Original software: MIT; original scientific materials: CC-BY-4.0; see LICENSING.md for scope and third-party rights."
+title: "The A. V. Torchigin Conjectures: Binary Population Count Dynamics, Attractors, and Prefix Symmetries"
+type: software
+authors:
+  - family-names: Torchigin
+    given-names: Alexander Vladimirovich
+    orcid: "https://orcid.org/0009-0001-8021-1929"
+version: "1.0.0"
+abstract: "Open conjectures and finite evidence for a binary population-count dynamical map."
+preferred-citation:
+  type: generic
+  title: "The A. V. Torchigin Conjectures: Binary Population Count Dynamics, Attractors, and Prefix Symmetries"
+  authors:
+    - family-names: Torchigin
+      given-names: Alexander Vladimirovich
+      orcid: "https://orcid.org/0009-0001-8021-1929"
+  year: 2026
+  version: "1.0.0"
+  notes: "Unpublished research preprint; no DOI has been assigned."

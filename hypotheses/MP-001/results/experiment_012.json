@@ -1,0 +1,5947 @@
+{
+    "hypothesis_id": "MP-004",
+    "experiment_id": "EXP-012",
+    "max_prefix_bits": 16,
+    "max_suffix_bits": 32,
+    "summary": [
+        {
+            "prefix_bits": 7,
+            "tested": 64,
+            "counts": {
+                "A1": 0,
+                "A2": 25,
+                "SPECIAL": 4,
+                "MIXED": 35
+            },
+            "coverage_percentage": 45.3125
+        },
+        {
+            "prefix_bits": 8,
+            "tested": 70,
+            "counts": {
+                "A1": 0,
+                "A2": 1,
+                "SPECIAL": 2,
+                "MIXED": 67
+            },
+            "coverage_percentage": 47.65625
+        },
+        {
+            "prefix_bits": 9,
+            "tested": 134,
+            "counts": {
+                "A1": 0,
+                "A2": 4,
+                "SPECIAL": 1,
+                "MIXED": 129
+            },
+            "coverage_percentage": 49.609375
+        },
+        {
+            "prefix_bits": 10,
+            "tested": 258,
+            "counts": {
+                "A1": 0,
+                "A2": 7,
+                "SPECIAL": 4,
+                "MIXED": 247
+            },
+            "coverage_percentage": 51.7578125
+        },
+        {
+            "prefix_bits": 11,
+            "tested": 494,
+            "counts": {
+                "A1": 3,
+                "A2": 11,
+                "SPECIAL": 3,
+                "MIXED": 477
+            },
+            "coverage_percentage": 53.41796875
+        },
+        {
+            "prefix_bits": 12,
+            "tested": 954,
+            "counts": {
+                "A1": 8,
+                "A2": 21,
+                "SPECIAL": 14,
+                "MIXED": 911
+            },
+            "coverage_percentage": 55.517578125
+        },
+        {
+            "prefix_bits": 13,
+            "tested": 1822,
+            "counts": {
+                "A1": 19,
+                "A2": 33,
+                "SPECIAL": 14,
+                "MIXED": 1756
+            },
+            "coverage_percentage": 57.12890625
+        },
+        {
+            "prefix_bits": 14,
+            "tested": 3512,
+            "counts": {
+                "A1": 38,
+                "A2": 68,
+                "SPECIAL": 31,
+                "MIXED": 3375
+            },
+            "coverage_percentage": 58.80126953125
+        },
+        {
+            "prefix_bits": 15,
+            "tested": 6750,
+            "counts": {
+                "A1": 62,
+                "A2": 113,
+                "SPECIAL": 46,
+                "MIXED": 6529
+            },
+            "coverage_percentage": 60.150146484375
+        },
+        {
+            "prefix_bits": 16,
+            "tested": 13058,
+            "counts": {
+                "A1": 127,
+                "A2": 215,
+                "SPECIAL": 97,
+                "MIXED": 12619
+            },
+            "coverage_percentage": 61.4898681640625
+        }
+    ],
+    "resolved_prefixes": [
+        {
+            "prefix": 64,
+            "binary": "1000000",
+            "bits": 7,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 65,
+            "binary": "1000001",
+            "bits": 7,
+            "rule": "A2"
+        },
+        {
+            "prefix": 66,
+            "binary": "1000010",
+            "bits": 7,
+            "rule": "A2"
+        },
+        {
+            "prefix": 67,
+            "binary": "1000011",
+            "bits": 7,
+            "rule": "A2"
+        },
+        {
+            "prefix": 68,
+            "binary": "1000100",
+            "bits": 7,
+            "rule": "A2"
+        },
+        {
+            "prefix": 69,
+            "binary": "1000101",
+            "bits": 7,
+            "rule": "A2"
+        },
+        {
+            "prefix": 98,
+            "binary": "1100010",
+            "bits": 7,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 99,
+            "binary": "1100011",
+            "bits": 7,
+            "rule": "A2"
+        },
+        {
+            "prefix": 100,
+            "binary": "1100100",
+            "bits": 7,
+            "rule": "A2"
+        },
+        {
+            "prefix": 102,
+            "binary": "1100110",
+            "bits": 7,
+            "rule": "A2"
+        },
+        {
+            "prefix": 104,
+            "binary": "1101000",
+            "bits": 7,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 105,
+            "binary": "1101001",
+            "bits": 7,
+            "rule": "A2"
+        },
+        {
+            "prefix": 106,
+            "binary": "1101010",
+            "bits": 7,
+            "rule": "A2"
+        },
+        {
+            "prefix": 107,
+            "binary": "1101011",
+            "bits": 7,
+            "rule": "A2"
+        },
+        {
+            "prefix": 108,
+            "binary": "1101100",
+            "bits": 7,
+            "rule": "A2"
+        },
+        {
+            "prefix": 109,
+            "binary": "1101101",
+            "bits": 7,
+            "rule": "A2"
+        },
+        {
+            "prefix": 110,
+            "binary": "1101110",
+            "bits": 7,
+            "rule": "A2"
+        },
+        {
+            "prefix": 111,
+            "binary": "1101111",
+            "bits": 7,
+            "rule": "A2"
+        },
+        {
+            "prefix": 112,
+            "binary": "1110000",
+            "bits": 7,
+            "rule": "A2"
+        },
+        {
+            "prefix": 113,
+            "binary": "1110001",
+            "bits": 7,
+            "rule": "A2"
+        },
+        {
+            "prefix": 114,
+            "binary": "1110010",
+            "bits": 7,
+            "rule": "A2"
+        },
+        {
+            "prefix": 115,
+            "binary": "1110011",
+            "bits": 7,
+            "rule": "A2"
+        },
+        {
+            "prefix": 116,
+            "binary": "1110100",
+            "bits": 7,
+            "rule": "A2"
+        },
+        {
+            "prefix": 118,
+            "binary": "1110110",
+            "bits": 7,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 119,
+            "binary": "1110111",
+            "bits": 7,
+            "rule": "A2"
+        },
+        {
+            "prefix": 120,
+            "binary": "1111000",
+            "bits": 7,
+            "rule": "A2"
+        },
+        {
+            "prefix": 121,
+            "binary": "1111001",
+            "bits": 7,
+            "rule": "A2"
+        },
+        {
+            "prefix": 122,
+            "binary": "1111010",
+            "bits": 7,
+            "rule": "A2"
+        },
+        {
+            "prefix": 123,
+            "binary": "1111011",
+            "bits": 7,
+            "rule": "A2"
+        },
+        {
+            "prefix": 193,
+            "binary": "11000001",
+            "bits": 8,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 203,
+            "binary": "11001011",
+            "bits": 8,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 254,
+            "binary": "11111110",
+            "bits": 8,
+            "rule": "A2"
+        },
+        {
+            "prefix": 379,
+            "binary": "101111011",
+            "bits": 9,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 380,
+            "binary": "101111100",
+            "bits": 9,
+            "rule": "A2"
+        },
+        {
+            "prefix": 388,
+            "binary": "110000100",
+            "bits": 9,
+            "rule": "A2"
+        },
+        {
+            "prefix": 390,
+            "binary": "110000110",
+            "bits": 9,
+            "rule": "A2"
+        },
+        {
+            "prefix": 404,
+            "binary": "110010100",
+            "bits": 9,
+            "rule": "A2"
+        },
+        {
+            "prefix": 560,
+            "binary": "1000110000",
+            "bits": 10,
+            "rule": "A2"
+        },
+        {
+            "prefix": 565,
+            "binary": "1000110101",
+            "bits": 10,
+            "rule": "A2"
+        },
+        {
+            "prefix": 769,
+            "binary": "1100000001",
+            "bits": 10,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 779,
+            "binary": "1100001011",
+            "bits": 10,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 830,
+            "binary": "1100111110",
+            "bits": 10,
+            "rule": "A2"
+        },
+        {
+            "prefix": 942,
+            "binary": "1110101110",
+            "bits": 10,
+            "rule": "A2"
+        },
+        {
+            "prefix": 992,
+            "binary": "1111100000",
+            "bits": 10,
+            "rule": "A2"
+        },
+        {
+            "prefix": 1010,
+            "binary": "1111110010",
+            "bits": 10,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 1013,
+            "binary": "1111110101",
+            "bits": 10,
+            "rule": "A2"
+        },
+        {
+            "prefix": 1015,
+            "binary": "1111110111",
+            "bits": 10,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 1020,
+            "binary": "1111111100",
+            "bits": 10,
+            "rule": "A2"
+        },
+        {
+            "prefix": 1122,
+            "binary": "10001100010",
+            "bits": 11,
+            "rule": "A2"
+        },
+        {
+            "prefix": 1129,
+            "binary": "10001101001",
+            "bits": 11,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 1181,
+            "binary": "10010011101",
+            "bits": 11,
+            "rule": "A2"
+        },
+        {
+            "prefix": 1182,
+            "binary": "10010011110",
+            "bits": 11,
+            "rule": "A2"
+        },
+        {
+            "prefix": 1215,
+            "binary": "10010111111",
+            "bits": 11,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 1216,
+            "binary": "10011000000",
+            "bits": 11,
+            "rule": "A2"
+        },
+        {
+            "prefix": 1334,
+            "binary": "10100110110",
+            "bits": 11,
+            "rule": "A1"
+        },
+        {
+            "prefix": 1409,
+            "binary": "10110000001",
+            "bits": 11,
+            "rule": "A1"
+        },
+        {
+            "prefix": 1410,
+            "binary": "10110000010",
+            "bits": 11,
+            "rule": "A1"
+        },
+        {
+            "prefix": 1514,
+            "binary": "10111101010",
+            "bits": 11,
+            "rule": "A2"
+        },
+        {
+            "prefix": 1540,
+            "binary": "11000000100",
+            "bits": 11,
+            "rule": "A2"
+        },
+        {
+            "prefix": 1542,
+            "binary": "11000000110",
+            "bits": 11,
+            "rule": "A2"
+        },
+        {
+            "prefix": 1556,
+            "binary": "11000010100",
+            "bits": 11,
+            "rule": "A2"
+        },
+        {
+            "prefix": 1986,
+            "binary": "11111000010",
+            "bits": 11,
+            "rule": "A2"
+        },
+        {
+            "prefix": 1995,
+            "binary": "11111001011",
+            "bits": 11,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 2018,
+            "binary": "11111100010",
+            "bits": 11,
+            "rule": "A2"
+        },
+        {
+            "prefix": 2042,
+            "binary": "11111111010",
+            "bits": 11,
+            "rule": "A2"
+        },
+        {
+            "prefix": 2256,
+            "binary": "100011010000",
+            "bits": 12,
+            "rule": "A2"
+        },
+        {
+            "prefix": 2335,
+            "binary": "100100011111",
+            "bits": 12,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 2336,
+            "binary": "100100100000",
+            "bits": 12,
+            "rule": "A2"
+        },
+        {
+            "prefix": 2358,
+            "binary": "100100110110",
+            "bits": 12,
+            "rule": "A2"
+        },
+        {
+            "prefix": 2361,
+            "binary": "100100111001",
+            "bits": 12,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 2367,
+            "binary": "100100111111",
+            "bits": 12,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 2368,
+            "binary": "100101000000",
+            "bits": 12,
+            "rule": "A2"
+        },
+        {
+            "prefix": 2426,
+            "binary": "100101111010",
+            "bits": 12,
+            "rule": "A2"
+        },
+        {
+            "prefix": 2428,
+            "binary": "100101111100",
+            "bits": 12,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 2434,
+            "binary": "100110000010",
+            "bits": 12,
+            "rule": "A2"
+        },
+        {
+            "prefix": 2625,
+            "binary": "101001000001",
+            "bits": 12,
+            "rule": "A1"
+        },
+        {
+            "prefix": 2626,
+            "binary": "101001000010",
+            "bits": 12,
+            "rule": "A1"
+        },
+        {
+            "prefix": 2684,
+            "binary": "101001111100",
+            "bits": 12,
+            "rule": "A1"
+        },
+        {
+            "prefix": 2689,
+            "binary": "101010000001",
+            "bits": 12,
+            "rule": "A1"
+        },
+        {
+            "prefix": 2690,
+            "binary": "101010000010",
+            "bits": 12,
+            "rule": "A1"
+        },
+        {
+            "prefix": 2805,
+            "binary": "101011110101",
+            "bits": 12,
+            "rule": "A1"
+        },
+        {
+            "prefix": 2809,
+            "binary": "101011111001",
+            "bits": 12,
+            "rule": "A1"
+        },
+        {
+            "prefix": 2817,
+            "binary": "101100000001",
+            "bits": 12,
+            "rule": "A1"
+        },
+        {
+            "prefix": 2922,
+            "binary": "101101101010",
+            "bits": 12,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 3018,
+            "binary": "101111001010",
+            "bits": 12,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 3048,
+            "binary": "101111101000",
+            "bits": 12,
+            "rule": "A2"
+        },
+        {
+            "prefix": 3073,
+            "binary": "110000000001",
+            "bits": 12,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 3083,
+            "binary": "110000001011",
+            "bits": 12,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 3134,
+            "binary": "110000111110",
+            "bits": 12,
+            "rule": "A2"
+        },
+        {
+            "prefix": 3246,
+            "binary": "110010101110",
+            "bits": 12,
+            "rule": "A2"
+        },
+        {
+            "prefix": 3296,
+            "binary": "110011100000",
+            "bits": 12,
+            "rule": "A2"
+        },
+        {
+            "prefix": 3314,
+            "binary": "110011110010",
+            "bits": 12,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 3317,
+            "binary": "110011110101",
+            "bits": 12,
+            "rule": "A2"
+        },
+        {
+            "prefix": 3319,
+            "binary": "110011110111",
+            "bits": 12,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 3324,
+            "binary": "110011111100",
+            "bits": 12,
+            "rule": "A2"
+        },
+        {
+            "prefix": 3744,
+            "binary": "111010100000",
+            "bits": 12,
+            "rule": "A2"
+        },
+        {
+            "prefix": 3762,
+            "binary": "111010110010",
+            "bits": 12,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 3765,
+            "binary": "111010110101",
+            "bits": 12,
+            "rule": "A2"
+        },
+        {
+            "prefix": 3767,
+            "binary": "111010110111",
+            "bits": 12,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 3772,
+            "binary": "111010111100",
+            "bits": 12,
+            "rule": "A2"
+        },
+        {
+            "prefix": 3987,
+            "binary": "111110010011",
+            "bits": 12,
+            "rule": "A2"
+        },
+        {
+            "prefix": 4003,
+            "binary": "111110100011",
+            "bits": 12,
+            "rule": "A2"
+        },
+        {
+            "prefix": 4023,
+            "binary": "111110110111",
+            "bits": 12,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 4024,
+            "binary": "111110111000",
+            "bits": 12,
+            "rule": "A2"
+        },
+        {
+            "prefix": 4049,
+            "binary": "111111010001",
+            "bits": 12,
+            "rule": "A2"
+        },
+        {
+            "prefix": 4051,
+            "binary": "111111010011",
+            "bits": 12,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 4056,
+            "binary": "111111011000",
+            "bits": 12,
+            "rule": "A2"
+        },
+        {
+            "prefix": 4091,
+            "binary": "111111111011",
+            "bits": 12,
+            "rule": "A2"
+        },
+        {
+            "prefix": 4492,
+            "binary": "1000110001100",
+            "bits": 13,
+            "rule": "A2"
+        },
+        {
+            "prefix": 4550,
+            "binary": "1000111000110",
+            "bits": 13,
+            "rule": "A2"
+        },
+        {
+            "prefix": 4637,
+            "binary": "1001000011101",
+            "bits": 13,
+            "rule": "A2"
+        },
+        {
+            "prefix": 4638,
+            "binary": "1001000011110",
+            "bits": 13,
+            "rule": "A2"
+        },
+        {
+            "prefix": 4674,
+            "binary": "1001001000010",
+            "bits": 13,
+            "rule": "A2"
+        },
+        {
+            "prefix": 4681,
+            "binary": "1001001001001",
+            "bits": 13,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 4715,
+            "binary": "1001001101011",
+            "bits": 13,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 4732,
+            "binary": "1001001111100",
+            "bits": 13,
+            "rule": "A2"
+        },
+        {
+            "prefix": 4738,
+            "binary": "1001010000010",
+            "bits": 13,
+            "rule": "A2"
+        },
+        {
+            "prefix": 4842,
+            "binary": "1001011101010",
+            "bits": 13,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 5074,
+            "binary": "1001111010010",
+            "bits": 13,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 5077,
+            "binary": "1001111010101",
+            "bits": 13,
+            "rule": "A2"
+        },
+        {
+            "prefix": 5097,
+            "binary": "1001111101001",
+            "bits": 13,
+            "rule": "A2"
+        },
+        {
+            "prefix": 5174,
+            "binary": "1010000110110",
+            "bits": 13,
+            "rule": "A1"
+        },
+        {
+            "prefix": 5189,
+            "binary": "1010001000101",
+            "bits": 13,
+            "rule": "A1"
+        },
+        {
+            "prefix": 5210,
+            "binary": "1010001011010",
+            "bits": 13,
+            "rule": "A1"
+        },
+        {
+            "prefix": 5245,
+            "binary": "1010001111101",
+            "bits": 13,
+            "rule": "A1"
+        },
+        {
+            "prefix": 5249,
+            "binary": "1010010000001",
+            "bits": 13,
+            "rule": "A1"
+        },
+        {
+            "prefix": 5264,
+            "binary": "1010010010000",
+            "bits": 13,
+            "rule": "A1"
+        },
+        {
+            "prefix": 5267,
+            "binary": "1010010010011",
+            "bits": 13,
+            "rule": "A1"
+        },
+        {
+            "prefix": 5335,
+            "binary": "1010011010111",
+            "bits": 13,
+            "rule": "A1"
+        },
+        {
+            "prefix": 5340,
+            "binary": "1010011011100",
+            "bits": 13,
+            "rule": "A1"
+        },
+        {
+            "prefix": 5365,
+            "binary": "1010011110101",
+            "bits": 13,
+            "rule": "A1"
+        },
+        {
+            "prefix": 5377,
+            "binary": "1010100000001",
+            "bits": 13,
+            "rule": "A1"
+        },
+        {
+            "prefix": 5605,
+            "binary": "1010111100101",
+            "bits": 13,
+            "rule": "A1"
+        },
+        {
+            "prefix": 5617,
+            "binary": "1010111110001",
+            "bits": 13,
+            "rule": "A1"
+        },
+        {
+            "prefix": 5620,
+            "binary": "1010111110100",
+            "bits": 13,
+            "rule": "A1"
+        },
+        {
+            "prefix": 5625,
+            "binary": "1010111111001",
+            "bits": 13,
+            "rule": "A1"
+        },
+        {
+            "prefix": 5626,
+            "binary": "1010111111010",
+            "bits": 13,
+            "rule": "A1"
+        },
+        {
+            "prefix": 5633,
+            "binary": "1011000000001",
+            "bits": 13,
+            "rule": "A1"
+        },
+        {
+            "prefix": 5644,
+            "binary": "1011000001100",
+            "bits": 13,
+            "rule": "A1"
+        },
+        {
+            "prefix": 5670,
+            "binary": "1011000100110",
+            "bits": 13,
+            "rule": "A1"
+        },
+        {
+            "prefix": 5858,
+            "binary": "1011011100010",
+            "bits": 13,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 5861,
+            "binary": "1011011100101",
+            "bits": 13,
+            "rule": "A2"
+        },
+        {
+            "prefix": 5863,
+            "binary": "1011011100111",
+            "bits": 13,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 5864,
+            "binary": "1011011101000",
+            "bits": 13,
+            "rule": "A2"
+        },
+        {
+            "prefix": 5938,
+            "binary": "1011100110010",
+            "bits": 13,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 6005,
+            "binary": "1011101110101",
+            "bits": 13,
+            "rule": "A2"
+        },
+        {
+            "prefix": 6034,
+            "binary": "1011110010010",
+            "bits": 13,
+            "rule": "A2"
+        },
+        {
+            "prefix": 6050,
+            "binary": "1011110100010",
+            "bits": 13,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 6053,
+            "binary": "1011110100101",
+            "bits": 13,
+            "rule": "A2"
+        },
+        {
+            "prefix": 6055,
+            "binary": "1011110100111",
+            "bits": 13,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 6060,
+            "binary": "1011110101100",
+            "bits": 13,
+            "rule": "A2"
+        },
+        {
+            "prefix": 6098,
+            "binary": "1011111010010",
+            "bits": 13,
+            "rule": "A2"
+        },
+        {
+            "prefix": 6148,
+            "binary": "1100000000100",
+            "bits": 13,
+            "rule": "A2"
+        },
+        {
+            "prefix": 6150,
+            "binary": "1100000000110",
+            "bits": 13,
+            "rule": "A2"
+        },
+        {
+            "prefix": 6164,
+            "binary": "1100000010100",
+            "bits": 13,
+            "rule": "A2"
+        },
+        {
+            "prefix": 6594,
+            "binary": "1100111000010",
+            "bits": 13,
+            "rule": "A2"
+        },
+        {
+            "prefix": 6603,
+            "binary": "1100111001011",
+            "bits": 13,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 6626,
+            "binary": "1100111100010",
+            "bits": 13,
+            "rule": "A2"
+        },
+        {
+            "prefix": 6650,
+            "binary": "1100111111010",
+            "bits": 13,
+            "rule": "A2"
+        },
+        {
+            "prefix": 7490,
+            "binary": "1110101000010",
+            "bits": 13,
+            "rule": "A2"
+        },
+        {
+            "prefix": 7499,
+            "binary": "1110101001011",
+            "bits": 13,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 7522,
+            "binary": "1110101100010",
+            "bits": 13,
+            "rule": "A2"
+        },
+        {
+            "prefix": 7546,
+            "binary": "1110101111010",
+            "bits": 13,
+            "rule": "A2"
+        },
+        {
+            "prefix": 7976,
+            "binary": "1111100101000",
+            "bits": 13,
+            "rule": "A2"
+        },
+        {
+            "prefix": 8050,
+            "binary": "1111101110010",
+            "bits": 13,
+            "rule": "A2"
+        },
+        {
+            "prefix": 8066,
+            "binary": "1111110000010",
+            "bits": 13,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 8069,
+            "binary": "1111110000101",
+            "bits": 13,
+            "rule": "A2"
+        },
+        {
+            "prefix": 8071,
+            "binary": "1111110000111",
+            "bits": 13,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 8076,
+            "binary": "1111110001100",
+            "bits": 13,
+            "rule": "A2"
+        },
+        {
+            "prefix": 8093,
+            "binary": "1111110011101",
+            "bits": 13,
+            "rule": "A2"
+        },
+        {
+            "prefix": 8114,
+            "binary": "1111110110010",
+            "bits": 13,
+            "rule": "A2"
+        },
+        {
+            "prefix": 8172,
+            "binary": "1111111101100",
+            "bits": 13,
+            "rule": "A2"
+        },
+        {
+            "prefix": 8181,
+            "binary": "1111111110101",
+            "bits": 13,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 8189,
+            "binary": "1111111111101",
+            "bits": 13,
+            "rule": "A2"
+        },
+        {
+            "prefix": 8986,
+            "binary": "10001100011010",
+            "bits": 14,
+            "rule": "A2"
+        },
+        {
+            "prefix": 8998,
+            "binary": "10001100100110",
+            "bits": 14,
+            "rule": "A2"
+        },
+        {
+            "prefix": 9018,
+            "binary": "10001100111010",
+            "bits": 14,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 9021,
+            "binary": "10001100111101",
+            "bits": 14,
+            "rule": "A2"
+        },
+        {
+            "prefix": 9023,
+            "binary": "10001100111111",
+            "bits": 14,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 9099,
+            "binary": "10001110001011",
+            "bits": 14,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 9138,
+            "binary": "10001110110010",
+            "bits": 14,
+            "rule": "A2"
+        },
+        {
+            "prefix": 9140,
+            "binary": "10001110110100",
+            "bits": 14,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 9247,
+            "binary": "10010000011111",
+            "bits": 14,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 9248,
+            "binary": "10010000100000",
+            "bits": 14,
+            "rule": "A2"
+        },
+        {
+            "prefix": 9270,
+            "binary": "10010000110110",
+            "bits": 14,
+            "rule": "A2"
+        },
+        {
+            "prefix": 9273,
+            "binary": "10010000111001",
+            "bits": 14,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 9279,
+            "binary": "10010000111111",
+            "bits": 14,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 9280,
+            "binary": "10010001000000",
+            "bits": 14,
+            "rule": "A2"
+        },
+        {
+            "prefix": 9285,
+            "binary": "10010001000101",
+            "bits": 14,
+            "rule": "A2"
+        },
+        {
+            "prefix": 9302,
+            "binary": "10010001010110",
+            "bits": 14,
+            "rule": "A2"
+        },
+        {
+            "prefix": 9305,
+            "binary": "10010001011001",
+            "bits": 14,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 9306,
+            "binary": "10010001011010",
+            "bits": 14,
+            "rule": "A2"
+        },
+        {
+            "prefix": 9338,
+            "binary": "10010001111010",
+            "bits": 14,
+            "rule": "A2"
+        },
+        {
+            "prefix": 9360,
+            "binary": "10010010010000",
+            "bits": 14,
+            "rule": "A2"
+        },
+        {
+            "prefix": 9436,
+            "binary": "10010011011100",
+            "bits": 14,
+            "rule": "A2"
+        },
+        {
+            "prefix": 9579,
+            "binary": "10010101101011",
+            "bits": 14,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 9682,
+            "binary": "10010111010010",
+            "bits": 14,
+            "rule": "A2"
+        },
+        {
+            "prefix": 9698,
+            "binary": "10010111100010",
+            "bits": 14,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 9701,
+            "binary": "10010111100101",
+            "bits": 14,
+            "rule": "A2"
+        },
+        {
+            "prefix": 9703,
+            "binary": "10010111100111",
+            "bits": 14,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 9708,
+            "binary": "10010111101100",
+            "bits": 14,
+            "rule": "A2"
+        },
+        {
+            "prefix": 9716,
+            "binary": "10010111110100",
+            "bits": 14,
+            "rule": "A2"
+        },
+        {
+            "prefix": 9740,
+            "binary": "10011000001100",
+            "bits": 14,
+            "rule": "A2"
+        },
+        {
+            "prefix": 9766,
+            "binary": "10011000100110",
+            "bits": 14,
+            "rule": "A2"
+        },
+        {
+            "prefix": 10087,
+            "binary": "10011101100111",
+            "bits": 14,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 10088,
+            "binary": "10011101101000",
+            "bits": 14,
+            "rule": "A2"
+        },
+        {
+            "prefix": 10092,
+            "binary": "10011101101100",
+            "bits": 14,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 10305,
+            "binary": "10100001000001",
+            "bits": 14,
+            "rule": "A1"
+        },
+        {
+            "prefix": 10306,
+            "binary": "10100001000010",
+            "bits": 14,
+            "rule": "A1"
+        },
+        {
+            "prefix": 10364,
+            "binary": "10100001111100",
+            "bits": 14,
+            "rule": "A1"
+        },
+        {
+            "prefix": 10369,
+            "binary": "10100010000001",
+            "bits": 14,
+            "rule": "A1"
+        },
+        {
+            "prefix": 10370,
+            "binary": "10100010000010",
+            "bits": 14,
+            "rule": "A1"
+        },
+        {
+            "prefix": 10419,
+            "binary": "10100010110011",
+            "bits": 14,
+            "rule": "A1"
+        },
+        {
+            "prefix": 10422,
+            "binary": "10100010110110",
+            "bits": 14,
+            "rule": "A1"
+        },
+        {
+            "prefix": 10485,
+            "binary": "10100011110101",
+            "bits": 14,
+            "rule": "A1"
+        },
+        {
+            "prefix": 10489,
+            "binary": "10100011111001",
+            "bits": 14,
+            "rule": "A1"
+        },
+        {
+            "prefix": 10492,
+            "binary": "10100011111100",
+            "bits": 14,
+            "rule": "A1"
+        },
+        {
+            "prefix": 10497,
+            "binary": "10100100000001",
+            "bits": 14,
+            "rule": "A1"
+        },
+        {
+            "prefix": 10508,
+            "binary": "10100100001100",
+            "bits": 14,
+            "rule": "A1"
+        },
+        {
+            "prefix": 10533,
+            "binary": "10100100100101",
+            "bits": 14,
+            "rule": "A1"
+        },
+        {
+            "prefix": 10542,
+            "binary": "10100100101110",
+            "bits": 14,
+            "rule": "A1"
+        },
+        {
+            "prefix": 10566,
+            "binary": "10100101000110",
+            "bits": 14,
+            "rule": "A1"
+        },
+        {
+            "prefix": 10666,
+            "binary": "10100110101010",
+            "bits": 14,
+            "rule": "A1"
+        },
+        {
+            "prefix": 10669,
+            "binary": "10100110101101",
+            "bits": 14,
+            "rule": "A1"
+        },
+        {
+            "prefix": 10722,
+            "binary": "10100111100010",
+            "bits": 14,
+            "rule": "A1"
+        },
+        {
+            "prefix": 10725,
+            "binary": "10100111100101",
+            "bits": 14,
+            "rule": "A1"
+        },
+        {
+            "prefix": 10735,
+            "binary": "10100111101111",
+            "bits": 14,
+            "rule": "A1"
+        },
+        {
+            "prefix": 10740,
+            "binary": "10100111110100",
+            "bits": 14,
+            "rule": "A1"
+        },
+        {
+            "prefix": 10745,
+            "binary": "10100111111001",
+            "bits": 14,
+            "rule": "A1"
+        },
+        {
+            "prefix": 10746,
+            "binary": "10100111111010",
+            "bits": 14,
+            "rule": "A1"
+        },
+        {
+            "prefix": 10753,
+            "binary": "10101000000001",
+            "bits": 14,
+            "rule": "A1"
+        },
+        {
+            "prefix": 10764,
+            "binary": "10101000001100",
+            "bits": 14,
+            "rule": "A1"
+        },
+        {
+            "prefix": 10790,
+            "binary": "10101000100110",
+            "bits": 14,
+            "rule": "A1"
+        },
+        {
+            "prefix": 10963,
+            "binary": "10101011010011",
+            "bits": 14,
+            "rule": "A1"
+        },
+        {
+            "prefix": 10967,
+            "binary": "10101011010111",
+            "bits": 14,
+            "rule": "A1"
+        },
+        {
+            "prefix": 11205,
+            "binary": "10101111000101",
+            "bits": 14,
+            "rule": "A1"
+        },
+        {
+            "prefix": 11217,
+            "binary": "10101111010001",
+            "bits": 14,
+            "rule": "A1"
+        },
+        {
+            "prefix": 11224,
+            "binary": "10101111011000",
+            "bits": 14,
+            "rule": "A1"
+        },
+        {
+            "prefix": 11233,
+            "binary": "10101111100001",
+            "bits": 14,
+            "rule": "A1"
+        },
+        {
+            "prefix": 11242,
+            "binary": "10101111101010",
+            "bits": 14,
+            "rule": "A1"
+        },
+        {
+            "prefix": 11249,
+            "binary": "10101111110001",
+            "bits": 14,
+            "rule": "A1"
+        },
+        {
+            "prefix": 11259,
+            "binary": "10101111111011",
+            "bits": 14,
+            "rule": "A1"
+        },
+        {
+            "prefix": 11265,
+            "binary": "10110000000001",
+            "bits": 14,
+            "rule": "A1"
+        },
+        {
+            "prefix": 11290,
+            "binary": "10110000011010",
+            "bits": 14,
+            "rule": "A1"
+        },
+        {
+            "prefix": 11302,
+            "binary": "10110000100110",
+            "bits": 14,
+            "rule": "A1"
+        },
+        {
+            "prefix": 11685,
+            "binary": "10110110100101",
+            "bits": 14,
+            "rule": "A2"
+        },
+        {
+            "prefix": 11714,
+            "binary": "10110111000010",
+            "bits": 14,
+            "rule": "A2"
+        },
+        {
+            "prefix": 11730,
+            "binary": "10110111010010",
+            "bits": 14,
+            "rule": "A2"
+        },
+        {
+            "prefix": 11804,
+            "binary": "10111000011100",
+            "bits": 14,
+            "rule": "A2"
+        },
+        {
+            "prefix": 11819,
+            "binary": "10111000101011",
+            "bits": 14,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 11882,
+            "binary": "10111001101010",
+            "bits": 14,
+            "rule": "A2"
+        },
+        {
+            "prefix": 11904,
+            "binary": "10111010000000",
+            "bits": 14,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 12009,
+            "binary": "10111011101001",
+            "bits": 14,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 12012,
+            "binary": "10111011101100",
+            "bits": 14,
+            "rule": "A2"
+        },
+        {
+            "prefix": 12098,
+            "binary": "10111101000010",
+            "bits": 14,
+            "rule": "A2"
+        },
+        {
+            "prefix": 12122,
+            "binary": "10111101011010",
+            "bits": 14,
+            "rule": "A2"
+        },
+        {
+            "prefix": 12198,
+            "binary": "10111110100110",
+            "bits": 14,
+            "rule": "A2"
+        },
+        {
+            "prefix": 12203,
+            "binary": "10111110101011",
+            "bits": 14,
+            "rule": "A2"
+        },
+        {
+            "prefix": 12289,
+            "binary": "11000000000001",
+            "bits": 14,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 12299,
+            "binary": "11000000001011",
+            "bits": 14,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 12350,
+            "binary": "11000000111110",
+            "bits": 14,
+            "rule": "A2"
+        },
+        {
+            "prefix": 12462,
+            "binary": "11000010101110",
+            "bits": 14,
+            "rule": "A2"
+        },
+        {
+            "prefix": 12512,
+            "binary": "11000011100000",
+            "bits": 14,
+            "rule": "A2"
+        },
+        {
+            "prefix": 12530,
+            "binary": "11000011110010",
+            "bits": 14,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 12533,
+            "binary": "11000011110101",
+            "bits": 14,
+            "rule": "A2"
+        },
+        {
+            "prefix": 12535,
+            "binary": "11000011110111",
+            "bits": 14,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 12540,
+            "binary": "11000011111100",
+            "bits": 14,
+            "rule": "A2"
+        },
+        {
+            "prefix": 12960,
+            "binary": "11001010100000",
+            "bits": 14,
+            "rule": "A2"
+        },
+        {
+            "prefix": 12978,
+            "binary": "11001010110010",
+            "bits": 14,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 12981,
+            "binary": "11001010110101",
+            "bits": 14,
+            "rule": "A2"
+        },
+        {
+            "prefix": 12983,
+            "binary": "11001010110111",
+            "bits": 14,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 12988,
+            "binary": "11001010111100",
+            "bits": 14,
+            "rule": "A2"
+        },
+        {
+            "prefix": 13203,
+            "binary": "11001110010011",
+            "bits": 14,
+            "rule": "A2"
+        },
+        {
+            "prefix": 13219,
+            "binary": "11001110100011",
+            "bits": 14,
+            "rule": "A2"
+        },
+        {
+            "prefix": 13239,
+            "binary": "11001110110111",
+            "bits": 14,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 13240,
+            "binary": "11001110111000",
+            "bits": 14,
+            "rule": "A2"
+        },
+        {
+            "prefix": 13265,
+            "binary": "11001111010001",
+            "bits": 14,
+            "rule": "A2"
+        },
+        {
+            "prefix": 13267,
+            "binary": "11001111010011",
+            "bits": 14,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 13272,
+            "binary": "11001111011000",
+            "bits": 14,
+            "rule": "A2"
+        },
+        {
+            "prefix": 13307,
+            "binary": "11001111111011",
+            "bits": 14,
+            "rule": "A2"
+        },
+        {
+            "prefix": 14995,
+            "binary": "11101010010011",
+            "bits": 14,
+            "rule": "A2"
+        },
+        {
+            "prefix": 15011,
+            "binary": "11101010100011",
+            "bits": 14,
+            "rule": "A2"
+        },
+        {
+            "prefix": 15031,
+            "binary": "11101010110111",
+            "bits": 14,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 15032,
+            "binary": "11101010111000",
+            "bits": 14,
+            "rule": "A2"
+        },
+        {
+            "prefix": 15057,
+            "binary": "11101011010001",
+            "bits": 14,
+            "rule": "A2"
+        },
+        {
+            "prefix": 15059,
+            "binary": "11101011010011",
+            "bits": 14,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 15064,
+            "binary": "11101011011000",
+            "bits": 14,
+            "rule": "A2"
+        },
+        {
+            "prefix": 15099,
+            "binary": "11101011111011",
+            "bits": 14,
+            "rule": "A2"
+        },
+        {
+            "prefix": 15896,
+            "binary": "11111000011000",
+            "bits": 14,
+            "rule": "A2"
+        },
+        {
+            "prefix": 15932,
+            "binary": "11111000111100",
+            "bits": 14,
+            "rule": "A2"
+        },
+        {
+            "prefix": 15945,
+            "binary": "11111001001001",
+            "bits": 14,
+            "rule": "A2"
+        },
+        {
+            "prefix": 15947,
+            "binary": "11111001001011",
+            "bits": 14,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 15956,
+            "binary": "11111001010100",
+            "bits": 14,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 16009,
+            "binary": "11111010001001",
+            "bits": 14,
+            "rule": "A2"
+        },
+        {
+            "prefix": 16011,
+            "binary": "11111010001011",
+            "bits": 14,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 16016,
+            "binary": "11111010010000",
+            "bits": 14,
+            "rule": "A2"
+        },
+        {
+            "prefix": 16027,
+            "binary": "11111010011011",
+            "bits": 14,
+            "rule": "A2"
+        },
+        {
+            "prefix": 16130,
+            "binary": "11111100000010",
+            "bits": 14,
+            "rule": "A2"
+        },
+        {
+            "prefix": 16154,
+            "binary": "11111100011010",
+            "bits": 14,
+            "rule": "A2"
+        },
+        {
+            "prefix": 16176,
+            "binary": "11111100110000",
+            "bits": 14,
+            "rule": "A2"
+        },
+        {
+            "prefix": 16185,
+            "binary": "11111100111001",
+            "bits": 14,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 16193,
+            "binary": "11111101000001",
+            "bits": 14,
+            "rule": "A2"
+        },
+        {
+            "prefix": 16195,
+            "binary": "11111101000011",
+            "bits": 14,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 16200,
+            "binary": "11111101001000",
+            "bits": 14,
+            "rule": "A2"
+        },
+        {
+            "prefix": 16235,
+            "binary": "11111101101011",
+            "bits": 14,
+            "rule": "A2"
+        },
+        {
+            "prefix": 16346,
+            "binary": "11111111011010",
+            "bits": 14,
+            "rule": "A2"
+        },
+        {
+            "prefix": 16355,
+            "binary": "11111111100011",
+            "bits": 14,
+            "rule": "A2"
+        },
+        {
+            "prefix": 16357,
+            "binary": "11111111100101",
+            "bits": 14,
+            "rule": "A2"
+        },
+        {
+            "prefix": 16359,
+            "binary": "11111111100111",
+            "bits": 14,
+            "rule": "A2"
+        },
+        {
+            "prefix": 16376,
+            "binary": "11111111111000",
+            "bits": 14,
+            "rule": "A2"
+        },
+        {
+            "prefix": 16380,
+            "binary": "11111111111100",
+            "bits": 14,
+            "rule": "A2"
+        },
+        {
+            "prefix": 17979,
+            "binary": "100011000111011",
+            "bits": 15,
+            "rule": "A2"
+        },
+        {
+            "prefix": 17995,
+            "binary": "100011001001011",
+            "bits": 15,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 18034,
+            "binary": "100011001110010",
+            "bits": 15,
+            "rule": "A2"
+        },
+        {
+            "prefix": 18062,
+            "binary": "100011010001110",
+            "bits": 15,
+            "rule": "A2"
+        },
+        {
+            "prefix": 18112,
+            "binary": "100011011000000",
+            "bits": 15,
+            "rule": "A2"
+        },
+        {
+            "prefix": 18204,
+            "binary": "100011100011100",
+            "bits": 15,
+            "rule": "A2"
+        },
+        {
+            "prefix": 18219,
+            "binary": "100011100101011",
+            "bits": 15,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 18282,
+            "binary": "100011101101010",
+            "bits": 15,
+            "rule": "A2"
+        },
+        {
+            "prefix": 18304,
+            "binary": "100011110000000",
+            "bits": 15,
+            "rule": "A2"
+        },
+        {
+            "prefix": 18322,
+            "binary": "100011110010010",
+            "bits": 15,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 18325,
+            "binary": "100011110010101",
+            "bits": 15,
+            "rule": "A2"
+        },
+        {
+            "prefix": 18327,
+            "binary": "100011110010111",
+            "bits": 15,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 18328,
+            "binary": "100011110011000",
+            "bits": 15,
+            "rule": "A2"
+        },
+        {
+            "prefix": 18364,
+            "binary": "100011110111100",
+            "bits": 15,
+            "rule": "A2"
+        },
+        {
+            "prefix": 18461,
+            "binary": "100100000011101",
+            "bits": 15,
+            "rule": "A2"
+        },
+        {
+            "prefix": 18462,
+            "binary": "100100000011110",
+            "bits": 15,
+            "rule": "A2"
+        },
+        {
+            "prefix": 18498,
+            "binary": "100100001000010",
+            "bits": 15,
+            "rule": "A2"
+        },
+        {
+            "prefix": 18505,
+            "binary": "100100001001001",
+            "bits": 15,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 18539,
+            "binary": "100100001101011",
+            "bits": 15,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 18556,
+            "binary": "100100001111100",
+            "bits": 15,
+            "rule": "A2"
+        },
+        {
+            "prefix": 18562,
+            "binary": "100100010000010",
+            "bits": 15,
+            "rule": "A2"
+        },
+        {
+            "prefix": 18569,
+            "binary": "100100010001001",
+            "bits": 15,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 18603,
+            "binary": "100100010101011",
+            "bits": 15,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 18614,
+            "binary": "100100010110110",
+            "bits": 15,
+            "rule": "A2"
+        },
+        {
+            "prefix": 18666,
+            "binary": "100100011101010",
+            "bits": 15,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 18700,
+            "binary": "100100100001100",
+            "bits": 15,
+            "rule": "A2"
+        },
+        {
+            "prefix": 18734,
+            "binary": "100100100101110",
+            "bits": 15,
+            "rule": "A2"
+        },
+        {
+            "prefix": 18758,
+            "binary": "100100101000110",
+            "bits": 15,
+            "rule": "A2"
+        },
+        {
+            "prefix": 18858,
+            "binary": "100100110101010",
+            "bits": 15,
+            "rule": "A2"
+        },
+        {
+            "prefix": 18886,
+            "binary": "100100111000110",
+            "bits": 15,
+            "rule": "A2"
+        },
+        {
+            "prefix": 18932,
+            "binary": "100100111110100",
+            "bits": 15,
+            "rule": "A2"
+        },
+        {
+            "prefix": 18956,
+            "binary": "100101000001100",
+            "bits": 15,
+            "rule": "A2"
+        },
+        {
+            "prefix": 18982,
+            "binary": "100101000100110",
+            "bits": 15,
+            "rule": "A2"
+        },
+        {
+            "prefix": 19122,
+            "binary": "100101010110010",
+            "bits": 15,
+            "rule": "A2"
+        },
+        {
+            "prefix": 19124,
+            "binary": "100101010110100",
+            "bits": 15,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 19155,
+            "binary": "100101011010011",
+            "bits": 15,
+            "rule": "A2"
+        },
+        {
+            "prefix": 19394,
+            "binary": "100101111000010",
+            "bits": 15,
+            "rule": "A2"
+        },
+        {
+            "prefix": 19418,
+            "binary": "100101111011010",
+            "bits": 15,
+            "rule": "A2"
+        },
+        {
+            "prefix": 19434,
+            "binary": "100101111101010",
+            "bits": 15,
+            "rule": "A2"
+        },
+        {
+            "prefix": 19482,
+            "binary": "100110000011010",
+            "bits": 15,
+            "rule": "A2"
+        },
+        {
+            "prefix": 19494,
+            "binary": "100110000100110",
+            "bits": 15,
+            "rule": "A2"
+        },
+        {
+            "prefix": 19531,
+            "binary": "100110001001011",
+            "bits": 15,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 19634,
+            "binary": "100110010110010",
+            "bits": 15,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 20171,
+            "binary": "100111011001011",
+            "bits": 15,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 20180,
+            "binary": "100111011010100",
+            "bits": 15,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 20186,
+            "binary": "100111011011010",
+            "bits": 15,
+            "rule": "A2"
+        },
+        {
+            "prefix": 20293,
+            "binary": "100111101000101",
+            "bits": 15,
+            "rule": "A2"
+        },
+        {
+            "prefix": 20305,
+            "binary": "100111101010001",
+            "bits": 15,
+            "rule": "A2"
+        },
+        {
+            "prefix": 20307,
+            "binary": "100111101010011",
+            "bits": 15,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 20317,
+            "binary": "100111101011101",
+            "bits": 15,
+            "rule": "A2"
+        },
+        {
+            "prefix": 20385,
+            "binary": "100111110100001",
+            "bits": 15,
+            "rule": "A2"
+        },
+        {
+            "prefix": 20387,
+            "binary": "100111110100011",
+            "bits": 15,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 20392,
+            "binary": "100111110101000",
+            "bits": 15,
+            "rule": "A2"
+        },
+        {
+            "prefix": 20534,
+            "binary": "101000000110110",
+            "bits": 15,
+            "rule": "A1"
+        },
+        {
+            "prefix": 20549,
+            "binary": "101000001000101",
+            "bits": 15,
+            "rule": "A1"
+        },
+        {
+            "prefix": 20570,
+            "binary": "101000001011010",
+            "bits": 15,
+            "rule": "A1"
+        },
+        {
+            "prefix": 20605,
+            "binary": "101000001111101",
+            "bits": 15,
+            "rule": "A1"
+        },
+        {
+            "prefix": 20609,
+            "binary": "101000010000001",
+            "bits": 15,
+            "rule": "A1"
+        },
+        {
+            "prefix": 20624,
+            "binary": "101000010010000",
+            "bits": 15,
+            "rule": "A1"
+        },
+        {
+            "prefix": 20627,
+            "binary": "101000010010011",
+            "bits": 15,
+            "rule": "A1"
+        },
+        {
+            "prefix": 20695,
+            "binary": "101000011010111",
+            "bits": 15,
+            "rule": "A1"
+        },
+        {
+            "prefix": 20700,
+            "binary": "101000011011100",
+            "bits": 15,
+            "rule": "A1"
+        },
+        {
+            "prefix": 20725,
+            "binary": "101000011110101",
+            "bits": 15,
+            "rule": "A1"
+        },
+        {
+            "prefix": 20737,
+            "binary": "101000100000001",
+            "bits": 15,
+            "rule": "A1"
+        },
+        {
+            "prefix": 20752,
+            "binary": "101000100010000",
+            "bits": 15,
+            "rule": "A1"
+        },
+        {
+            "prefix": 20755,
+            "binary": "101000100010011",
+            "bits": 15,
+            "rule": "A1"
+        },
+        {
+            "prefix": 20828,
+            "binary": "101000101011100",
+            "bits": 15,
+            "rule": "A1"
+        },
+        {
+            "prefix": 20837,
+            "binary": "101000101100101",
+            "bits": 15,
+            "rule": "A1"
+        },
+        {
+            "prefix": 20846,
+            "binary": "101000101101110",
+            "bits": 15,
+            "rule": "A1"
+        },
+        {
+            "prefix": 20965,
+            "binary": "101000111100101",
+            "bits": 15,
+            "rule": "A1"
+        },
+        {
+            "prefix": 20977,
+            "binary": "101000111110001",
+            "bits": 15,
+            "rule": "A1"
+        },
+        {
+            "prefix": 20986,
+            "binary": "101000111111010",
+            "bits": 15,
+            "rule": "A1"
+        },
+        {
+            "prefix": 20993,
+            "binary": "101001000000001",
+            "bits": 15,
+            "rule": "A1"
+        },
+        {
+            "prefix": 21018,
+            "binary": "101001000011010",
+            "bits": 15,
+            "rule": "A1"
+        },
+        {
+            "prefix": 21030,
+            "binary": "101001000100110",
+            "bits": 15,
+            "rule": "A1"
+        },
+        {
+            "prefix": 21053,
+            "binary": "101001000111101",
+            "bits": 15,
+            "rule": "A1"
+        },
+        {
+            "prefix": 21065,
+            "binary": "101001001001001",
+            "bits": 15,
+            "rule": "A1"
+        },
+        {
+            "prefix": 21337,
+            "binary": "101001101011001",
+            "bits": 15,
+            "rule": "A1"
+        },
+        {
+            "prefix": 21364,
+            "binary": "101001101110100",
+            "bits": 15,
+            "rule": "A1"
+        },
+        {
+            "prefix": 21395,
+            "binary": "101001110010011",
+            "bits": 15,
+            "rule": "A1"
+        },
+        {
+            "prefix": 21399,
+            "binary": "101001110010111",
+            "bits": 15,
+            "rule": "A1"
+        },
+        {
+            "prefix": 21411,
+            "binary": "101001110100011",
+            "bits": 15,
+            "rule": "A1"
+        },
+        {
+            "prefix": 21432,
+            "binary": "101001110111000",
+            "bits": 15,
+            "rule": "A1"
+        },
+        {
+            "prefix": 21449,
+            "binary": "101001111001001",
+            "bits": 15,
+            "rule": "A1"
+        },
+        {
+            "prefix": 21457,
+            "binary": "101001111010001",
+            "bits": 15,
+            "rule": "A1"
+        },
+        {
+            "prefix": 21464,
+            "binary": "101001111011000",
+            "bits": 15,
+            "rule": "A1"
+        },
+        {
+            "prefix": 21469,
+            "binary": "101001111011101",
+            "bits": 15,
+            "rule": "A1"
+        },
+        {
+            "prefix": 21482,
+            "binary": "101001111101010",
+            "bits": 15,
+            "rule": "A1"
+        },
+        {
+            "prefix": 21489,
+            "binary": "101001111110001",
+            "bits": 15,
+            "rule": "A1"
+        },
+        {
+            "prefix": 21499,
+            "binary": "101001111111011",
+            "bits": 15,
+            "rule": "A1"
+        },
+        {
+            "prefix": 21505,
+            "binary": "101010000000001",
+            "bits": 15,
+            "rule": "A1"
+        },
+        {
+            "prefix": 21530,
+            "binary": "101010000011010",
+            "bits": 15,
+            "rule": "A1"
+        },
+        {
+            "prefix": 21542,
+            "binary": "101010000100110",
+            "bits": 15,
+            "rule": "A1"
+        },
+        {
+            "prefix": 21682,
+            "binary": "101010010110010",
+            "bits": 15,
+            "rule": "A1"
+        },
+        {
+            "prefix": 21861,
+            "binary": "101010101100101",
+            "bits": 15,
+            "rule": "A1"
+        },
+        {
+            "prefix": 21866,
+            "binary": "101010101101010",
+            "bits": 15,
+            "rule": "A1"
+        },
+        {
+            "prefix": 21928,
+            "binary": "101010110101000",
+            "bits": 15,
+            "rule": "A1"
+        },
+        {
+            "prefix": 21933,
+            "binary": "101010110101101",
+            "bits": 15,
+            "rule": "A1"
+        },
+        {
+            "prefix": 22225,
+            "binary": "101011011010001",
+            "bits": 15,
+            "rule": "A1"
+        },
+        {
+            "prefix": 22405,
+            "binary": "101011110000101",
+            "bits": 15,
+            "rule": "A1"
+        },
+        {
+            "prefix": 22409,
+            "binary": "101011110001001",
+            "bits": 15,
+            "rule": "A1"
+        },
+        {
+            "prefix": 22417,
+            "binary": "101011110010001",
+            "bits": 15,
+            "rule": "A1"
+        },
+        {
+            "prefix": 22429,
+            "binary": "101011110011101",
+            "bits": 15,
+            "rule": "A1"
+        },
+        {
+            "prefix": 22439,
+            "binary": "101011110100111",
+            "bits": 15,
+            "rule": "A1"
+        },
+        {
+            "prefix": 22450,
+            "binary": "101011110110010",
+            "bits": 15,
+            "rule": "A1"
+        },
+        {
+            "prefix": 22459,
+            "binary": "101011110111011",
+            "bits": 15,
+            "rule": "A1"
+        },
+        {
+            "prefix": 22465,
+            "binary": "101011111000001",
+            "bits": 15,
+            "rule": "A1"
+        },
+        {
+            "prefix": 22491,
+            "binary": "101011111011011",
+            "bits": 15,
+            "rule": "A1"
+        },
+        {
+            "prefix": 22497,
+            "binary": "101011111100001",
+            "bits": 15,
+            "rule": "A1"
+        },
+        {
+            "prefix": 22508,
+            "binary": "101011111101100",
+            "bits": 15,
+            "rule": "A1"
+        },
+        {
+            "prefix": 22525,
+            "binary": "101011111111101",
+            "bits": 15,
+            "rule": "A1"
+        },
+        {
+            "prefix": 22529,
+            "binary": "101100000000001",
+            "bits": 15,
+            "rule": "A1"
+        },
+        {
+            "prefix": 22587,
+            "binary": "101100000111011",
+            "bits": 15,
+            "rule": "A1"
+        },
+        {
+            "prefix": 22679,
+            "binary": "101100010010111",
+            "bits": 15,
+            "rule": "A1"
+        },
+        {
+            "prefix": 22684,
+            "binary": "101100010011100",
+            "bits": 15,
+            "rule": "A1"
+        },
+        {
+            "prefix": 23362,
+            "binary": "101101101000010",
+            "bits": 15,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 23365,
+            "binary": "101101101000101",
+            "bits": 15,
+            "rule": "A2"
+        },
+        {
+            "prefix": 23441,
+            "binary": "101101110010001",
+            "bits": 15,
+            "rule": "A2"
+        },
+        {
+            "prefix": 23443,
+            "binary": "101101110010011",
+            "bits": 15,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 23448,
+            "binary": "101101110011000",
+            "bits": 15,
+            "rule": "A2"
+        },
+        {
+            "prefix": 23462,
+            "binary": "101101110100110",
+            "bits": 15,
+            "rule": "A2"
+        },
+        {
+            "prefix": 23467,
+            "binary": "101101110101011",
+            "bits": 15,
+            "rule": "A2"
+        },
+        {
+            "prefix": 23602,
+            "binary": "101110000110010",
+            "bits": 15,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 23605,
+            "binary": "101110000110101",
+            "bits": 15,
+            "rule": "A2"
+        },
+        {
+            "prefix": 23607,
+            "binary": "101110000110111",
+            "bits": 15,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 23635,
+            "binary": "101110001010011",
+            "bits": 15,
+            "rule": "A2"
+        },
+        {
+            "prefix": 23749,
+            "binary": "101110011000101",
+            "bits": 15,
+            "rule": "A2"
+        },
+        {
+            "prefix": 23761,
+            "binary": "101110011010001",
+            "bits": 15,
+            "rule": "A2"
+        },
+        {
+            "prefix": 23763,
+            "binary": "101110011010011",
+            "bits": 15,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 23810,
+            "binary": "101110100000010",
+            "bits": 15,
+            "rule": "A2"
+        },
+        {
+            "prefix": 24009,
+            "binary": "101110111001001",
+            "bits": 15,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 24010,
+            "binary": "101110111001010",
+            "bits": 15,
+            "rule": "A2"
+        },
+        {
+            "prefix": 24074,
+            "binary": "101111000001010",
+            "bits": 15,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 24084,
+            "binary": "101111000010100",
+            "bits": 15,
+            "rule": "A2"
+        },
+        {
+            "prefix": 24121,
+            "binary": "101111000111001",
+            "bits": 15,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 24130,
+            "binary": "101111001000010",
+            "bits": 15,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 24133,
+            "binary": "101111001000101",
+            "bits": 15,
+            "rule": "A2"
+        },
+        {
+            "prefix": 24135,
+            "binary": "101111001000111",
+            "bits": 15,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 24140,
+            "binary": "101111001001100",
+            "bits": 15,
+            "rule": "A2"
+        },
+        {
+            "prefix": 24157,
+            "binary": "101111001011101",
+            "bits": 15,
+            "rule": "A2"
+        },
+        {
+            "prefix": 24209,
+            "binary": "101111010010001",
+            "bits": 15,
+            "rule": "A2"
+        },
+        {
+            "prefix": 24211,
+            "binary": "101111010010011",
+            "bits": 15,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 24216,
+            "binary": "101111010011000",
+            "bits": 15,
+            "rule": "A2"
+        },
+        {
+            "prefix": 24251,
+            "binary": "101111010111011",
+            "bits": 15,
+            "rule": "A2"
+        },
+        {
+            "prefix": 24398,
+            "binary": "101111101001110",
+            "bits": 15,
+            "rule": "A2"
+        },
+        {
+            "prefix": 24403,
+            "binary": "101111101010011",
+            "bits": 15,
+            "rule": "A2"
+        },
+        {
+            "prefix": 24428,
+            "binary": "101111101101100",
+            "bits": 15,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 24434,
+            "binary": "101111101110010",
+            "bits": 15,
+            "rule": "A2"
+        },
+        {
+            "prefix": 24580,
+            "binary": "110000000000100",
+            "bits": 15,
+            "rule": "A2"
+        },
+        {
+            "prefix": 24582,
+            "binary": "110000000000110",
+            "bits": 15,
+            "rule": "A2"
+        },
+        {
+            "prefix": 24596,
+            "binary": "110000000010100",
+            "bits": 15,
+            "rule": "A2"
+        },
+        {
+            "prefix": 25026,
+            "binary": "110000111000010",
+            "bits": 15,
+            "rule": "A2"
+        },
+        {
+            "prefix": 25035,
+            "binary": "110000111001011",
+            "bits": 15,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 25058,
+            "binary": "110000111100010",
+            "bits": 15,
+            "rule": "A2"
+        },
+        {
+            "prefix": 25082,
+            "binary": "110000111111010",
+            "bits": 15,
+            "rule": "A2"
+        },
+        {
+            "prefix": 25922,
+            "binary": "110010101000010",
+            "bits": 15,
+            "rule": "A2"
+        },
+        {
+            "prefix": 25931,
+            "binary": "110010101001011",
+            "bits": 15,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 25954,
+            "binary": "110010101100010",
+            "bits": 15,
+            "rule": "A2"
+        },
+        {
+            "prefix": 25978,
+            "binary": "110010101111010",
+            "bits": 15,
+            "rule": "A2"
+        },
+        {
+            "prefix": 26408,
+            "binary": "110011100101000",
+            "bits": 15,
+            "rule": "A2"
+        },
+        {
+            "prefix": 26482,
+            "binary": "110011101110010",
+            "bits": 15,
+            "rule": "A2"
+        },
+        {
+            "prefix": 26498,
+            "binary": "110011110000010",
+            "bits": 15,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 26501,
+            "binary": "110011110000101",
+            "bits": 15,
+            "rule": "A2"
+        },
+        {
+            "prefix": 26503,
+            "binary": "110011110000111",
+            "bits": 15,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 26508,
+            "binary": "110011110001100",
+            "bits": 15,
+            "rule": "A2"
+        },
+        {
+            "prefix": 26525,
+            "binary": "110011110011101",
+            "bits": 15,
+            "rule": "A2"
+        },
+        {
+            "prefix": 26546,
+            "binary": "110011110110010",
+            "bits": 15,
+            "rule": "A2"
+        },
+        {
+            "prefix": 26604,
+            "binary": "110011111101100",
+            "bits": 15,
+            "rule": "A2"
+        },
+        {
+            "prefix": 26613,
+            "binary": "110011111110101",
+            "bits": 15,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 26621,
+            "binary": "110011111111101",
+            "bits": 15,
+            "rule": "A2"
+        },
+        {
+            "prefix": 29992,
+            "binary": "111010100101000",
+            "bits": 15,
+            "rule": "A2"
+        },
+        {
+            "prefix": 30066,
+            "binary": "111010101110010",
+            "bits": 15,
+            "rule": "A2"
+        },
+        {
+            "prefix": 30082,
+            "binary": "111010110000010",
+            "bits": 15,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 30085,
+            "binary": "111010110000101",
+            "bits": 15,
+            "rule": "A2"
+        },
+        {
+            "prefix": 30087,
+            "binary": "111010110000111",
+            "bits": 15,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 30092,
+            "binary": "111010110001100",
+            "bits": 15,
+            "rule": "A2"
+        },
+        {
+            "prefix": 30109,
+            "binary": "111010110011101",
+            "bits": 15,
+            "rule": "A2"
+        },
+        {
+            "prefix": 30130,
+            "binary": "111010110110010",
+            "bits": 15,
+            "rule": "A2"
+        },
+        {
+            "prefix": 30188,
+            "binary": "111010111101100",
+            "bits": 15,
+            "rule": "A2"
+        },
+        {
+            "prefix": 30197,
+            "binary": "111010111110101",
+            "bits": 15,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 30205,
+            "binary": "111010111111101",
+            "bits": 15,
+            "rule": "A2"
+        },
+        {
+            "prefix": 31794,
+            "binary": "111110000110010",
+            "bits": 15,
+            "rule": "A2"
+        },
+        {
+            "prefix": 31811,
+            "binary": "111110001000011",
+            "bits": 15,
+            "rule": "A2"
+        },
+        {
+            "prefix": 31835,
+            "binary": "111110001011011",
+            "bits": 15,
+            "rule": "A2"
+        },
+        {
+            "prefix": 31840,
+            "binary": "111110001100000",
+            "bits": 15,
+            "rule": "A2"
+        },
+        {
+            "prefix": 31860,
+            "binary": "111110001110100",
+            "bits": 15,
+            "rule": "A2"
+        },
+        {
+            "prefix": 31862,
+            "binary": "111110001110110",
+            "bits": 15,
+            "rule": "A2"
+        },
+        {
+            "prefix": 31867,
+            "binary": "111110001111011",
+            "bits": 15,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 31875,
+            "binary": "111110010000011",
+            "bits": 15,
+            "rule": "A2"
+        },
+        {
+            "prefix": 31908,
+            "binary": "111110010100100",
+            "bits": 15,
+            "rule": "A2"
+        },
+        {
+            "prefix": 31914,
+            "binary": "111110010101010",
+            "bits": 15,
+            "rule": "A2"
+        },
+        {
+            "prefix": 32003,
+            "binary": "111110100000011",
+            "bits": 15,
+            "rule": "A2"
+        },
+        {
+            "prefix": 32034,
+            "binary": "111110100100010",
+            "bits": 15,
+            "rule": "A2"
+        },
+        {
+            "prefix": 32053,
+            "binary": "111110100110101",
+            "bits": 15,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 32056,
+            "binary": "111110100111000",
+            "bits": 15,
+            "rule": "A2"
+        },
+        {
+            "prefix": 32063,
+            "binary": "111110100111111",
+            "bits": 15,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 32108,
+            "binary": "111110101101100",
+            "bits": 15,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 32143,
+            "binary": "111110110001111",
+            "bits": 15,
+            "rule": "A2"
+        },
+        {
+            "prefix": 32144,
+            "binary": "111110110010000",
+            "bits": 15,
+            "rule": "A2"
+        },
+        {
+            "prefix": 32155,
+            "binary": "111110110011011",
+            "bits": 15,
+            "rule": "A2"
+        },
+        {
+            "prefix": 32245,
+            "binary": "111110111110101",
+            "bits": 15,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 32246,
+            "binary": "111110111110110",
+            "bits": 15,
+            "rule": "A2"
+        },
+        {
+            "prefix": 32251,
+            "binary": "111110111111011",
+            "bits": 15,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 32252,
+            "binary": "111110111111100",
+            "bits": 15,
+            "rule": "A2"
+        },
+        {
+            "prefix": 32273,
+            "binary": "111111000010001",
+            "bits": 15,
+            "rule": "A2"
+        },
+        {
+            "prefix": 32275,
+            "binary": "111111000010011",
+            "bits": 15,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 32280,
+            "binary": "111111000011000",
+            "bits": 15,
+            "rule": "A2"
+        },
+        {
+            "prefix": 32315,
+            "binary": "111111000111011",
+            "bits": 15,
+            "rule": "A2"
+        },
+        {
+            "prefix": 32354,
+            "binary": "111111001100010",
+            "bits": 15,
+            "rule": "A2"
+        },
+        {
+            "prefix": 32363,
+            "binary": "111111001101011",
+            "bits": 15,
+            "rule": "A2"
+        },
+        {
+            "prefix": 32402,
+            "binary": "111111010010010",
+            "bits": 15,
+            "rule": "A2"
+        },
+        {
+            "prefix": 32460,
+            "binary": "111111011001100",
+            "bits": 15,
+            "rule": "A2"
+        },
+        {
+            "prefix": 32469,
+            "binary": "111111011010101",
+            "bits": 15,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 32477,
+            "binary": "111111011011101",
+            "bits": 15,
+            "rule": "A2"
+        },
+        {
+            "prefix": 32694,
+            "binary": "111111110110110",
+            "bits": 15,
+            "rule": "A2"
+        },
+        {
+            "prefix": 32707,
+            "binary": "111111111000011",
+            "bits": 15,
+            "rule": "A2"
+        },
+        {
+            "prefix": 32708,
+            "binary": "111111111000100",
+            "bits": 15,
+            "rule": "A2"
+        },
+        {
+            "prefix": 32713,
+            "binary": "111111111001001",
+            "bits": 15,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 32716,
+            "binary": "111111111001100",
+            "bits": 15,
+            "rule": "A2"
+        },
+        {
+            "prefix": 32736,
+            "binary": "111111111100000",
+            "bits": 15,
+            "rule": "A2"
+        },
+        {
+            "prefix": 32755,
+            "binary": "111111111110011",
+            "bits": 15,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 35996,
+            "binary": "1000110010011100",
+            "bits": 16,
+            "rule": "A2"
+        },
+        {
+            "prefix": 36011,
+            "binary": "1000110010101011",
+            "bits": 16,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 36081,
+            "binary": "1000110011110001",
+            "bits": 16,
+            "rule": "A2"
+        },
+        {
+            "prefix": 36083,
+            "binary": "1000110011110011",
+            "bits": 16,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 36088,
+            "binary": "1000110011111000",
+            "bits": 16,
+            "rule": "A2"
+        },
+        {
+            "prefix": 36226,
+            "binary": "1000110110000010",
+            "bits": 16,
+            "rule": "A2"
+        },
+        {
+            "prefix": 36235,
+            "binary": "1000110110001011",
+            "bits": 16,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 36394,
+            "binary": "1000111000101010",
+            "bits": 16,
+            "rule": "A2"
+        },
+        {
+            "prefix": 36435,
+            "binary": "1000111001010011",
+            "bits": 16,
+            "rule": "A2"
+        },
+        {
+            "prefix": 36490,
+            "binary": "1000111010001010",
+            "bits": 16,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 36500,
+            "binary": "1000111010010100",
+            "bits": 16,
+            "rule": "A2"
+        },
+        {
+            "prefix": 36537,
+            "binary": "1000111010111001",
+            "bits": 16,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 36546,
+            "binary": "1000111011000010",
+            "bits": 16,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 36549,
+            "binary": "1000111011000101",
+            "bits": 16,
+            "rule": "A2"
+        },
+        {
+            "prefix": 36551,
+            "binary": "1000111011000111",
+            "bits": 16,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 36556,
+            "binary": "1000111011001100",
+            "bits": 16,
+            "rule": "A2"
+        },
+        {
+            "prefix": 36607,
+            "binary": "1000111011111111",
+            "bits": 16,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 36610,
+            "binary": "1000111100000010",
+            "bits": 16,
+            "rule": "A2"
+        },
+        {
+            "prefix": 36619,
+            "binary": "1000111100001011",
+            "bits": 16,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 36642,
+            "binary": "1000111100100010",
+            "bits": 16,
+            "rule": "A2"
+        },
+        {
+            "prefix": 36658,
+            "binary": "1000111100110010",
+            "bits": 16,
+            "rule": "A2"
+        },
+        {
+            "prefix": 36675,
+            "binary": "1000111101000011",
+            "bits": 16,
+            "rule": "A2"
+        },
+        {
+            "prefix": 36699,
+            "binary": "1000111101011011",
+            "bits": 16,
+            "rule": "A2"
+        },
+        {
+            "prefix": 36704,
+            "binary": "1000111101100000",
+            "bits": 16,
+            "rule": "A2"
+        },
+        {
+            "prefix": 36724,
+            "binary": "1000111101110100",
+            "bits": 16,
+            "rule": "A2"
+        },
+        {
+            "prefix": 36726,
+            "binary": "1000111101110110",
+            "bits": 16,
+            "rule": "A2"
+        },
+        {
+            "prefix": 36731,
+            "binary": "1000111101111011",
+            "bits": 16,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 36895,
+            "binary": "1001000000011111",
+            "bits": 16,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 36896,
+            "binary": "1001000000100000",
+            "bits": 16,
+            "rule": "A2"
+        },
+        {
+            "prefix": 36918,
+            "binary": "1001000000110110",
+            "bits": 16,
+            "rule": "A2"
+        },
+        {
+            "prefix": 36921,
+            "binary": "1001000000111001",
+            "bits": 16,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 36927,
+            "binary": "1001000000111111",
+            "bits": 16,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 36928,
+            "binary": "1001000001000000",
+            "bits": 16,
+            "rule": "A2"
+        },
+        {
+            "prefix": 36933,
+            "binary": "1001000001000101",
+            "bits": 16,
+            "rule": "A2"
+        },
+        {
+            "prefix": 36950,
+            "binary": "1001000001010110",
+            "bits": 16,
+            "rule": "A2"
+        },
+        {
+            "prefix": 36953,
+            "binary": "1001000001011001",
+            "bits": 16,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 36954,
+            "binary": "1001000001011010",
+            "bits": 16,
+            "rule": "A2"
+        },
+        {
+            "prefix": 36986,
+            "binary": "1001000001111010",
+            "bits": 16,
+            "rule": "A2"
+        },
+        {
+            "prefix": 37008,
+            "binary": "1001000010010000",
+            "bits": 16,
+            "rule": "A2"
+        },
+        {
+            "prefix": 37084,
+            "binary": "1001000011011100",
+            "bits": 16,
+            "rule": "A2"
+        },
+        {
+            "prefix": 37136,
+            "binary": "1001000100010000",
+            "bits": 16,
+            "rule": "A2"
+        },
+        {
+            "prefix": 37212,
+            "binary": "1001000101011100",
+            "bits": 16,
+            "rule": "A2"
+        },
+        {
+            "prefix": 37230,
+            "binary": "1001000101101110",
+            "bits": 16,
+            "rule": "A2"
+        },
+        {
+            "prefix": 37330,
+            "binary": "1001000111010010",
+            "bits": 16,
+            "rule": "A2"
+        },
+        {
+            "prefix": 37346,
+            "binary": "1001000111100010",
+            "bits": 16,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 37349,
+            "binary": "1001000111100101",
+            "bits": 16,
+            "rule": "A2"
+        },
+        {
+            "prefix": 37351,
+            "binary": "1001000111100111",
+            "bits": 16,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 37356,
+            "binary": "1001000111101100",
+            "bits": 16,
+            "rule": "A2"
+        },
+        {
+            "prefix": 37402,
+            "binary": "1001001000011010",
+            "bits": 16,
+            "rule": "A2"
+        },
+        {
+            "prefix": 37414,
+            "binary": "1001001000100110",
+            "bits": 16,
+            "rule": "A2"
+        },
+        {
+            "prefix": 37434,
+            "binary": "1001001000111010",
+            "bits": 16,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 37437,
+            "binary": "1001001000111101",
+            "bits": 16,
+            "rule": "A2"
+        },
+        {
+            "prefix": 37439,
+            "binary": "1001001000111111",
+            "bits": 16,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 37515,
+            "binary": "1001001010001011",
+            "bits": 16,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 37554,
+            "binary": "1001001010110010",
+            "bits": 16,
+            "rule": "A2"
+        },
+        {
+            "prefix": 37556,
+            "binary": "1001001010110100",
+            "bits": 16,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 37706,
+            "binary": "1001001101001010",
+            "bits": 16,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 37748,
+            "binary": "1001001101110100",
+            "bits": 16,
+            "rule": "A2"
+        },
+        {
+            "prefix": 37866,
+            "binary": "1001001111101010",
+            "bits": 16,
+            "rule": "A2"
+        },
+        {
+            "prefix": 37914,
+            "binary": "1001010000011010",
+            "bits": 16,
+            "rule": "A2"
+        },
+        {
+            "prefix": 37926,
+            "binary": "1001010000100110",
+            "bits": 16,
+            "rule": "A2"
+        },
+        {
+            "prefix": 37963,
+            "binary": "1001010001001011",
+            "bits": 16,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 38066,
+            "binary": "1001010010110010",
+            "bits": 16,
+            "rule": "A2"
+        },
+        {
+            "prefix": 38068,
+            "binary": "1001010010110100",
+            "bits": 16,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 38250,
+            "binary": "1001010101101010",
+            "bits": 16,
+            "rule": "A2"
+        },
+        {
+            "prefix": 38312,
+            "binary": "1001010110101000",
+            "bits": 16,
+            "rule": "A2"
+        },
+        {
+            "prefix": 38603,
+            "binary": "1001011011001011",
+            "bits": 16,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 38609,
+            "binary": "1001011011010001",
+            "bits": 16,
+            "rule": "A2"
+        },
+        {
+            "prefix": 38612,
+            "binary": "1001011011010100",
+            "bits": 16,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 38616,
+            "binary": "1001011011011000",
+            "bits": 16,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 38713,
+            "binary": "1001011100111001",
+            "bits": 16,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 38722,
+            "binary": "1001011101000010",
+            "bits": 16,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 38725,
+            "binary": "1001011101000101",
+            "bits": 16,
+            "rule": "A2"
+        },
+        {
+            "prefix": 38727,
+            "binary": "1001011101000111",
+            "bits": 16,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 38732,
+            "binary": "1001011101001100",
+            "bits": 16,
+            "rule": "A2"
+        },
+        {
+            "prefix": 38749,
+            "binary": "1001011101011101",
+            "bits": 16,
+            "rule": "A2"
+        },
+        {
+            "prefix": 38801,
+            "binary": "1001011110010001",
+            "bits": 16,
+            "rule": "A2"
+        },
+        {
+            "prefix": 38803,
+            "binary": "1001011110010011",
+            "bits": 16,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 38808,
+            "binary": "1001011110011000",
+            "bits": 16,
+            "rule": "A2"
+        },
+        {
+            "prefix": 38843,
+            "binary": "1001011110111011",
+            "bits": 16,
+            "rule": "A2"
+        },
+        {
+            "prefix": 38875,
+            "binary": "1001011111011011",
+            "bits": 16,
+            "rule": "A2"
+        },
+        {
+            "prefix": 38971,
+            "binary": "1001100000111011",
+            "bits": 16,
+            "rule": "A2"
+        },
+        {
+            "prefix": 38987,
+            "binary": "1001100001001011",
+            "bits": 16,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 39068,
+            "binary": "1001100010011100",
+            "bits": 16,
+            "rule": "A2"
+        },
+        {
+            "prefix": 39083,
+            "binary": "1001100010101011",
+            "bits": 16,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 39196,
+            "binary": "1001100100011100",
+            "bits": 16,
+            "rule": "A2"
+        },
+        {
+            "prefix": 39211,
+            "binary": "1001100100101011",
+            "bits": 16,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 39274,
+            "binary": "1001100101101010",
+            "bits": 16,
+            "rule": "A2"
+        },
+        {
+            "prefix": 39296,
+            "binary": "1001100110000000",
+            "bits": 16,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 40339,
+            "binary": "1001110110010011",
+            "bits": 16,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 40344,
+            "binary": "1001110110011000",
+            "bits": 16,
+            "rule": "A2"
+        },
+        {
+            "prefix": 40356,
+            "binary": "1001110110100100",
+            "bits": 16,
+            "rule": "A2"
+        },
+        {
+            "prefix": 40362,
+            "binary": "1001110110101010",
+            "bits": 16,
+            "rule": "A2"
+        },
+        {
+            "prefix": 40379,
+            "binary": "1001110110111011",
+            "bits": 16,
+            "rule": "A2"
+        },
+        {
+            "prefix": 40562,
+            "binary": "1001111001110010",
+            "bits": 16,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 40578,
+            "binary": "1001111010000010",
+            "bits": 16,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 40581,
+            "binary": "1001111010000101",
+            "bits": 16,
+            "rule": "A2"
+        },
+        {
+            "prefix": 40624,
+            "binary": "1001111010110000",
+            "bits": 16,
+            "rule": "A2"
+        },
+        {
+            "prefix": 40633,
+            "binary": "1001111010111001",
+            "bits": 16,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 40713,
+            "binary": "1001111100001001",
+            "bits": 16,
+            "rule": "A2"
+        },
+        {
+            "prefix": 40715,
+            "binary": "1001111100001011",
+            "bits": 16,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 40716,
+            "binary": "1001111100001100",
+            "bits": 16,
+            "rule": "A2"
+        },
+        {
+            "prefix": 40720,
+            "binary": "1001111100010000",
+            "bits": 16,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 40764,
+            "binary": "1001111100111100",
+            "bits": 16,
+            "rule": "A2"
+        },
+        {
+            "prefix": 40786,
+            "binary": "1001111101010010",
+            "bits": 16,
+            "rule": "A2"
+        },
+        {
+            "prefix": 40792,
+            "binary": "1001111101011000",
+            "bits": 16,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 40810,
+            "binary": "1001111101101010",
+            "bits": 16,
+            "rule": "A2"
+        },
+        {
+            "prefix": 40829,
+            "binary": "1001111101111101",
+            "bits": 16,
+            "rule": "A2"
+        },
+        {
+            "prefix": 41025,
+            "binary": "1010000001000001",
+            "bits": 16,
+            "rule": "A1"
+        },
+        {
+            "prefix": 41026,
+            "binary": "1010000001000010",
+            "bits": 16,
+            "rule": "A1"
+        },
+        {
+            "prefix": 41084,
+            "binary": "1010000001111100",
+            "bits": 16,
+            "rule": "A1"
+        },
+        {
+            "prefix": 41089,
+            "binary": "1010000010000001",
+            "bits": 16,
+            "rule": "A1"
+        },
+        {
+            "prefix": 41090,
+            "binary": "1010000010000010",
+            "bits": 16,
+            "rule": "A1"
+        },
+        {
+            "prefix": 41139,
+            "binary": "1010000010110011",
+            "bits": 16,
+            "rule": "A1"
+        },
+        {
+            "prefix": 41142,
+            "binary": "1010000010110110",
+            "bits": 16,
+            "rule": "A1"
+        },
+        {
+            "prefix": 41205,
+            "binary": "1010000011110101",
+            "bits": 16,
+            "rule": "A1"
+        },
+        {
+            "prefix": 41209,
+            "binary": "1010000011111001",
+            "bits": 16,
+            "rule": "A1"
+        },
+        {
+            "prefix": 41212,
+            "binary": "1010000011111100",
+            "bits": 16,
+            "rule": "A1"
+        },
+        {
+            "prefix": 41217,
+            "binary": "1010000100000001",
+            "bits": 16,
+            "rule": "A1"
+        },
+        {
+            "prefix": 41228,
+            "binary": "1010000100001100",
+            "bits": 16,
+            "rule": "A1"
+        },
+        {
+            "prefix": 41253,
+            "binary": "1010000100100101",
+            "bits": 16,
+            "rule": "A1"
+        },
+        {
+            "prefix": 41262,
+            "binary": "1010000100101110",
+            "bits": 16,
+            "rule": "A1"
+        },
+        {
+            "prefix": 41286,
+            "binary": "1010000101000110",
+            "bits": 16,
+            "rule": "A1"
+        },
+        {
+            "prefix": 41386,
+            "binary": "1010000110101010",
+            "bits": 16,
+            "rule": "A1"
+        },
+        {
+            "prefix": 41389,
+            "binary": "1010000110101101",
+            "bits": 16,
+            "rule": "A1"
+        },
+        {
+            "prefix": 41442,
+            "binary": "1010000111100010",
+            "bits": 16,
+            "rule": "A1"
+        },
+        {
+            "prefix": 41445,
+            "binary": "1010000111100101",
+            "bits": 16,
+            "rule": "A1"
+        },
+        {
+            "prefix": 41455,
+            "binary": "1010000111101111",
+            "bits": 16,
+            "rule": "A1"
+        },
+        {
+            "prefix": 41460,
+            "binary": "1010000111110100",
+            "bits": 16,
+            "rule": "A1"
+        },
+        {
+            "prefix": 41465,
+            "binary": "1010000111111001",
+            "bits": 16,
+            "rule": "A1"
+        },
+        {
+            "prefix": 41466,
+            "binary": "1010000111111010",
+            "bits": 16,
+            "rule": "A1"
+        },
+        {
+            "prefix": 41473,
+            "binary": "1010001000000001",
+            "bits": 16,
+            "rule": "A1"
+        },
+        {
+            "prefix": 41484,
+            "binary": "1010001000001100",
+            "bits": 16,
+            "rule": "A1"
+        },
+        {
+            "prefix": 41509,
+            "binary": "1010001000100101",
+            "bits": 16,
+            "rule": "A1"
+        },
+        {
+            "prefix": 41542,
+            "binary": "1010001001000110",
+            "bits": 16,
+            "rule": "A1"
+        },
+        {
+            "prefix": 41653,
+            "binary": "1010001010110101",
+            "bits": 16,
+            "rule": "A1"
+        },
+        {
+            "prefix": 41670,
+            "binary": "1010001011000110",
+            "bits": 16,
+            "rule": "A1"
+        },
+        {
+            "prefix": 41673,
+            "binary": "1010001011001001",
+            "bits": 16,
+            "rule": "A1"
+        },
+        {
+            "prefix": 41694,
+            "binary": "1010001011011110",
+            "bits": 16,
+            "rule": "A1"
+        },
+        {
+            "prefix": 41925,
+            "binary": "1010001111000101",
+            "bits": 16,
+            "rule": "A1"
+        },
+        {
+            "prefix": 41937,
+            "binary": "1010001111010001",
+            "bits": 16,
+            "rule": "A1"
+        },
+        {
+            "prefix": 41944,
+            "binary": "1010001111011000",
+            "bits": 16,
+            "rule": "A1"
+        },
+        {
+            "prefix": 41953,
+            "binary": "1010001111100001",
+            "bits": 16,
+            "rule": "A1"
+        },
+        {
+            "prefix": 41979,
+            "binary": "1010001111111011",
+            "bits": 16,
+            "rule": "A1"
+        },
+        {
+            "prefix": 41985,
+            "binary": "1010010000000001",
+            "bits": 16,
+            "rule": "A1"
+        },
+        {
+            "prefix": 42043,
+            "binary": "1010010000111011",
+            "bits": 16,
+            "rule": "A1"
+        },
+        {
+            "prefix": 42098,
+            "binary": "1010010001110010",
+            "bits": 16,
+            "rule": "A1"
+        },
+        {
+            "prefix": 42101,
+            "binary": "1010010001110101",
+            "bits": 16,
+            "rule": "A1"
+        },
+        {
+            "prefix": 42111,
+            "binary": "1010010001111111",
+            "bits": 16,
+            "rule": "A1"
+        },
+        {
+            "prefix": 42126,
+            "binary": "1010010010001110",
+            "bits": 16,
+            "rule": "A1"
+        },
+        {
+            "prefix": 42129,
+            "binary": "1010010010010001",
+            "bits": 16,
+            "rule": "A1"
+        },
+        {
+            "prefix": 42144,
+            "binary": "1010010010100000",
+            "bits": 16,
+            "rule": "A1"
+        },
+        {
+            "prefix": 42165,
+            "binary": "1010010010110101",
+            "bits": 16,
+            "rule": "A1"
+        },
+        {
+            "prefix": 42172,
+            "binary": "1010010010111100",
+            "bits": 16,
+            "rule": "A1"
+        },
+        {
+            "prefix": 42263,
+            "binary": "1010010100010111",
+            "bits": 16,
+            "rule": "A1"
+        },
+        {
+            "prefix": 42268,
+            "binary": "1010010100011100",
+            "bits": 16,
+            "rule": "A1"
+        },
+        {
+            "prefix": 42341,
+            "binary": "1010010101100101",
+            "bits": 16,
+            "rule": "A1"
+        },
+        {
+            "prefix": 42346,
+            "binary": "1010010101101010",
+            "bits": 16,
+            "rule": "A1"
+        },
+        {
+            "prefix": 42546,
+            "binary": "1010011000110010",
+            "bits": 16,
+            "rule": "A1"
+        },
+        {
+            "prefix": 42613,
+            "binary": "1010011001110101",
+            "bits": 16,
+            "rule": "A1"
+        },
+        {
+            "prefix": 42642,
+            "binary": "1010011010010010",
+            "bits": 16,
+            "rule": "A1"
+        },
+        {
+            "prefix": 42645,
+            "binary": "1010011010010101",
+            "bits": 16,
+            "rule": "A1"
+        },
+        {
+            "prefix": 42661,
+            "binary": "1010011010100101",
+            "bits": 16,
+            "rule": "A1"
+        },
+        {
+            "prefix": 42668,
+            "binary": "1010011010101100",
+            "bits": 16,
+            "rule": "A1"
+        },
+        {
+            "prefix": 42673,
+            "binary": "1010011010110001",
+            "bits": 16,
+            "rule": "A1"
+        },
+        {
+            "prefix": 42730,
+            "binary": "1010011011101010",
+            "bits": 16,
+            "rule": "A1"
+        },
+        {
+            "prefix": 42746,
+            "binary": "1010011011111010",
+            "bits": 16,
+            "rule": "A1"
+        },
+        {
+            "prefix": 42749,
+            "binary": "1010011011111101",
+            "bits": 16,
+            "rule": "A1"
+        },
+        {
+            "prefix": 42752,
+            "binary": "1010011100000000",
+            "bits": 16,
+            "rule": "A1"
+        },
+        {
+            "prefix": 42792,
+            "binary": "1010011100101000",
+            "bits": 16,
+            "rule": "A1"
+        },
+        {
+            "prefix": 42797,
+            "binary": "1010011100101101",
+            "bits": 16,
+            "rule": "A1"
+        },
+        {
+            "prefix": 42863,
+            "binary": "1010011101101111",
+            "bits": 16,
+            "rule": "A1"
+        },
+        {
+            "prefix": 42866,
+            "binary": "1010011101110010",
+            "bits": 16,
+            "rule": "A1"
+        },
+        {
+            "prefix": 42885,
+            "binary": "1010011110000101",
+            "bits": 16,
+            "rule": "A1"
+        },
+        {
+            "prefix": 42892,
+            "binary": "1010011110001100",
+            "bits": 16,
+            "rule": "A1"
+        },
+        {
+            "prefix": 42897,
+            "binary": "1010011110010001",
+            "bits": 16,
+            "rule": "A1"
+        },
+        {
+            "prefix": 42909,
+            "binary": "1010011110011101",
+            "bits": 16,
+            "rule": "A1"
+        },
+        {
+            "prefix": 42919,
+            "binary": "1010011110100111",
+            "bits": 16,
+            "rule": "A1"
+        },
+        {
+            "prefix": 42930,
+            "binary": "1010011110110010",
+            "bits": 16,
+            "rule": "A1"
+        },
+        {
+            "prefix": 42937,
+            "binary": "1010011110111001",
+            "bits": 16,
+            "rule": "A1"
+        },
+        {
+            "prefix": 42971,
+            "binary": "1010011111011011",
+            "bits": 16,
+            "rule": "A1"
+        },
+        {
+            "prefix": 42977,
+            "binary": "1010011111100001",
+            "bits": 16,
+            "rule": "A1"
+        },
+        {
+            "prefix": 42988,
+            "binary": "1010011111101100",
+            "bits": 16,
+            "rule": "A1"
+        },
+        {
+            "prefix": 43005,
+            "binary": "1010011111111101",
+            "bits": 16,
+            "rule": "A1"
+        },
+        {
+            "prefix": 43009,
+            "binary": "1010100000000001",
+            "bits": 16,
+            "rule": "A1"
+        },
+        {
+            "prefix": 43067,
+            "binary": "1010100000111011",
+            "bits": 16,
+            "rule": "A1"
+        },
+        {
+            "prefix": 43159,
+            "binary": "1010100010010111",
+            "bits": 16,
+            "rule": "A1"
+        },
+        {
+            "prefix": 43164,
+            "binary": "1010100010011100",
+            "bits": 16,
+            "rule": "A1"
+        },
+        {
+            "prefix": 43292,
+            "binary": "1010100100011100",
+            "bits": 16,
+            "rule": "A1"
+        },
+        {
+            "prefix": 43369,
+            "binary": "1010100101101001",
+            "bits": 16,
+            "rule": "A1"
+        },
+        {
+            "prefix": 43370,
+            "binary": "1010100101101010",
+            "bits": 16,
+            "rule": "A1"
+        },
+        {
+            "prefix": 43392,
+            "binary": "1010100110000000",
+            "bits": 16,
+            "rule": "A1"
+        },
+        {
+            "prefix": 43570,
+            "binary": "1010101000110010",
+            "bits": 16,
+            "rule": "A1"
+        },
+        {
+            "prefix": 43717,
+            "binary": "1010101011000101",
+            "bits": 16,
+            "rule": "A1"
+        },
+        {
+            "prefix": 43721,
+            "binary": "1010101011001001",
+            "bits": 16,
+            "rule": "A1"
+        },
+        {
+            "prefix": 43729,
+            "binary": "1010101011010001",
+            "bits": 16,
+            "rule": "A1"
+        },
+        {
+            "prefix": 43849,
+            "binary": "1010101101001001",
+            "bits": 16,
+            "rule": "A1"
+        },
+        {
+            "prefix": 43865,
+            "binary": "1010101101011001",
+            "bits": 16,
+            "rule": "A1"
+        },
+        {
+            "prefix": 44439,
+            "binary": "1010110110010111",
+            "bits": 16,
+            "rule": "A1"
+        },
+        {
+            "prefix": 44445,
+            "binary": "1010110110011101",
+            "bits": 16,
+            "rule": "A1"
+        },
+        {
+            "prefix": 44457,
+            "binary": "1010110110101001",
+            "bits": 16,
+            "rule": "A1"
+        },
+        {
+            "prefix": 44458,
+            "binary": "1010110110101010",
+            "bits": 16,
+            "rule": "A1"
+        },
+        {
+            "prefix": 44465,
+            "binary": "1010110110110001",
+            "bits": 16,
+            "rule": "A1"
+        },
+        {
+            "prefix": 44466,
+            "binary": "1010110110110010",
+            "bits": 16,
+            "rule": "A1"
+        },
+        {
+            "prefix": 44475,
+            "binary": "1010110110111011",
+            "bits": 16,
+            "rule": "A1"
+        },
+        {
+            "prefix": 44687,
+            "binary": "1010111010001111",
+            "bits": 16,
+            "rule": "A1"
+        },
+        {
+            "prefix": 44688,
+            "binary": "1010111010010000",
+            "bits": 16,
+            "rule": "A1"
+        },
+        {
+            "prefix": 44805,
+            "binary": "1010111100000101",
+            "bits": 16,
+            "rule": "A1"
+        },
+        {
+            "prefix": 44817,
+            "binary": "1010111100010001",
+            "bits": 16,
+            "rule": "A1"
+        },
+        {
+            "prefix": 44839,
+            "binary": "1010111100100111",
+            "bits": 16,
+            "rule": "A1"
+        },
+        {
+            "prefix": 44848,
+            "binary": "1010111100110000",
+            "bits": 16,
+            "rule": "A1"
+        },
+        {
+            "prefix": 44865,
+            "binary": "1010111101000001",
+            "bits": 16,
+            "rule": "A1"
+        },
+        {
+            "prefix": 44872,
+            "binary": "1010111101001000",
+            "bits": 16,
+            "rule": "A1"
+        },
+        {
+            "prefix": 44877,
+            "binary": "1010111101001101",
+            "bits": 16,
+            "rule": "A1"
+        },
+        {
+            "prefix": 44907,
+            "binary": "1010111101101011",
+            "bits": 16,
+            "rule": "A1"
+        },
+        {
+            "prefix": 44925,
+            "binary": "1010111101111101",
+            "bits": 16,
+            "rule": "A1"
+        },
+        {
+            "prefix": 44929,
+            "binary": "1010111110000001",
+            "bits": 16,
+            "rule": "A1"
+        },
+        {
+            "prefix": 44972,
+            "binary": "1010111110101100",
+            "bits": 16,
+            "rule": "A1"
+        },
+        {
+            "prefix": 44989,
+            "binary": "1010111110111101",
+            "bits": 16,
+            "rule": "A1"
+        },
+        {
+            "prefix": 44993,
+            "binary": "1010111111000001",
+            "bits": 16,
+            "rule": "A1"
+        },
+        {
+            "prefix": 45018,
+            "binary": "1010111111011010",
+            "bits": 16,
+            "rule": "A1"
+        },
+        {
+            "prefix": 45027,
+            "binary": "1010111111100011",
+            "bits": 16,
+            "rule": "A1"
+        },
+        {
+            "prefix": 45029,
+            "binary": "1010111111100101",
+            "bits": 16,
+            "rule": "A1"
+        },
+        {
+            "prefix": 45031,
+            "binary": "1010111111100111",
+            "bits": 16,
+            "rule": "A1"
+        },
+        {
+            "prefix": 45035,
+            "binary": "1010111111101011",
+            "bits": 16,
+            "rule": "A1"
+        },
+        {
+            "prefix": 45048,
+            "binary": "1010111111111000",
+            "bits": 16,
+            "rule": "A1"
+        },
+        {
+            "prefix": 45052,
+            "binary": "1010111111111100",
+            "bits": 16,
+            "rule": "A1"
+        },
+        {
+            "prefix": 45057,
+            "binary": "1011000000000001",
+            "bits": 16,
+            "rule": "A1"
+        },
+        {
+            "prefix": 45207,
+            "binary": "1011000010010111",
+            "bits": 16,
+            "rule": "A1"
+        },
+        {
+            "prefix": 45212,
+            "binary": "1011000010011100",
+            "bits": 16,
+            "rule": "A1"
+        },
+        {
+            "prefix": 45289,
+            "binary": "1011000011101001",
+            "bits": 16,
+            "rule": "A1"
+        },
+        {
+            "prefix": 45354,
+            "binary": "1011000100101010",
+            "bits": 16,
+            "rule": "A1"
+        },
+        {
+            "prefix": 45357,
+            "binary": "1011000100101101",
+            "bits": 16,
+            "rule": "A1"
+        },
+        {
+            "prefix": 45395,
+            "binary": "1011000101010011",
+            "bits": 16,
+            "rule": "A1"
+        },
+        {
+            "prefix": 45399,
+            "binary": "1011000101010111",
+            "bits": 16,
+            "rule": "A1"
+        },
+        {
+            "prefix": 46283,
+            "binary": "1011010011001011",
+            "bits": 16,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 46289,
+            "binary": "1011010011010001",
+            "bits": 16,
+            "rule": "A2"
+        },
+        {
+            "prefix": 46292,
+            "binary": "1011010011010100",
+            "bits": 16,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 46612,
+            "binary": "1011011000010100",
+            "bits": 16,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 46737,
+            "binary": "1011011010010001",
+            "bits": 16,
+            "rule": "A2"
+        },
+        {
+            "prefix": 46739,
+            "binary": "1011011010010011",
+            "bits": 16,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 46744,
+            "binary": "1011011010011000",
+            "bits": 16,
+            "rule": "A2"
+        },
+        {
+            "prefix": 46768,
+            "binary": "1011011010110000",
+            "bits": 16,
+            "rule": "A2"
+        },
+        {
+            "prefix": 46779,
+            "binary": "1011011010111011",
+            "bits": 16,
+            "rule": "A2"
+        },
+        {
+            "prefix": 46850,
+            "binary": "1011011100000010",
+            "bits": 16,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 46853,
+            "binary": "1011011100000101",
+            "bits": 16,
+            "rule": "A2"
+        },
+        {
+            "prefix": 46855,
+            "binary": "1011011100000111",
+            "bits": 16,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 46860,
+            "binary": "1011011100001100",
+            "bits": 16,
+            "rule": "A2"
+        },
+        {
+            "prefix": 46877,
+            "binary": "1011011100011101",
+            "bits": 16,
+            "rule": "A2"
+        },
+        {
+            "prefix": 46898,
+            "binary": "1011011100110010",
+            "bits": 16,
+            "rule": "A2"
+        },
+        {
+            "prefix": 46926,
+            "binary": "1011011101001110",
+            "bits": 16,
+            "rule": "A2"
+        },
+        {
+            "prefix": 46931,
+            "binary": "1011011101010011",
+            "bits": 16,
+            "rule": "A2"
+        },
+        {
+            "prefix": 47202,
+            "binary": "1011100001100010",
+            "bits": 16,
+            "rule": "A2"
+        },
+        {
+            "prefix": 47220,
+            "binary": "1011100001110100",
+            "bits": 16,
+            "rule": "A2"
+        },
+        {
+            "prefix": 47272,
+            "binary": "1011100010101000",
+            "bits": 16,
+            "rule": "A2"
+        },
+        {
+            "prefix": 47399,
+            "binary": "1011100100100111",
+            "bits": 16,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 47400,
+            "binary": "1011100100101000",
+            "bits": 16,
+            "rule": "A2"
+        },
+        {
+            "prefix": 47474,
+            "binary": "1011100101110010",
+            "bits": 16,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 47490,
+            "binary": "1011100110000010",
+            "bits": 16,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 47493,
+            "binary": "1011100110000101",
+            "bits": 16,
+            "rule": "A2"
+        },
+        {
+            "prefix": 47753,
+            "binary": "1011101010001001",
+            "bits": 16,
+            "rule": "A2"
+        },
+        {
+            "prefix": 47755,
+            "binary": "1011101010001011",
+            "bits": 16,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 47756,
+            "binary": "1011101010001100",
+            "bits": 16,
+            "rule": "A2"
+        },
+        {
+            "prefix": 47760,
+            "binary": "1011101010010000",
+            "bits": 16,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 48009,
+            "binary": "1011101110001001",
+            "bits": 16,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 48010,
+            "binary": "1011101110001010",
+            "bits": 16,
+            "rule": "A2"
+        },
+        {
+            "prefix": 48027,
+            "binary": "1011101110011011",
+            "bits": 16,
+            "rule": "A2"
+        },
+        {
+            "prefix": 48032,
+            "binary": "1011101110100000",
+            "bits": 16,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 48146,
+            "binary": "1011110000010010",
+            "bits": 16,
+            "rule": "A2"
+        },
+        {
+            "prefix": 48162,
+            "binary": "1011110000100010",
+            "bits": 16,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 48165,
+            "binary": "1011110000100101",
+            "bits": 16,
+            "rule": "A2"
+        },
+        {
+            "prefix": 48167,
+            "binary": "1011110000100111",
+            "bits": 16,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 48170,
+            "binary": "1011110000101010",
+            "bits": 16,
+            "rule": "A2"
+        },
+        {
+            "prefix": 48231,
+            "binary": "1011110001100111",
+            "bits": 16,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 48258,
+            "binary": "1011110010000010",
+            "bits": 16,
+            "rule": "A2"
+        },
+        {
+            "prefix": 48282,
+            "binary": "1011110010011010",
+            "bits": 16,
+            "rule": "A2"
+        },
+        {
+            "prefix": 48304,
+            "binary": "1011110010110000",
+            "bits": 16,
+            "rule": "A2"
+        },
+        {
+            "prefix": 48313,
+            "binary": "1011110010111001",
+            "bits": 16,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 48386,
+            "binary": "1011110100000010",
+            "bits": 16,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 48389,
+            "binary": "1011110100000101",
+            "bits": 16,
+            "rule": "A2"
+        },
+        {
+            "prefix": 48391,
+            "binary": "1011110100000111",
+            "bits": 16,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 48396,
+            "binary": "1011110100001100",
+            "bits": 16,
+            "rule": "A2"
+        },
+        {
+            "prefix": 48413,
+            "binary": "1011110100011101",
+            "bits": 16,
+            "rule": "A2"
+        },
+        {
+            "prefix": 48434,
+            "binary": "1011110100110010",
+            "bits": 16,
+            "rule": "A2"
+        },
+        {
+            "prefix": 48492,
+            "binary": "1011110101101100",
+            "bits": 16,
+            "rule": "A2"
+        },
+        {
+            "prefix": 48501,
+            "binary": "1011110101110101",
+            "bits": 16,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 48509,
+            "binary": "1011110101111101",
+            "bits": 16,
+            "rule": "A2"
+        },
+        {
+            "prefix": 48798,
+            "binary": "1011111010011110",
+            "bits": 16,
+            "rule": "A2"
+        },
+        {
+            "prefix": 48803,
+            "binary": "1011111010100011",
+            "bits": 16,
+            "rule": "A2"
+        },
+        {
+            "prefix": 48816,
+            "binary": "1011111010110000",
+            "bits": 16,
+            "rule": "A2"
+        },
+        {
+            "prefix": 48823,
+            "binary": "1011111010110111",
+            "bits": 16,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 48824,
+            "binary": "1011111010111000",
+            "bits": 16,
+            "rule": "A2"
+        },
+        {
+            "prefix": 48851,
+            "binary": "1011111011010011",
+            "bits": 16,
+            "rule": "A2"
+        },
+        {
+            "prefix": 48858,
+            "binary": "1011111011011010",
+            "bits": 16,
+            "rule": "A2"
+        },
+        {
+            "prefix": 49125,
+            "binary": "1011111111100101",
+            "bits": 16,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 49153,
+            "binary": "1100000000000001",
+            "bits": 16,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 49163,
+            "binary": "1100000000001011",
+            "bits": 16,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 49214,
+            "binary": "1100000000111110",
+            "bits": 16,
+            "rule": "A2"
+        },
+        {
+            "prefix": 49326,
+            "binary": "1100000010101110",
+            "bits": 16,
+            "rule": "A2"
+        },
+        {
+            "prefix": 49376,
+            "binary": "1100000011100000",
+            "bits": 16,
+            "rule": "A2"
+        },
+        {
+            "prefix": 49394,
+            "binary": "1100000011110010",
+            "bits": 16,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 49397,
+            "binary": "1100000011110101",
+            "bits": 16,
+            "rule": "A2"
+        },
+        {
+            "prefix": 49399,
+            "binary": "1100000011110111",
+            "bits": 16,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 49404,
+            "binary": "1100000011111100",
+            "bits": 16,
+            "rule": "A2"
+        },
+        {
+            "prefix": 49824,
+            "binary": "1100001010100000",
+            "bits": 16,
+            "rule": "A2"
+        },
+        {
+            "prefix": 49842,
+            "binary": "1100001010110010",
+            "bits": 16,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 49845,
+            "binary": "1100001010110101",
+            "bits": 16,
+            "rule": "A2"
+        },
+        {
+            "prefix": 49847,
+            "binary": "1100001010110111",
+            "bits": 16,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 49852,
+            "binary": "1100001010111100",
+            "bits": 16,
+            "rule": "A2"
+        },
+        {
+            "prefix": 50067,
+            "binary": "1100001110010011",
+            "bits": 16,
+            "rule": "A2"
+        },
+        {
+            "prefix": 50083,
+            "binary": "1100001110100011",
+            "bits": 16,
+            "rule": "A2"
+        },
+        {
+            "prefix": 50103,
+            "binary": "1100001110110111",
+            "bits": 16,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 50104,
+            "binary": "1100001110111000",
+            "bits": 16,
+            "rule": "A2"
+        },
+        {
+            "prefix": 50129,
+            "binary": "1100001111010001",
+            "bits": 16,
+            "rule": "A2"
+        },
+        {
+            "prefix": 50131,
+            "binary": "1100001111010011",
+            "bits": 16,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 50136,
+            "binary": "1100001111011000",
+            "bits": 16,
+            "rule": "A2"
+        },
+        {
+            "prefix": 50171,
+            "binary": "1100001111111011",
+            "bits": 16,
+            "rule": "A2"
+        },
+        {
+            "prefix": 51859,
+            "binary": "1100101010010011",
+            "bits": 16,
+            "rule": "A2"
+        },
+        {
+            "prefix": 51875,
+            "binary": "1100101010100011",
+            "bits": 16,
+            "rule": "A2"
+        },
+        {
+            "prefix": 51895,
+            "binary": "1100101010110111",
+            "bits": 16,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 51896,
+            "binary": "1100101010111000",
+            "bits": 16,
+            "rule": "A2"
+        },
+        {
+            "prefix": 51921,
+            "binary": "1100101011010001",
+            "bits": 16,
+            "rule": "A2"
+        },
+        {
+            "prefix": 51923,
+            "binary": "1100101011010011",
+            "bits": 16,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 51928,
+            "binary": "1100101011011000",
+            "bits": 16,
+            "rule": "A2"
+        },
+        {
+            "prefix": 51963,
+            "binary": "1100101011111011",
+            "bits": 16,
+            "rule": "A2"
+        },
+        {
+            "prefix": 52760,
+            "binary": "1100111000011000",
+            "bits": 16,
+            "rule": "A2"
+        },
+        {
+            "prefix": 52796,
+            "binary": "1100111000111100",
+            "bits": 16,
+            "rule": "A2"
+        },
+        {
+            "prefix": 52809,
+            "binary": "1100111001001001",
+            "bits": 16,
+            "rule": "A2"
+        },
+        {
+            "prefix": 52811,
+            "binary": "1100111001001011",
+            "bits": 16,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 52820,
+            "binary": "1100111001010100",
+            "bits": 16,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 52873,
+            "binary": "1100111010001001",
+            "bits": 16,
+            "rule": "A2"
+        },
+        {
+            "prefix": 52875,
+            "binary": "1100111010001011",
+            "bits": 16,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 52880,
+            "binary": "1100111010010000",
+            "bits": 16,
+            "rule": "A2"
+        },
+        {
+            "prefix": 52891,
+            "binary": "1100111010011011",
+            "bits": 16,
+            "rule": "A2"
+        },
+        {
+            "prefix": 52994,
+            "binary": "1100111100000010",
+            "bits": 16,
+            "rule": "A2"
+        },
+        {
+            "prefix": 53018,
+            "binary": "1100111100011010",
+            "bits": 16,
+            "rule": "A2"
+        },
+        {
+            "prefix": 53040,
+            "binary": "1100111100110000",
+            "bits": 16,
+            "rule": "A2"
+        },
+        {
+            "prefix": 53049,
+            "binary": "1100111100111001",
+            "bits": 16,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 53057,
+            "binary": "1100111101000001",
+            "bits": 16,
+            "rule": "A2"
+        },
+        {
+            "prefix": 53059,
+            "binary": "1100111101000011",
+            "bits": 16,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 53064,
+            "binary": "1100111101001000",
+            "bits": 16,
+            "rule": "A2"
+        },
+        {
+            "prefix": 53099,
+            "binary": "1100111101101011",
+            "bits": 16,
+            "rule": "A2"
+        },
+        {
+            "prefix": 53210,
+            "binary": "1100111111011010",
+            "bits": 16,
+            "rule": "A2"
+        },
+        {
+            "prefix": 53219,
+            "binary": "1100111111100011",
+            "bits": 16,
+            "rule": "A2"
+        },
+        {
+            "prefix": 53221,
+            "binary": "1100111111100101",
+            "bits": 16,
+            "rule": "A2"
+        },
+        {
+            "prefix": 53223,
+            "binary": "1100111111100111",
+            "bits": 16,
+            "rule": "A2"
+        },
+        {
+            "prefix": 53240,
+            "binary": "1100111111111000",
+            "bits": 16,
+            "rule": "A2"
+        },
+        {
+            "prefix": 53244,
+            "binary": "1100111111111100",
+            "bits": 16,
+            "rule": "A2"
+        },
+        {
+            "prefix": 59928,
+            "binary": "1110101000011000",
+            "bits": 16,
+            "rule": "A2"
+        },
+        {
+            "prefix": 59964,
+            "binary": "1110101000111100",
+            "bits": 16,
+            "rule": "A2"
+        },
+        {
+            "prefix": 59977,
+            "binary": "1110101001001001",
+            "bits": 16,
+            "rule": "A2"
+        },
+        {
+            "prefix": 59979,
+            "binary": "1110101001001011",
+            "bits": 16,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 59988,
+            "binary": "1110101001010100",
+            "bits": 16,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 60041,
+            "binary": "1110101010001001",
+            "bits": 16,
+            "rule": "A2"
+        },
+        {
+            "prefix": 60043,
+            "binary": "1110101010001011",
+            "bits": 16,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 60048,
+            "binary": "1110101010010000",
+            "bits": 16,
+            "rule": "A2"
+        },
+        {
+            "prefix": 60059,
+            "binary": "1110101010011011",
+            "bits": 16,
+            "rule": "A2"
+        },
+        {
+            "prefix": 60162,
+            "binary": "1110101100000010",
+            "bits": 16,
+            "rule": "A2"
+        },
+        {
+            "prefix": 60186,
+            "binary": "1110101100011010",
+            "bits": 16,
+            "rule": "A2"
+        },
+        {
+            "prefix": 60208,
+            "binary": "1110101100110000",
+            "bits": 16,
+            "rule": "A2"
+        },
+        {
+            "prefix": 60217,
+            "binary": "1110101100111001",
+            "bits": 16,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 60225,
+            "binary": "1110101101000001",
+            "bits": 16,
+            "rule": "A2"
+        },
+        {
+            "prefix": 60227,
+            "binary": "1110101101000011",
+            "bits": 16,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 60232,
+            "binary": "1110101101001000",
+            "bits": 16,
+            "rule": "A2"
+        },
+        {
+            "prefix": 60267,
+            "binary": "1110101101101011",
+            "bits": 16,
+            "rule": "A2"
+        },
+        {
+            "prefix": 60378,
+            "binary": "1110101111011010",
+            "bits": 16,
+            "rule": "A2"
+        },
+        {
+            "prefix": 60387,
+            "binary": "1110101111100011",
+            "bits": 16,
+            "rule": "A2"
+        },
+        {
+            "prefix": 60389,
+            "binary": "1110101111100101",
+            "bits": 16,
+            "rule": "A2"
+        },
+        {
+            "prefix": 60391,
+            "binary": "1110101111100111",
+            "bits": 16,
+            "rule": "A2"
+        },
+        {
+            "prefix": 60408,
+            "binary": "1110101111111000",
+            "bits": 16,
+            "rule": "A2"
+        },
+        {
+            "prefix": 60412,
+            "binary": "1110101111111100",
+            "bits": 16,
+            "rule": "A2"
+        },
+        {
+            "prefix": 63590,
+            "binary": "1111100001100110",
+            "bits": 16,
+            "rule": "A2"
+        },
+        {
+            "prefix": 63649,
+            "binary": "1111100010100001",
+            "bits": 16,
+            "rule": "A2"
+        },
+        {
+            "prefix": 63663,
+            "binary": "1111100010101111",
+            "bits": 16,
+            "rule": "A2"
+        },
+        {
+            "prefix": 63669,
+            "binary": "1111100010110101",
+            "bits": 16,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 63672,
+            "binary": "1111100010111000",
+            "bits": 16,
+            "rule": "A2"
+        },
+        {
+            "prefix": 63679,
+            "binary": "1111100010111111",
+            "bits": 16,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 63682,
+            "binary": "1111100011000010",
+            "bits": 16,
+            "rule": "A2"
+        },
+        {
+            "prefix": 63716,
+            "binary": "1111100011100100",
+            "bits": 16,
+            "rule": "A2"
+        },
+        {
+            "prefix": 63718,
+            "binary": "1111100011100110",
+            "bits": 16,
+            "rule": "A2"
+        },
+        {
+            "prefix": 63723,
+            "binary": "1111100011101011",
+            "bits": 16,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 63726,
+            "binary": "1111100011101110",
+            "bits": 16,
+            "rule": "A2"
+        },
+        {
+            "prefix": 63777,
+            "binary": "1111100100100001",
+            "bits": 16,
+            "rule": "A2"
+        },
+        {
+            "prefix": 63779,
+            "binary": "1111100100100011",
+            "bits": 16,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 63784,
+            "binary": "1111100100101000",
+            "bits": 16,
+            "rule": "A2"
+        },
+        {
+            "prefix": 63818,
+            "binary": "1111100101001010",
+            "bits": 16,
+            "rule": "A2"
+        },
+        {
+            "prefix": 63835,
+            "binary": "1111100101011011",
+            "bits": 16,
+            "rule": "A2"
+        },
+        {
+            "prefix": 63872,
+            "binary": "1111100110000000",
+            "bits": 16,
+            "rule": "A2"
+        },
+        {
+            "prefix": 63956,
+            "binary": "1111100111010100",
+            "bits": 16,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 64033,
+            "binary": "1111101000100001",
+            "bits": 16,
+            "rule": "A2"
+        },
+        {
+            "prefix": 64035,
+            "binary": "1111101000100011",
+            "bits": 16,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 64040,
+            "binary": "1111101000101000",
+            "bits": 16,
+            "rule": "A2"
+        },
+        {
+            "prefix": 64070,
+            "binary": "1111101001000110",
+            "bits": 16,
+            "rule": "A2"
+        },
+        {
+            "prefix": 64128,
+            "binary": "1111101010000000",
+            "bits": 16,
+            "rule": "A2"
+        },
+        {
+            "prefix": 64218,
+            "binary": "1111101011011010",
+            "bits": 16,
+            "rule": "A2"
+        },
+        {
+            "prefix": 64285,
+            "binary": "1111101100011101",
+            "bits": 16,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 64290,
+            "binary": "1111101100100010",
+            "bits": 16,
+            "rule": "A2"
+        },
+        {
+            "prefix": 64307,
+            "binary": "1111101100110011",
+            "bits": 16,
+            "rule": "A2"
+        },
+        {
+            "prefix": 64308,
+            "binary": "1111101100110100",
+            "bits": 16,
+            "rule": "A2"
+        },
+        {
+            "prefix": 64365,
+            "binary": "1111101101101101",
+            "bits": 16,
+            "rule": "A2"
+        },
+        {
+            "prefix": 64408,
+            "binary": "1111101110011000",
+            "bits": 16,
+            "rule": "A2"
+        },
+        {
+            "prefix": 64418,
+            "binary": "1111101110100010",
+            "bits": 16,
+            "rule": "A2"
+        },
+        {
+            "prefix": 64421,
+            "binary": "1111101110100101",
+            "bits": 16,
+            "rule": "A2"
+        },
+        {
+            "prefix": 64459,
+            "binary": "1111101111001011",
+            "bits": 16,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 64460,
+            "binary": "1111101111001100",
+            "bits": 16,
+            "rule": "A2"
+        },
+        {
+            "prefix": 64477,
+            "binary": "1111101111011101",
+            "bits": 16,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 64506,
+            "binary": "1111101111111010",
+            "bits": 16,
+            "rule": "A2"
+        },
+        {
+            "prefix": 64514,
+            "binary": "1111110000000010",
+            "bits": 16,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 64517,
+            "binary": "1111110000000101",
+            "bits": 16,
+            "rule": "A2"
+        },
+        {
+            "prefix": 64519,
+            "binary": "1111110000000111",
+            "bits": 16,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 64524,
+            "binary": "1111110000001100",
+            "bits": 16,
+            "rule": "A2"
+        },
+        {
+            "prefix": 64541,
+            "binary": "1111110000011101",
+            "bits": 16,
+            "rule": "A2"
+        },
+        {
+            "prefix": 64562,
+            "binary": "1111110000110010",
+            "bits": 16,
+            "rule": "A2"
+        },
+        {
+            "prefix": 64620,
+            "binary": "1111110001101100",
+            "bits": 16,
+            "rule": "A2"
+        },
+        {
+            "prefix": 64629,
+            "binary": "1111110001110101",
+            "bits": 16,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 64637,
+            "binary": "1111110001111101",
+            "bits": 16,
+            "rule": "A2"
+        },
+        {
+            "prefix": 64723,
+            "binary": "1111110011010011",
+            "bits": 16,
+            "rule": "A2"
+        },
+        {
+            "prefix": 64724,
+            "binary": "1111110011010100",
+            "bits": 16,
+            "rule": "A2"
+        },
+        {
+            "prefix": 64752,
+            "binary": "1111110011110000",
+            "bits": 16,
+            "rule": "A2"
+        },
+        {
+            "prefix": 64769,
+            "binary": "1111110100000001",
+            "bits": 16,
+            "rule": "A2"
+        },
+        {
+            "prefix": 64771,
+            "binary": "1111110100000011",
+            "bits": 16,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 64776,
+            "binary": "1111110100001000",
+            "bits": 16,
+            "rule": "A2"
+        },
+        {
+            "prefix": 64811,
+            "binary": "1111110100101011",
+            "bits": 16,
+            "rule": "A2"
+        },
+        {
+            "prefix": 64922,
+            "binary": "1111110110011010",
+            "bits": 16,
+            "rule": "A2"
+        },
+        {
+            "prefix": 64931,
+            "binary": "1111110110100011",
+            "bits": 16,
+            "rule": "A2"
+        },
+        {
+            "prefix": 64933,
+            "binary": "1111110110100101",
+            "bits": 16,
+            "rule": "A2"
+        },
+        {
+            "prefix": 64935,
+            "binary": "1111110110100111",
+            "bits": 16,
+            "rule": "A2"
+        },
+        {
+            "prefix": 64952,
+            "binary": "1111110110111000",
+            "bits": 16,
+            "rule": "A2"
+        },
+        {
+            "prefix": 64956,
+            "binary": "1111110110111100",
+            "bits": 16,
+            "rule": "A2"
+        },
+        {
+            "prefix": 65390,
+            "binary": "1111111101101110",
+            "bits": 16,
+            "rule": "A2"
+        },
+        {
+            "prefix": 65398,
+            "binary": "1111111101110110",
+            "bits": 16,
+            "rule": "A2"
+        },
+        {
+            "prefix": 65405,
+            "binary": "1111111101111101",
+            "bits": 16,
+            "rule": "A2"
+        },
+        {
+            "prefix": 65418,
+            "binary": "1111111110001010",
+            "bits": 16,
+            "rule": "A2"
+        },
+        {
+            "prefix": 65435,
+            "binary": "1111111110011011",
+            "bits": 16,
+            "rule": "SPECIAL"
+        },
+        {
+            "prefix": 65445,
+            "binary": "1111111110100101",
+            "bits": 16,
+            "rule": "A2"
+        },
+        {
+            "prefix": 65474,
+            "binary": "1111111111000010",
+            "bits": 16,
+            "rule": "A2"
+        },
+        {
+            "prefix": 65503,
+            "binary": "1111111111011111",
+            "bits": 16,
+            "rule": "A2"
+        },
+        {
+            "prefix": 65533,
+            "binary": "1111111111111101",
+            "bits": 16,
+            "rule": "A2"
+        },
+        {
+            "prefix": 65534,
+            "binary": "1111111111111110",
+            "bits": 16,
+            "rule": "A2"
+        }
+    ],
+    "elapsed_seconds": 25.692049231001874
+}
