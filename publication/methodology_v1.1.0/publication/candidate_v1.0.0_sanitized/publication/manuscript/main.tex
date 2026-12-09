@@ -1,0 +1,141 @@
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{amsmath,amssymb,booktabs,hyperref}
+\usepackage{tikz,pgfplots}
+\pgfplotsset{compat=1.17}
+\usepackage[margin=1in]{geometry}
+\title{The A.\ V.\ Torchigin Conjectures: Binary Population Count Dynamics, Attractors, and Prefix Symmetries\\\large Research preprint presenting five open conjectures}
+\author{Alexander Vladimirovich Torchigin\\{\small Published as A.\ V.\ Torchigin}\\{\small Independent Researcher, Mathematical Prism}\\{\small ORCID: \href{https://orcid.org/0009-0001-8021-1929}{0009-0001-8021-1929}}}
+\date{Mathematical Prism v1.0.0}
+\begin{document}
+\maketitle
+\begin{abstract}
+We study iteration on positive integers of the map sending even $n$ to $n/2$ and odd $n$ to $n+s_2(n)$, where $s_2$ counts binary ones. Two cycles are known: $(1,2)$ and $(5,7,10)$. We formulate five open conjectures concerning basin coverage, dyadic basin density, scale profiles, a specific prefix symmetry, and coverage by universally classified prefixes. Proven finite and universal boundary reductions, carry identities, inheritance rules, and conditional implications between conjectures organize the evidence. Historical computations include a recorded range through $10^9$ and selected boundary checks; the largest finite prefix classification follows analytically from boundary checks, not from individual testing of every classified integer. We describe reproducibility limitations, preliminary prior art, and human-directed AI assistance. Neither universal convergence nor scientific priority is asserted.
+\end{abstract}
+\noindent\textbf{Keywords:} discrete dynamics; population count; binary digit sum; Collatz-type maps; attraction basins; open conjectures; prefix classification.
+
+\section{Introduction}
+Let $s_2(n)$ denote the number of ones in the base-two representation of $n$. Iterating a parity-dependent integer map with an increment determined by $s_2$ yields a deterministic system with two immediately verifiable cycles and a complicated assignment of starting integers to their basins. Our purpose is to formulate open problems and document rigorous finite deductions, not to claim that all trajectories reach the two cycles.
+
+The author proposes the names A.\ V.\ Torchigin Map and The A.\ V.\ Torchigin Conjectures. These are provisional author-assigned names, not established terminology or a claim of priority. The complete literature search remains open.
+
+\section{Related work}
+Lagarias surveys the classical $3x+1$ problem and its generalizations \cite{lagarias2021overview}. Choi considers a different family of generalized Collatz functions and their base-$b$ representations \cite{choi2018generalization}. Spiegelhofer and Wallner study binary digit sums under fixed additive shifts \cite{spiegelhofer2022binary}, relevant to carries but not to this parity-dependent iteration. OEIS A352895 records a binary-weight statistic for classical Collatz trajectories \cite{karttunen2022oeis}. A public discussion considers $n+\operatorname{popcount}(n)$ as a stand-alone operation \cite{vectobt2025popcount}. None of these inspected sources is asserted to define the complete present map.
+
+The prior-art review is preliminary: direct searches in several catalogs and OEIS sequence-by-terms search were unavailable. Failure to find an exact analogue establishes neither originality nor priority; see the accompanying \texttt{theory/PRIOR\_ART.md}.
+
+\section{The map, cycles, and basins}
+For $n\in\mathbb N^+$ define
+\[
+T(n)=\begin{cases}
+n/2,&n\text{ even},\\
+n+s_2(n),&n\text{ odd}.
+\end{cases}
+\]
+The two known cycles are $A_1=(1,2)$ and $A_2=(5,7,10)$, with $1\to2\to1$ and $5\to7\to10\to5$. For $i\in\{1,2\}$, let $B_i$ be the set of positive integers that actually reach $A_i$. These basins are disjoint, and $n\in B_i$ iff $T(n)\in B_i$ iff $2n\in B_i$. We do not assume $B_1\cup B_2=\mathbb N^+$. An unclassified trajectory, a step-limit termination, and a divergent trajectory are distinct notions.
+
+For $N\ge1$ let $D_1(N)=|B_1\cap[1,N]|/N$. For $p\ge1$, $m\ge0$ and $0\le r<2^m$, write $n=p2^m+r$. Rule A1 or A2 assigns every suffix to the corresponding basin; SPECIAL assigns $r=0$ to $B_1$ and $r>0$ to $B_2$.
+
+\section{Five open conjectures}
+\begin{enumerate}
+\item[MP-001.] \textbf{A.\ V.\ Torchigin Two-Attractor Conjecture.} Every positive integer eventually reaches $A_1$ or $A_2$.
+\item[MP-002.] \textbf{A.\ V.\ Torchigin Binary Density Conjecture.} The limit $\lim_{k\to\infty}D_1(2^k)$ exists. The recorded approximation $0.18623$ at one scale is not a proven limiting value.
+\item[MP-003.] \textbf{A.\ V.\ Torchigin Scale Similarity Conjecture.} For every $x\in[1,2]$, $F_k(x)=D_1(\lfloor x2^k\rfloor)$ converges as $k\to\infty$.
+\item[MP-004.] \textbf{A.\ V.\ Torchigin Prefix Symmetry Conjecture.} For every $m\ge0$ and $0\le r<2^m$, $103\cdot2^m+r$ and $117\cdot2^m+r$ reach the same one of the known attractors.
+\item[MP-005.] \textbf{A.\ V.\ Torchigin Prefix Coverage Conjecture.} On infinite binary sequences with first bit $1$ and independent fair remaining bits, a prefix is universally classified if one fixed rule A1, A2, or SPECIAL holds for every finite suffix of every length. Let $C_k$ be the measure of the union of cylinders of universally classified prefixes of length at most $k$. Then $\lim_{k\to\infty}C_k=1$.
+\end{enumerate}
+Universal classification is not finite experimental acceptance.
+
+\section{Mathematical foundations and proven theorems}
+Complete statements and proofs are included in Appendix A. THM-001--004 were assigned editorially in v0.5.0 to previously unnumbered basic facts; they are not historical theorem numbers. The statements below summarize, rather than replace, those precise proofs.
+
+\begin{center}\small
+\begin{tabular}{@{}ll@{}}\toprule
+ID & Proven content or conditional theorem\\\midrule
+THM-001 & The two displayed cycles are distinct.\\
+THM-002 & $B_1\cap B_2=\varnothing$.\\
+THM-003 & Known-basin membership is invariant under $T$.\\
+THM-004 & Doubling preserves known-basin membership.\\
+THM-005 & Boundary checks imply finite classification.\\
+THM-006 & Conditional finite classification and exact count.\\
+THM-007 & Conditional equal-weight prefix symmetry.\\
+THM-008 & Binary complement and exact odd-step carry formula.\\
+THM-009 & MP-005 $\Rightarrow$ MP-003 $\Rightarrow$ MP-002; uniformity.\\
+THM-010 & Universal reduction and rule inheritance.\\
+THM-011 & Carry bounds and basin recurrences.\\
+THM-012 & SPECIAL(104) and SPECIAL(118) conditionally imply MP-004.\\
+THM-013 & Well-founded trajectory-certificate principle.\\
+THM-014 & Conditional A2 propagation to an adjacent prefix.\\\bottomrule
+\end{tabular}
+\end{center}
+None assumes MP-001. The conditional theorems do not establish their premises.
+
+\section{Computational experiments}
+The historical programs and JSON data are documented in \texttt{theory/EXPERIMENTS.md}. EXP-001 and EXP-002 discover cycles through trajectory repetition; EXP-003--006 seed the two known cycles and abort on a detected anomaly or step limit. The following are recorded outcomes, not independent replay of the full runs.
+\begin{center}
+\begin{tabular}{@{}lrrr@{}}\toprule
+Experiment and starting range & A1 count & A2 count & A1 share\\\midrule
+EXP-001: $1$--$100{,}000$ & 23,828 & 76,172 & 23.828\%\\
+EXP-002: $1$--$1{,}000{,}000$ & 192,877 & 807,123 & 19.2877\%\\
+EXP-003: $1$--$10^9$ & 197,805,604 & 802,194,396 & 19.7805604\%\\
+EXP-004: $1$--$2^{27}$ & 24,995,514 & 109,222,214 & 18.62310916\%\\
+EXP-005/006: $1$--$2^{24}$ & 3,123,564 & 13,653,652 & 18.61789227\%\\\bottomrule
+\end{tabular}
+\end{center}
+EXP-002 and EXP-003 at $10^6$ agree; EXP-005 and EXP-006 agree at $2^{24}$. These are consistency checks, not independent replications. A direct independent implementation checked all starts through 100,000. EXP-004 records dyadic checkpoints; EXP-005 records normalized scale profiles. These finite observations do not establish MP-002 or MP-003.
+
+\section{Binary prefix classification}
+For a prefix $p$, rule A1 or A2 specifies a single basin for all suffixes; SPECIAL specifies $B_1$ at suffix zero and $B_2$ otherwise. EXP-010 records 922,578 directly checked boundary numbers for 27 seven-bit prefixes and $0\le m\le256$, with zero disagreements. Conditional on the correctness and completion of that historical run, THM-006 classifies exactly $27(2^{257}-1)\approx6.25\times10^{78}$ distinct integers. These integers were \emph{not individually tested}.
+
+EXP-011 gives 25 accepted A2 and four SPECIAL rules through $m=64$ under its recorded-run premise. EXP-012 has 971 accepted prefix-free nodes and 12,619 MIXED nodes at level 16; the common total-length range for accepted rules is 16--39 bits. Its 61.4898681640625\% is a finite-test cylinder weight, not universal coverage or natural density.
+
+\section{Boundary reduction and carry transitions}
+Let
+\[
+G(p,m)=\{0\}\cup\{r:\max(0,2^m-m-s_2(p))\le r<2^m\}.
+\]
+THM-005 uses increasing induction in $m$ and descending induction in $r$: positive even suffixes reduce to length $m-1$; odd interior suffixes increase without a carry. Actual boundary attainment of the stated known cycle is required. THM-010 gives the all-$m$ equivalence, but not a finite certificate for the infinite family.
+
+For $r=2^m-d$ with $1\le d\le2^m$, $s_2(r)=m-s_2(d-1)$. If $n=p2^m+r$ is odd, set $a=m+s_2(p)-d-s_2(d-1)$; then $T(n)=(p+1)2^m+a$. A carry occurs iff $a\ge0$; multiple-prefix carries occur iff $a\ge2^m$. These formulas require the parity restrictions in THM-008. The accompanying \texttt{theory/BOUNDARY\_TRANSITIONS.md} gives exact recurrences and limitations.
+
+EXP-008's 9,019 recorded pairs were independently recomputed; 103 and 117 both reach A2, supplying the zero-suffix boundary premise missing for most $m$. THM-007 establishes the resulting $2^{129}-1$ distinct pairs for $m\le128$. This is finite. Under the unproved universal SPECIAL hypotheses for 104 and 118, THM-012 proves MP-004; it handles small lengths separately and excludes multiple carries in the remaining range.
+
+\section{Relationships between conjectures}
+THM-009 proves MP-005 $\Rightarrow$ MP-003 $\Rightarrow$ MP-002. Under MP-005, with the measurable function $h:[1,2]\to\{0,1\}$ constructed in Appendix A, the limiting profile is
+\[
+F(x)=\frac{q+\int_1^x h(t)\,dt}{x},\qquad q=\int_1^2h(t)\,dt.
+\]
+The implications do not establish their premises. Even MP-003's pointwise convergence implies uniform convergence by the proved asymptotic modulus; natural density is not thereby asserted.
+
+\section{Open problems and invitation}
+Universal A2 rules for 65, 66, 68 and SPECIAL rules for 98, 104, 118 remain open. No finite well-founded symbolic certificate was found. Prefix 1 is not universally SPECIAL: $43\to47\to52\to26\to13\to16\to8\to4\to2$. Prefix 70 is not universally A2: $567\to573\to579\to583\to588\to294\to147\to151\to156\to78\to39\to43\to\cdots\to2$. These failed routes do not refute the six candidate rules. Independent proofs, counterexamples, verified finite certificates and improved prior-art searches are invited.
+
+\section{Figures and tables}
+Figures~\ref{fig:cycles}--\ref{fig:boundary} show the known cycles and a trajectory, recorded EXP-004 dyadic proportions, EXP-005 scale profiles, EXP-007 sampled symmetry, EXP-012 finite-test coverage, logical implications, and the induction scheme. Native vector figures are generated from recorded data by \texttt{generate\_\allowbreak figures\_\allowbreak tex.py}; lines connect recorded values only and are visual guides, not extrapolations. The preceding tables give basin proportions and theorem status.
+
+\input{figures/figures.tex}
+
+\section{Computational reproducibility}
+The historical code and results are separate project artifacts. Many historical JSON files lack run ID, Python version, platform and code hash; rerunning historical scripts in place risks overwriting results. The independent boundary trajectory verifier checks explicit starts, steps and known-cycle endpoints without assuming MP-001; it does not prove complete coverage of unlisted cases. Its fixture and recorded diagnostic are in the verification directory. Figure generation uses recorded JSON. See \texttt{BUILD.md}.
+
+\section{Research limitations}
+No conjecture is proved. Prior-art searches and independent human review are incomplete. Historical billion-number and large prefix computations have not been independently replayed in full, and historical provenance is incomplete. Conditional deductions must be read with their computational premises. No universal rule for the six candidates is currently claimed.
+
+\section{AI-assisted research disclosure}
+This is human-directed, AI-assisted research. The author confirms that OpenAI ChatGPT contributed to initial mathematical exploration, formulation of the map and conjectures, identification of numerical patterns, computational experiment design, development of mathematical arguments, and research planning. Codex subsequently contributed to software implementation, mathematical auditing, proof development, computational verification, reproducibility infrastructure, scientific documentation, and manuscript preparation. The author retains responsibility for published scientific claims; neither AI system is an author. The author's confirmation is the source for the earlier ChatGPT contribution account; detailed authorship and provenance of individual historical runs are not independently established. Independent external mathematical review remains outstanding.
+
+\section{Licensing and recommended citation}
+Copyright 2026 Alexander Vladimirovich Torchigin. Original software for which the author holds the necessary rights is licensed under MIT; original scientific materials for which he holds the necessary rights are licensed under Creative Commons Attribution 4.0 International, \url{https://creativecommons.org/licenses/by/4.0/}. Third-party content retains its applicable terms; see the accompanying licensing policy. Recommended citation: A. V. Torchigin, \emph{The A. V. Torchigin Conjectures: Binary Population Count Dynamics, Attractors, and Prefix Symmetries}, Mathematical Prism, version 1.0.0, unpublished research preprint (2026). No DOI has been assigned.
+
+\clearpage
+\input{appendix.tex}
+\clearpage
+\begin{thebibliography}{9}
+\bibitem{lagarias2021overview} J. C. Lagarias, \emph{The 3x+1 Problem: An Overview}, arXiv:2111.02635 (2021; overview of work as of 2010). \url{https://doi.org/10.48550/arXiv.2111.02635}.
+\bibitem{choi2018generalization} J. Y. Choi, \emph{A Generalization of Collatz Functions and Jacobsthal Numbers}, Journal of Integer Sequences 21 (2018), Article 18.5.4. \url{https://cs.uwaterloo.ca/journals/JIS/VOL21/Choi/choi10.pdf}.
+\bibitem{spiegelhofer2022binary} L. Spiegelhofer and M. Wallner, \emph{The binary digits of n+t}, arXiv:2005.07167v3 (2022). \url{https://doi.org/10.48550/arXiv.2005.07167}.
+\bibitem{karttunen2022oeis} A. Karttunen, OEIS A352895 (2022), maximum binary weight along a classical Collatz orbit. \url{https://oeis.org/A352895/internal}; accessed 2026-12-08.
+\bibitem{vectobt2025popcount} VectObt, \emph{The value of N+popcount(N) in binary}, Mathematics Stack Exchange (2025), forum discussion. \url{https://math.stackexchange.com/questions/5025729/the-value-of-n-textpopcountn-in-binary}; accessed 2026-12-08.
+\end{thebibliography}
+\end{document}

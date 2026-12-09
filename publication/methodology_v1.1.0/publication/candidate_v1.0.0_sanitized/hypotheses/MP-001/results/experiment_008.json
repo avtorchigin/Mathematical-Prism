@@ -1,0 +1,784 @@
+{
+    "hypothesis_id": "MP-001",
+    "experiment_id": "EXP-008",
+    "max_suffix_bits": 128,
+    "total_pairs": 9019,
+    "mismatches": 0,
+    "elapsed_seconds": 1.8389657590014394,
+    "results": [
+        {
+            "suffix_bits": 0,
+            "checked_pairs": 2,
+            "mismatches": 0,
+            "first_mismatch": null
+        },
+        {
+            "suffix_bits": 1,
+            "checked_pairs": 3,
+            "mismatches": 0,
+            "first_mismatch": null
+        },
+        {
+            "suffix_bits": 2,
+            "checked_pairs": 5,
+            "mismatches": 0,
+            "first_mismatch": null
+        },
+        {
+            "suffix_bits": 3,
+            "checked_pairs": 9,
+            "mismatches": 0,
+            "first_mismatch": null
+        },
+        {
+            "suffix_bits": 4,
+            "checked_pairs": 10,
+            "mismatches": 0,
+            "first_mismatch": null
+        },
+        {
+            "suffix_bits": 5,
+            "checked_pairs": 11,
+            "mismatches": 0,
+            "first_mismatch": null
+        },
+        {
+            "suffix_bits": 6,
+            "checked_pairs": 12,
+            "mismatches": 0,
+            "first_mismatch": null
+        },
+        {
+            "suffix_bits": 7,
+            "checked_pairs": 13,
+            "mismatches": 0,
+            "first_mismatch": null
+        },
+        {
+            "suffix_bits": 8,
+            "checked_pairs": 14,
+            "mismatches": 0,
+            "first_mismatch": null
+        },
+        {
+            "suffix_bits": 9,
+            "checked_pairs": 15,
+            "mismatches": 0,
+            "first_mismatch": null
+        },
+        {
+            "suffix_bits": 10,
+            "checked_pairs": 16,
+            "mismatches": 0,
+            "first_mismatch": null
+        },
+        {
+            "suffix_bits": 11,
+            "checked_pairs": 17,
+            "mismatches": 0,
+            "first_mismatch": null
+        },
+        {
+            "suffix_bits": 12,
+            "checked_pairs": 18,
+            "mismatches": 0,
+            "first_mismatch": null
+        },
+        {
+            "suffix_bits": 13,
+            "checked_pairs": 19,
+            "mismatches": 0,
+            "first_mismatch": null
+        },
+        {
+            "suffix_bits": 14,
+            "checked_pairs": 20,
+            "mismatches": 0,
+            "first_mismatch": null
+        },
+        {
+            "suffix_bits": 15,
+            "checked_pairs": 21,
+            "mismatches": 0,
+            "first_mismatch": null
+        },
+        {
+            "suffix_bits": 16,
+            "checked_pairs": 22,
+            "mismatches": 0,
+            "first_mismatch": null
+        },
+        {
+            "suffix_bits": 17,
+            "checked_pairs": 23,
+            "mismatches": 0,
+            "first_mismatch": null
+        },
+        {
+            "suffix_bits": 18,
+            "checked_pairs": 24,
+            "mismatches": 0,
+            "first_mismatch": null
+        },
+        {
+            "suffix_bits": 19,
+            "checked_pairs": 25,
+            "mismatches": 0,
+            "first_mismatch": null
+        },
+        {
+            "suffix_bits": 20,
+            "checked_pairs": 26,
+            "mismatches": 0,
+            "first_mismatch": null
+        },
+        {
+            "suffix_bits": 21,
+            "checked_pairs": 27,
+            "mismatches": 0,
+            "first_mismatch": null
+        },
+        {
+            "suffix_bits": 22,
+            "checked_pairs": 28,
+            "mismatches": 0,
+            "first_mismatch": null
+        },
+        {
+            "suffix_bits": 23,
+            "checked_pairs": 29,
+            "mismatches": 0,
+            "first_mismatch": null
+        },
+        {
+            "suffix_bits": 24,
+            "checked_pairs": 30,
+            "mismatches": 0,
+            "first_mismatch": null
+        },
+        {
+            "suffix_bits": 25,
+            "checked_pairs": 31,
+            "mismatches": 0,
+            "first_mismatch": null
+        },
+        {
+            "suffix_bits": 26,
+            "checked_pairs": 32,
+            "mismatches": 0,
+            "first_mismatch": null
+        },
+        {
+            "suffix_bits": 27,
+            "checked_pairs": 33,
+            "mismatches": 0,
+            "first_mismatch": null
+        },
+        {
+            "suffix_bits": 28,
+            "checked_pairs": 34,
+            "mismatches": 0,
+            "first_mismatch": null
+        },
+        {
+            "suffix_bits": 29,
+            "checked_pairs": 35,
+            "mismatches": 0,
+            "first_mismatch": null
+        },
+        {
+            "suffix_bits": 30,
+            "checked_pairs": 36,
+            "mismatches": 0,
+            "first_mismatch": null
+        },
+        {
+            "suffix_bits": 31,
+            "checked_pairs": 37,
+            "mismatches": 0,
+            "first_mismatch": null
+        },
+        {
+            "suffix_bits": 32,
+            "checked_pairs": 38,
+            "mismatches": 0,
+            "first_mismatch": null
+        },
+        {
+            "suffix_bits": 33,
+            "checked_pairs": 39,
+            "mismatches": 0,
+            "first_mismatch": null
+        },
+        {
+            "suffix_bits": 34,
+            "checked_pairs": 40,
+            "mismatches": 0,
+            "first_mismatch": null
+        },
+        {
+            "suffix_bits": 35,
+            "checked_pairs": 41,
+            "mismatches": 0,
+            "first_mismatch": null
+        },
+        {
+            "suffix_bits": 36,
+            "checked_pairs": 42,
+            "mismatches": 0,
+            "first_mismatch": null
+        },
+        {
+            "suffix_bits": 37,
+            "checked_pairs": 43,
+            "mismatches": 0,
+            "first_mismatch": null
+        },
+        {
+            "suffix_bits": 38,
+            "checked_pairs": 44,
+            "mismatches": 0,
+            "first_mismatch": null
+        },
+        {
+            "suffix_bits": 39,
+            "checked_pairs": 45,
+            "mismatches": 0,
+            "first_mismatch": null
+        },
+        {
+            "suffix_bits": 40,
+            "checked_pairs": 46,
+            "mismatches": 0,
+            "first_mismatch": null
+        },
+        {
+            "suffix_bits": 41,
+            "checked_pairs": 47,
+            "mismatches": 0,
+            "first_mismatch": null
+        },
+        {
+            "suffix_bits": 42,
+            "checked_pairs": 48,
+            "mismatches": 0,
+            "first_mismatch": null
+        },
+        {
+            "suffix_bits": 43,
+            "checked_pairs": 49,
+            "mismatches": 0,
+            "first_mismatch": null
+        },
+        {
+            "suffix_bits": 44,
+            "checked_pairs": 50,
+            "mismatches": 0,
+            "first_mismatch": null
+        },
+        {
+            "suffix_bits": 45,
+            "checked_pairs": 51,
+            "mismatches": 0,
+            "first_mismatch": null
+        },
+        {
+            "suffix_bits": 46,
+            "checked_pairs": 52,
+            "mismatches": 0,
+            "first_mismatch": null
+        },
+        {
+            "suffix_bits": 47,
+            "checked_pairs": 53,
+            "mismatches": 0,
+            "first_mismatch": null
+        },
+        {
+            "suffix_bits": 48,
+            "checked_pairs": 54,
+            "mismatches": 0,
+            "first_mismatch": null
+        },
+        {
+            "suffix_bits": 49,
+            "checked_pairs": 55,
+            "mismatches": 0,
+            "first_mismatch": null
+        },
+        {
+            "suffix_bits": 50,
+            "checked_pairs": 56,
+            "mismatches": 0,
+            "first_mismatch": null
+        },
+        {
+            "suffix_bits": 51,
+            "checked_pairs": 57,
+            "mismatches": 0,
+            "first_mismatch": null
+        },
+        {
+            "suffix_bits": 52,
+            "checked_pairs": 58,
+            "mismatches": 0,
+            "first_mismatch": null
+        },
+        {
+            "suffix_bits": 53,
+            "checked_pairs": 59,
+            "mismatches": 0,
+            "first_mismatch": null
+        },
+        {
+            "suffix_bits": 54,
+            "checked_pairs": 60,
+            "mismatches": 0,
+            "first_mismatch": null
+        },
+        {
+            "suffix_bits": 55,
+            "checked_pairs": 61,
+            "mismatches": 0,
+            "first_mismatch": null
+        },
+        {
+            "suffix_bits": 56,
+            "checked_pairs": 62,
+            "mismatches": 0,
+            "first_mismatch": null
+        },
+        {
+            "suffix_bits": 57,
+            "checked_pairs": 63,
+            "mismatches": 0,
+            "first_mismatch": null
+        },
+        {
+            "suffix_bits": 58,
+            "checked_pairs": 64,
+            "mismatches": 0,
+            "first_mismatch": null
+        },
+        {
+            "suffix_bits": 59,
+            "checked_pairs": 65,
+            "mismatches": 0,
+            "first_mismatch": null
+        },
+        {
+            "suffix_bits": 60,
+            "checked_pairs": 66,
+            "mismatches": 0,
+            "first_mismatch": null
+        },
+        {
+            "suffix_bits": 61,
+            "checked_pairs": 67,
+            "mismatches": 0,
+            "first_mismatch": null
+        },
+        {
+            "suffix_bits": 62,
+            "checked_pairs": 68,
+            "mismatches": 0,
+            "first_mismatch": null
+        },
+        {
+            "suffix_bits": 63,
+            "checked_pairs": 69,
+            "mismatches": 0,
+            "first_mismatch": null
+        },
+        {
+            "suffix_bits": 64,
+            "checked_pairs": 70,
+            "mismatches": 0,
+            "first_mismatch": null
+        },
+        {
+            "suffix_bits": 65,
+            "checked_pairs": 71,
+            "mismatches": 0,
+            "first_mismatch": null
+        },
+        {
+            "suffix_bits": 66,
+            "checked_pairs": 72,
+            "mismatches": 0,
+            "first_mismatch": null
+        },
+        {
+            "suffix_bits": 67,
+            "checked_pairs": 73,
+            "mismatches": 0,
+            "first_mismatch": null
+        },
+        {
+            "suffix_bits": 68,
+            "checked_pairs": 74,
+            "mismatches": 0,
+            "first_mismatch": null
+        },
+        {
+            "suffix_bits": 69,
+            "checked_pairs": 75,
+            "mismatches": 0,
+            "first_mismatch": null
+        },
+        {
+            "suffix_bits": 70,
+            "checked_pairs": 76,
+            "mismatches": 0,
+            "first_mismatch": null
+        },
+        {
+            "suffix_bits": 71,
+            "checked_pairs": 77,
+            "mismatches": 0,
+            "first_mismatch": null
+        },
+        {
+            "suffix_bits": 72,
+            "checked_pairs": 78,
+            "mismatches": 0,
+            "first_mismatch": null
+        },
+        {
+            "suffix_bits": 73,
+            "checked_pairs": 79,
+            "mismatches": 0,
+            "first_mismatch": null
+        },
+        {
+            "suffix_bits": 74,
+            "checked_pairs": 80,
+            "mismatches": 0,
+            "first_mismatch": null
+        },
+        {
+            "suffix_bits": 75,
+            "checked_pairs": 81,
+            "mismatches": 0,
+            "first_mismatch": null
+        },
+        {
+            "suffix_bits": 76,
+            "checked_pairs": 82,
+            "mismatches": 0,
+            "first_mismatch": null
+        },
+        {
+            "suffix_bits": 77,
+            "checked_pairs": 83,
+            "mismatches": 0,
+            "first_mismatch": null
+        },
+        {
+            "suffix_bits": 78,
+            "checked_pairs": 84,
+            "mismatches": 0,
+            "first_mismatch": null
+        },
+        {
+            "suffix_bits": 79,
+            "checked_pairs": 85,
+            "mismatches": 0,
+            "first_mismatch": null
+        },
+        {
+            "suffix_bits": 80,
+            "checked_pairs": 86,
+            "mismatches": 0,
+            "first_mismatch": null
+        },
+        {
+            "suffix_bits": 81,
+            "checked_pairs": 87,
+            "mismatches": 0,
+            "first_mismatch": null
+        },
+        {
+            "suffix_bits": 82,
+            "checked_pairs": 88,
+            "mismatches": 0,
+            "first_mismatch": null
+        },
+        {
+            "suffix_bits": 83,
+            "checked_pairs": 89,
+            "mismatches": 0,
+            "first_mismatch": null
+        },
+        {
+            "suffix_bits": 84,
+            "checked_pairs": 90,
+            "mismatches": 0,
+            "first_mismatch": null
+        },
+        {
+            "suffix_bits": 85,
+            "checked_pairs": 91,
+            "mismatches": 0,
+            "first_mismatch": null
+        },
+        {
+            "suffix_bits": 86,
+            "checked_pairs": 92,
+            "mismatches": 0,
+            "first_mismatch": null
+        },
+        {
+            "suffix_bits": 87,
+            "checked_pairs": 93,
+            "mismatches": 0,
+            "first_mismatch": null
+        },
+        {
+            "suffix_bits": 88,
+            "checked_pairs": 94,
+            "mismatches": 0,
+            "first_mismatch": null
+        },
+        {
+            "suffix_bits": 89,
+            "checked_pairs": 95,
+            "mismatches": 0,
+            "first_mismatch": null
+        },
+        {
+            "suffix_bits": 90,
+            "checked_pairs": 96,
+            "mismatches": 0,
+            "first_mismatch": null
+        },
+        {
+            "suffix_bits": 91,
+            "checked_pairs": 97,
+            "mismatches": 0,
+            "first_mismatch": null
+        },
+        {
+            "suffix_bits": 92,
+            "checked_pairs": 98,
+            "mismatches": 0,
+            "first_mismatch": null
+        },
+        {
+            "suffix_bits": 93,
+            "checked_pairs": 99,
+            "mismatches": 0,
+            "first_mismatch": null
+        },
+        {
+            "suffix_bits": 94,
+            "checked_pairs": 100,
+            "mismatches": 0,
+            "first_mismatch": null
+        },
+        {
+            "suffix_bits": 95,
+            "checked_pairs": 101,
+            "mismatches": 0,
+            "first_mismatch": null
+        },
+        {
+            "suffix_bits": 96,
+            "checked_pairs": 102,
+            "mismatches": 0,
+            "first_mismatch": null
+        },
+        {
+            "suffix_bits": 97,
+            "checked_pairs": 103,
+            "mismatches": 0,
+            "first_mismatch": null
+        },
+        {
+            "suffix_bits": 98,
+            "checked_pairs": 104,
+            "mismatches": 0,
+            "first_mismatch": null
+        },
+        {
+            "suffix_bits": 99,
+            "checked_pairs": 105,
+            "mismatches": 0,
+            "first_mismatch": null
+        },
+        {
+            "suffix_bits": 100,
+            "checked_pairs": 106,
+            "mismatches": 0,
+            "first_mismatch": null
+        },
+        {
+            "suffix_bits": 101,
+            "checked_pairs": 107,
+            "mismatches": 0,
+            "first_mismatch": null
+        },
+        {
+            "suffix_bits": 102,
+            "checked_pairs": 108,
+            "mismatches": 0,
+            "first_mismatch": null
+        },
+        {
+            "suffix_bits": 103,
+            "checked_pairs": 109,
+            "mismatches": 0,
+            "first_mismatch": null
+        },
+        {
+            "suffix_bits": 104,
+            "checked_pairs": 110,
+            "mismatches": 0,
+            "first_mismatch": null
+        },
+        {
+            "suffix_bits": 105,
+            "checked_pairs": 111,
+            "mismatches": 0,
+            "first_mismatch": null
+        },
+        {
+            "suffix_bits": 106,
+            "checked_pairs": 112,
+            "mismatches": 0,
+            "first_mismatch": null
+        },
+        {
+            "suffix_bits": 107,
+            "checked_pairs": 113,
+            "mismatches": 0,
+            "first_mismatch": null
+        },
+        {
+            "suffix_bits": 108,
+            "checked_pairs": 114,
+            "mismatches": 0,
+            "first_mismatch": null
+        },
+        {
+            "suffix_bits": 109,
+            "checked_pairs": 115,
+            "mismatches": 0,
+            "first_mismatch": null
+        },
+        {
+            "suffix_bits": 110,
+            "checked_pairs": 116,
+            "mismatches": 0,
+            "first_mismatch": null
+        },
+        {
+            "suffix_bits": 111,
+            "checked_pairs": 117,
+            "mismatches": 0,
+            "first_mismatch": null
+        },
+        {
+            "suffix_bits": 112,
+            "checked_pairs": 118,
+            "mismatches": 0,
+            "first_mismatch": null
+        },
+        {
+            "suffix_bits": 113,
+            "checked_pairs": 119,
+            "mismatches": 0,
+            "first_mismatch": null
+        },
+        {
+            "suffix_bits": 114,
+            "checked_pairs": 120,
+            "mismatches": 0,
+            "first_mismatch": null
+        },
+        {
+            "suffix_bits": 115,
+            "checked_pairs": 121,
+            "mismatches": 0,
+            "first_mismatch": null
+        },
+        {
+            "suffix_bits": 116,
+            "checked_pairs": 122,
+            "mismatches": 0,
+            "first_mismatch": null
+        },
+        {
+            "suffix_bits": 117,
+            "checked_pairs": 123,
+            "mismatches": 0,
+            "first_mismatch": null
+        },
+        {
+            "suffix_bits": 118,
+            "checked_pairs": 124,
+            "mismatches": 0,
+            "first_mismatch": null
+        },
+        {
+            "suffix_bits": 119,
+            "checked_pairs": 125,
+            "mismatches": 0,
+            "first_mismatch": null
+        },
+        {
+            "suffix_bits": 120,
+            "checked_pairs": 126,
+            "mismatches": 0,
+            "first_mismatch": null
+        },
+        {
+            "suffix_bits": 121,
+            "checked_pairs": 127,
+            "mismatches": 0,
+            "first_mismatch": null
+        },
+        {
+            "suffix_bits": 122,
+            "checked_pairs": 128,
+            "mismatches": 0,
+            "first_mismatch": null
+        },
+        {
+            "suffix_bits": 123,
+            "checked_pairs": 129,
+            "mismatches": 0,
+            "first_mismatch": null
+        },
+        {
+            "suffix_bits": 124,
+            "checked_pairs": 130,
+            "mismatches": 0,
+            "first_mismatch": null
+        },
+        {
+            "suffix_bits": 125,
+            "checked_pairs": 131,
+            "mismatches": 0,
+            "first_mismatch": null
+        },
+        {
+            "suffix_bits": 126,
+            "checked_pairs": 132,
+            "mismatches": 0,
+            "first_mismatch": null
+        },
+        {
+            "suffix_bits": 127,
+            "checked_pairs": 133,
+            "mismatches": 0,
+            "first_mismatch": null
+        },
+        {
+            "suffix_bits": 128,
+            "checked_pairs": 134,
+            "mismatches": 0,
+            "first_mismatch": null
+        }
+    ]
+}

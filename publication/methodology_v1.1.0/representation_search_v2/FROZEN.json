@@ -1,0 +1,17 @@
+{
+  "frozen_utc": "2026-12-09T18:25:08.412511+00:00",
+  "sha256": {
+    "PROTOCOL.md": "32135827aa5b40ef08c984c51b41581c16b436ffadbe459b56040245f0c97849",
+    "BENCHMARKS.md": "54e7cc674da7281b00fbc4552db22b85519d9292eb1ca7b563205f76fea83c6e",
+    "SEARCH_STRATEGIES.md": "a814df7fca5a0f542f50d5d315beabef92c13bba481ae0ea3d6a1826a79667a7",
+    "HEURISTIC_EVALUATION.md": "4c61a0c0c9f2eb8b986fe695cb9e33fc911dd4d1e5c7fedc655925bc79674cc9",
+    "REPRESENTATION_GRAPH.json": "ec8e0459d8e00516ae2b1f2ebcafb0fbe373cdfe43b960377d35531134da6c06",
+    "experiment.py": "058a2b6919b5e42a7ae62add248dcd2de0cc84b46a05184e4491ac0a7d66c2fe",
+    "supervisor.py": "149484a47e6ae6dde9c1ab9dbe5bc09df8333858a6640a5e7e2459ee23aa3e87",
+    "verify.py": "287e1405ba0b1a9234a65d2f4c29db84a569ba4ec5217320260f33d5ac899680",
+    "build_graph.py": "c127c5f9f8003ecae74889d3ce72eb06fdb4c0c2d203d3c763939c2b976e9746",
+    "../representation_search_v1/pilot.py": "deb9d2ea7169e4360efa669ccd89393f1482a78f26b62a1d45881e8461f3ba8f",
+    "../representation_search_v1/TRANSFORMATION_REGISTRY.json": "3eb1dcb365dadbc7d4010ba949fd1fe1fa25ad4ac41972053865f63299883e45",
+    "../research_engine_v2_2/representations.py": "a03c9aa7b81f123aa4ef7b245ea027e7115db41655587e79e7a98172ecc2c631"
+  }
+}

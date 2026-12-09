@@ -1,0 +1,12 @@
+{
+  "frozen_utc": "2026-12-09T17:51:09.967583+00:00",
+  "sha256": {
+    "torchigin_research_v1/PROTOCOL.md": "ecee55b210c1c08cf6afedaee62c1710ce49610b3b21f487fde1020a0e399473",
+    "torchigin_research_v1/REPRESENTATIONS.md": "b71a3c5e5b5e0aa456e00190a3132dae20a5566f1964ce11483e997067ce1749",
+    "torchigin_research_v1/ACCELERATED_DYNAMICS.md": "de6e6505d7d7ea7120be58e7b8c96ab086a2603295e899ce1b8f968f04983a4b",
+    "torchigin_research_v1/PROOFS.md": "4ce646dddd1573cd0a14119b66cd737674c2f5b8a1bc2d2a3bbf4e686495a241",
+    "torchigin_research_v1/experiment.py": "4d70f8ff8fe320fd39b3b3cde4b18da70fd4f2a52a6fe4f35aa1d08a40fbc591",
+    "torchigin_research_v1/supervise.py": "8bcca229c77163c441b9b7ad5e31d36167b19d3f196134550dc5ef6bec702763",
+    "bitcoin_research_v1/supervisor.py": "8aaebd0031d65f04c192b9d9292744249ddc79cd67ec3b9e336cb4015975adaf"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "status": "passed",
+  "candidate_target_object_checks": 176706,
+  "training_fits_checked": 18,
+  "all_552_candidates_and_all_recorded_counterexamples_checked": true,
+  "universal_proofs": "not machine-checked; verified separately as mathematical arguments"
+}

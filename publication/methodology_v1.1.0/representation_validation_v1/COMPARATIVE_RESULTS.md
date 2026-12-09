@@ -1,0 +1,19 @@
+# Results: ARS-019-001
+
+| Strategy | Tasks with accepted candidates | Universally justified among accepted tasks | Task instances accepted incorrectly | Search paths | Transformation budget units | Predicate evaluations |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| Original only | 0/12 | 0 | 0 | 12 | 0 | 320 |
+| BFS | 5/12 | 4 | 1 | 109 | 896 | 1,480 |
+| Beam | 4/12 | 3 | 1 | 74 | 824 | 1,752 |
+| Adaptive | 7/12 | 6 | 1 | 92 | 776 | 2,936 |
+| Exhaustive reference | 8/12 | 7 | 1 | 218 | 2,352 | 4,904 |
+
+For stochastic random search, there are ten seed runs per task, not ten independent task families. It accepted 50 of 120 runs, 40 of which correspond to universally justified candidate forms and 10 to the false S03 form. The other methods have one run per task. The first accepted candidate is the operational stopping point, and each record contains its path, visit index, expression, counterexample outcomes, counts and CPU/wall time. `VERIFICATION.json` contains held-out outcomes and explicit task/strategy/seed mappings. The first accepted candidate is also the only one assessed on the final set, so a cost to first independently verified correct candidate is available only when this one candidate is correct; no attempt is made to continue searching after a false acceptance.
+
+In this particular suite, adaptive used fewer aggregate path visits and transformation budget units than BFS, accepted more task instances, but used **more** predicate evaluations (2,936 versus 1,480). It does not show lower total cost. The compared tasks and code paths differ in practical work despite identical per-run ceilings. Wall times are single-threaded, extremely short and noisy, and the Windows CPU timer often returned zero. Raw per-run measurements are in SEARCH_HISTORY.json. Exhaustive stops on the first accepted candidate and is exhaustive only for searches that reach graph exhaustion; it is not evidence that no other candidate exists after acceptance.
+
+All 74 accepted candidates matched their eight final examples. This apparent 0/74 finite error rate is misleading: 14 accepted candidates (all runs accepting S03) implement “all consecutive differences equal”, which is arithmetic progression, not constancy. The sequence (1,2,3,4,5) passes that predicate but is not constant. Thus at least 14/74 accepted runs are universally wrong; this ratio counts repeated seeds and is not an independent-sample error estimate. The registered counterexample set rejected zero development-perfect candidates and missed this case. No experiment result was changed after finding the counterexample.
+
+The exhaustive reference recovered power-of-three via the two-edge ternary conversion / digit sum chain. Since every base-three digit is nonnegative, digit sum one means exactly one digit is one, hence n is a power of three; the converse is immediate. The direct original-node predicate family does not recover this task. The chain also illustrates transformation cost: it has two edges and three static work units in addition to the three-node equality predicate. No global description minimum or general chain advantage is established.
+
+For S01, first(first-differences)=0 exactly when the first two terms are equal. For S02, distinct(first-differences)=1 exactly when all consecutive differences agree. For I02, binary popcount=2 is its defining property; I03 and I04 are the appropriate residues equal to zero. For D01, T(n)>n exactly for odd positive n because the even branch halves and the odd branch adds a positive popcount. These are informal universal arguments, not machine-checked formal proofs. S03 is false as explained above. D02, I05, I06 and S04 received no accepted candidate in the exhaustive reference's accessible finite graph and operation limits; this is a search result, not a proof of universal inexpressibility.

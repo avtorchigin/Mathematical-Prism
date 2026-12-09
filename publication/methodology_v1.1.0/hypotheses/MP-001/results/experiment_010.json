@@ -1,0 +1,199 @@
+{
+    "hypothesis_id": "MP-004",
+    "experiment_id": "EXP-010",
+    "max_suffix_bits": 256,
+    "total_checked": 922578,
+    "total_mismatches": 0,
+    "elapsed_seconds": 220.16579394901055,
+    "results": [
+        {
+            "prefix": 65,
+            "binary": "1000001",
+            "checked": 33662,
+            "mismatches": 0,
+            "first_mismatch": null
+        },
+        {
+            "prefix": 66,
+            "binary": "1000010",
+            "checked": 33662,
+            "mismatches": 0,
+            "first_mismatch": null
+        },
+        {
+            "prefix": 68,
+            "binary": "1000100",
+            "checked": 33662,
+            "mismatches": 0,
+            "first_mismatch": null
+        },
+        {
+            "prefix": 67,
+            "binary": "1000011",
+            "checked": 33916,
+            "mismatches": 0,
+            "first_mismatch": null
+        },
+        {
+            "prefix": 69,
+            "binary": "1000101",
+            "checked": 33916,
+            "mismatches": 0,
+            "first_mismatch": null
+        },
+        {
+            "prefix": 100,
+            "binary": "1100100",
+            "checked": 33916,
+            "mismatches": 0,
+            "first_mismatch": null
+        },
+        {
+            "prefix": 112,
+            "binary": "1110000",
+            "checked": 33916,
+            "mismatches": 0,
+            "first_mismatch": null
+        },
+        {
+            "prefix": 99,
+            "binary": "1100011",
+            "checked": 34170,
+            "mismatches": 0,
+            "first_mismatch": null
+        },
+        {
+            "prefix": 102,
+            "binary": "1100110",
+            "checked": 34170,
+            "mismatches": 0,
+            "first_mismatch": null
+        },
+        {
+            "prefix": 105,
+            "binary": "1101001",
+            "checked": 34170,
+            "mismatches": 0,
+            "first_mismatch": null
+        },
+        {
+            "prefix": 106,
+            "binary": "1101010",
+            "checked": 34170,
+            "mismatches": 0,
+            "first_mismatch": null
+        },
+        {
+            "prefix": 108,
+            "binary": "1101100",
+            "checked": 34170,
+            "mismatches": 0,
+            "first_mismatch": null
+        },
+        {
+            "prefix": 113,
+            "binary": "1110001",
+            "checked": 34170,
+            "mismatches": 0,
+            "first_mismatch": null
+        },
+        {
+            "prefix": 114,
+            "binary": "1110010",
+            "checked": 34170,
+            "mismatches": 0,
+            "first_mismatch": null
+        },
+        {
+            "prefix": 116,
+            "binary": "1110100",
+            "checked": 34170,
+            "mismatches": 0,
+            "first_mismatch": null
+        },
+        {
+            "prefix": 120,
+            "binary": "1111000",
+            "checked": 34170,
+            "mismatches": 0,
+            "first_mismatch": null
+        },
+        {
+            "prefix": 107,
+            "binary": "1101011",
+            "checked": 34423,
+            "mismatches": 0,
+            "first_mismatch": null
+        },
+        {
+            "prefix": 109,
+            "binary": "1101101",
+            "checked": 34423,
+            "mismatches": 0,
+            "first_mismatch": null
+        },
+        {
+            "prefix": 110,
+            "binary": "1101110",
+            "checked": 34423,
+            "mismatches": 0,
+            "first_mismatch": null
+        },
+        {
+            "prefix": 115,
+            "binary": "1110011",
+            "checked": 34423,
+            "mismatches": 0,
+            "first_mismatch": null
+        },
+        {
+            "prefix": 121,
+            "binary": "1111001",
+            "checked": 34423,
+            "mismatches": 0,
+            "first_mismatch": null
+        },
+        {
+            "prefix": 122,
+            "binary": "1111010",
+            "checked": 34423,
+            "mismatches": 0,
+            "first_mismatch": null
+        },
+        {
+            "prefix": 111,
+            "binary": "1101111",
+            "checked": 34676,
+            "mismatches": 0,
+            "first_mismatch": null
+        },
+        {
+            "prefix": 119,
+            "binary": "1110111",
+            "checked": 34676,
+            "mismatches": 0,
+            "first_mismatch": null
+        },
+        {
+            "prefix": 123,
+            "binary": "1111011",
+            "checked": 34676,
+            "mismatches": 0,
+            "first_mismatch": null
+        },
+        {
+            "prefix": 98,
+            "binary": "1100010",
+            "checked": 33916,
+            "mismatches": 0,
+            "first_mismatch": null
+        },
+        {
+            "prefix": 104,
+            "binary": "1101000",
+            "checked": 33916,
+            "mismatches": 0,
+            "first_mismatch": null
+        }
+    ]
+}

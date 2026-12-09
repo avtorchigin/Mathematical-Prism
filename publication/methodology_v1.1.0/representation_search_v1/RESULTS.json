@@ -1,0 +1,322 @@
+{
+  "run": "ARS-017-001",
+  "completed_through": "B017-DYN",
+  "results": [
+    {
+      "task": "B017-INT",
+      "strategy": "S0",
+      "visited": 1,
+      "selected": null,
+      "development_perfect": 0,
+      "final_audits": []
+    },
+    {
+      "task": "B017-INT",
+      "strategy": "S1",
+      "visited": 7,
+      "selected": [
+        3,
+        1,
+        [
+          "TR017-03"
+        ],
+        "=1",
+        "REP-006"
+      ],
+      "development_perfect": 1,
+      "final_audits": [
+        {
+          "path": [
+            "TR017-03"
+          ],
+          "predicate": "=1",
+          "node": "REP-006",
+          "final_errors": 0,
+          "final_count": 192,
+          "transform_ns": 169800,
+          "detector_ns": 148300
+        }
+      ]
+    },
+    {
+      "task": "B017-INT",
+      "strategy": "S2",
+      "visited": 12,
+      "selected": [
+        3,
+        1,
+        [
+          "TR017-03"
+        ],
+        "=1",
+        "REP-006"
+      ],
+      "development_perfect": 2,
+      "final_audits": [
+        {
+          "path": [
+            "TR017-03"
+          ],
+          "predicate": "=1",
+          "node": "REP-006",
+          "final_errors": 0,
+          "final_count": 192,
+          "transform_ns": 163800,
+          "detector_ns": 147000
+        },
+        {
+          "path": [
+            "TR017-01",
+            "TR017-04"
+          ],
+          "predicate": "=1",
+          "node": "REP-006",
+          "final_errors": 0,
+          "final_count": 192,
+          "transform_ns": 768300,
+          "detector_ns": 167100
+        }
+      ]
+    },
+    {
+      "task": "B017-INT",
+      "strategy": "S3",
+      "visited": 12,
+      "selected": [
+        3,
+        1,
+        [
+          "TR017-03"
+        ],
+        "=1",
+        "REP-006"
+      ],
+      "development_perfect": 2,
+      "final_audits": [
+        {
+          "path": [
+            "TR017-03"
+          ],
+          "predicate": "=1",
+          "node": "REP-006",
+          "final_errors": 0,
+          "final_count": 192,
+          "transform_ns": 163800,
+          "detector_ns": 147500
+        },
+        {
+          "path": [
+            "TR017-01",
+            "TR017-04"
+          ],
+          "predicate": "=1",
+          "node": "REP-006",
+          "final_errors": 0,
+          "final_count": 192,
+          "transform_ns": 769400,
+          "detector_ns": 147400
+        }
+      ]
+    },
+    {
+      "task": "B017-SEQ",
+      "strategy": "S0",
+      "visited": 1,
+      "selected": null,
+      "development_perfect": 0,
+      "final_audits": []
+    },
+    {
+      "task": "B017-SEQ",
+      "strategy": "S1",
+      "visited": 2,
+      "selected": null,
+      "development_perfect": 0,
+      "final_audits": []
+    },
+    {
+      "task": "B017-SEQ",
+      "strategy": "S2",
+      "visited": 4,
+      "selected": [
+        3,
+        2,
+        [
+          "TR017-09",
+          "TR017-10"
+        ],
+        "=1",
+        "R017-DISTINCT"
+      ],
+      "development_perfect": 1,
+      "final_audits": [
+        {
+          "path": [
+            "TR017-09",
+            "TR017-10"
+          ],
+          "predicate": "=1",
+          "node": "R017-DISTINCT",
+          "final_errors": 0,
+          "final_count": 32,
+          "transform_ns": 231600,
+          "detector_ns": 40200
+        }
+      ]
+    },
+    {
+      "task": "B017-SEQ",
+      "strategy": "S3",
+      "visited": 4,
+      "selected": [
+        3,
+        2,
+        [
+          "TR017-09",
+          "TR017-10"
+        ],
+        "=1",
+        "R017-DISTINCT"
+      ],
+      "development_perfect": 1,
+      "final_audits": [
+        {
+          "path": [
+            "TR017-09",
+            "TR017-10"
+          ],
+          "predicate": "=1",
+          "node": "R017-DISTINCT",
+          "final_errors": 0,
+          "final_count": 32,
+          "transform_ns": 125900,
+          "detector_ns": 26900
+        }
+      ]
+    },
+    {
+      "task": "B017-DYN",
+      "strategy": "S0",
+      "visited": 1,
+      "selected": null,
+      "development_perfect": 0,
+      "final_audits": []
+    },
+    {
+      "task": "B017-DYN",
+      "strategy": "S1",
+      "visited": 7,
+      "selected": [
+        3,
+        1,
+        [
+          "TR017-06"
+        ],
+        "=0",
+        "REP-005"
+      ],
+      "development_perfect": 1,
+      "final_audits": [
+        {
+          "path": [
+            "TR017-06"
+          ],
+          "predicate": "=0",
+          "node": "REP-005",
+          "final_errors": 0,
+          "final_count": 192,
+          "transform_ns": 181500,
+          "detector_ns": 153100
+        }
+      ]
+    },
+    {
+      "task": "B017-DYN",
+      "strategy": "S2",
+      "visited": 12,
+      "selected": [
+        3,
+        1,
+        [
+          "TR017-06"
+        ],
+        "=0",
+        "REP-005"
+      ],
+      "development_perfect": 2,
+      "final_audits": [
+        {
+          "path": [
+            "TR017-06"
+          ],
+          "predicate": "=0",
+          "node": "REP-005",
+          "final_errors": 0,
+          "final_count": 192,
+          "transform_ns": 189800,
+          "detector_ns": 156600
+        },
+        {
+          "path": [
+            "TR017-07",
+            "TR017-08",
+            "TR017-11"
+          ],
+          "predicate": "<0",
+          "node": "R017-FIRST",
+          "final_errors": 0,
+          "final_count": 192,
+          "transform_ns": 753300,
+          "detector_ns": 157300
+        }
+      ]
+    },
+    {
+      "task": "B017-DYN",
+      "strategy": "S3",
+      "visited": 12,
+      "selected": [
+        3,
+        1,
+        [
+          "TR017-06"
+        ],
+        "=0",
+        "REP-005"
+      ],
+      "development_perfect": 2,
+      "final_audits": [
+        {
+          "path": [
+            "TR017-06"
+          ],
+          "predicate": "=0",
+          "node": "REP-005",
+          "final_errors": 0,
+          "final_count": 192,
+          "transform_ns": 231800,
+          "detector_ns": 157200
+        },
+        {
+          "path": [
+            "TR017-07",
+            "TR017-08",
+            "TR017-11"
+          ],
+          "predicate": "<0",
+          "node": "R017-FIRST",
+          "final_errors": 0,
+          "final_count": 192,
+          "transform_ns": 928500,
+          "detector_ns": 157500
+        }
+      ]
+    }
+  ],
+  "expression_evaluations": 16064,
+  "path_visits": 75,
+  "wall_seconds": 0.0940000000409782,
+  "python": "3.11.3 (tags/v3.11.3:f3909b8, Apr  4 2023, 23:49:59) [MSC v.1934 64 bit (AMD64)]",
+  "platform": "Windows-10-10.0.19045-SP0",
+  "cached_objects_only": true
+}

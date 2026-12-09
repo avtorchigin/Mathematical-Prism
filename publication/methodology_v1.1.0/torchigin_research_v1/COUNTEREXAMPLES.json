@@ -1,0 +1,797 @@
+[
+  {
+    "id": "T16-R01-H1",
+    "rank": "magnitude",
+    "horizon": 1,
+    "counterexample": {
+      "n": 9,
+      "trajectory": [
+        9,
+        11
+      ],
+      "initial_rank": 9,
+      "final_rank": 11
+    },
+    "minimality": "smallest odd initial state in 1..8191 outside known cycles",
+    "status": "refuted fixed-horizon rank"
+  },
+  {
+    "id": "T16-R01-H2",
+    "rank": "magnitude",
+    "horizon": 2,
+    "counterexample": {
+      "n": 23,
+      "trajectory": [
+        23,
+        27,
+        31
+      ],
+      "initial_rank": 23,
+      "final_rank": 31
+    },
+    "minimality": "smallest odd initial state in 1..8191 outside known cycles",
+    "status": "refuted fixed-horizon rank"
+  },
+  {
+    "id": "T16-R01-H4",
+    "rank": "magnitude",
+    "horizon": 4,
+    "counterexample": {
+      "n": 231,
+      "trajectory": [
+        231,
+        237,
+        243,
+        249,
+        255
+      ],
+      "initial_rank": 231,
+      "final_rank": 255
+    },
+    "minimality": "smallest odd initial state in 1..8191 outside known cycles",
+    "status": "refuted fixed-horizon rank"
+  },
+  {
+    "id": "T16-R01-H8",
+    "rank": "magnitude",
+    "horizon": 8,
+    "counterexample": {
+      "n": 423,
+      "trajectory": [
+        423,
+        429,
+        435,
+        441,
+        447,
+        455,
+        461,
+        467,
+        473
+      ],
+      "initial_rank": 423,
+      "final_rank": 473
+    },
+    "minimality": "smallest odd initial state in 1..8191 outside known cycles",
+    "status": "refuted fixed-horizon rank"
+  },
+  {
+    "id": "T16-R02-H1",
+    "rank": "bit_length",
+    "horizon": 1,
+    "counterexample": {
+      "n": 9,
+      "trajectory": [
+        9,
+        11
+      ],
+      "initial_rank": 4,
+      "final_rank": 4
+    },
+    "minimality": "smallest odd initial state in 1..8191 outside known cycles",
+    "status": "refuted fixed-horizon rank"
+  },
+  {
+    "id": "T16-R02-H2",
+    "rank": "bit_length",
+    "horizon": 2,
+    "counterexample": {
+      "n": 15,
+      "trajectory": [
+        15,
+        19,
+        11
+      ],
+      "initial_rank": 4,
+      "final_rank": 4
+    },
+    "minimality": "smallest odd initial state in 1..8191 outside known cycles",
+    "status": "refuted fixed-horizon rank"
+  },
+  {
+    "id": "T16-R02-H4",
+    "rank": "bit_length",
+    "horizon": 4,
+    "counterexample": {
+      "n": 53,
+      "trajectory": [
+        53,
+        57,
+        61,
+        33,
+        35
+      ],
+      "initial_rank": 6,
+      "final_rank": 6
+    },
+    "minimality": "smallest odd initial state in 1..8191 outside known cycles",
+    "status": "refuted fixed-horizon rank"
+  },
+  {
+    "id": "T16-R02-H8",
+    "rank": "bit_length",
+    "horizon": 8,
+    "counterexample": {
+      "n": 423,
+      "trajectory": [
+        423,
+        429,
+        435,
+        441,
+        447,
+        455,
+        461,
+        467,
+        473
+      ],
+      "initial_rank": 9,
+      "final_rank": 9
+    },
+    "minimality": "smallest odd initial state in 1..8191 outside known cycles",
+    "status": "refuted fixed-horizon rank"
+  },
+  {
+    "id": "T16-R03-H1",
+    "rank": "popcount",
+    "horizon": 1,
+    "counterexample": {
+      "n": 9,
+      "trajectory": [
+        9,
+        11
+      ],
+      "initial_rank": 2,
+      "final_rank": 3
+    },
+    "minimality": "smallest odd initial state in 1..8191 outside known cycles",
+    "status": "refuted fixed-horizon rank"
+  },
+  {
+    "id": "T16-R03-H2",
+    "rank": "popcount",
+    "horizon": 2,
+    "counterexample": {
+      "n": 17,
+      "trajectory": [
+        17,
+        19,
+        11
+      ],
+      "initial_rank": 2,
+      "final_rank": 3
+    },
+    "minimality": "smallest odd initial state in 1..8191 outside known cycles",
+    "status": "refuted fixed-horizon rank"
+  },
+  {
+    "id": "T16-R03-H4",
+    "rank": "popcount",
+    "horizon": 4,
+    "counterexample": {
+      "n": 65,
+      "trajectory": [
+        65,
+        67,
+        35,
+        19,
+        11
+      ],
+      "initial_rank": 2,
+      "final_rank": 3
+    },
+    "minimality": "smallest odd initial state in 1..8191 outside known cycles",
+    "status": "refuted fixed-horizon rank"
+  },
+  {
+    "id": "T16-R03-H8",
+    "rank": "popcount",
+    "horizon": 8,
+    "counterexample": {
+      "n": 389,
+      "trajectory": [
+        389,
+        393,
+        397,
+        201,
+        205,
+        105,
+        109,
+        57,
+        61
+      ],
+      "initial_rank": 4,
+      "final_rank": 5
+    },
+    "minimality": "smallest odd initial state in 1..8191 outside known cycles",
+    "status": "refuted fixed-horizon rank"
+  },
+  {
+    "id": "T16-R04-H1",
+    "rank": "run_count",
+    "horizon": 1,
+    "counterexample": {
+      "n": 9,
+      "trajectory": [
+        9,
+        11
+      ],
+      "initial_rank": 3,
+      "final_rank": 3
+    },
+    "minimality": "smallest odd initial state in 1..8191 outside known cycles",
+    "status": "refuted fixed-horizon rank"
+  },
+  {
+    "id": "T16-R04-H2",
+    "rank": "run_count",
+    "horizon": 2,
+    "counterexample": {
+      "n": 15,
+      "trajectory": [
+        15,
+        19,
+        11
+      ],
+      "initial_rank": 1,
+      "final_rank": 3
+    },
+    "minimality": "smallest odd initial state in 1..8191 outside known cycles",
+    "status": "refuted fixed-horizon rank"
+  },
+  {
+    "id": "T16-R04-H4",
+    "rank": "run_count",
+    "horizon": 4,
+    "counterexample": {
+      "n": 23,
+      "trajectory": [
+        23,
+        27,
+        31,
+        9,
+        11
+      ],
+      "initial_rank": 3,
+      "final_rank": 3
+    },
+    "minimality": "smallest odd initial state in 1..8191 outside known cycles",
+    "status": "refuted fixed-horizon rank"
+  },
+  {
+    "id": "T16-R04-H8",
+    "rank": "run_count",
+    "horizon": 8,
+    "counterexample": {
+      "n": 95,
+      "trajectory": [
+        95,
+        101,
+        105,
+        109,
+        57,
+        61,
+        33,
+        35,
+        19
+      ],
+      "initial_rank": 3,
+      "final_rank": 3
+    },
+    "minimality": "smallest odd initial state in 1..8191 outside known cycles",
+    "status": "refuted fixed-horizon rank"
+  },
+  {
+    "id": "T16-R05-H1",
+    "rank": "length_weight",
+    "horizon": 1,
+    "counterexample": {
+      "n": 9,
+      "trajectory": [
+        9,
+        11
+      ],
+      "initial_rank": [
+        4,
+        2
+      ],
+      "final_rank": [
+        4,
+        3
+      ]
+    },
+    "minimality": "smallest odd initial state in 1..8191 outside known cycles",
+    "status": "refuted fixed-horizon rank"
+  },
+  {
+    "id": "T16-R05-H2",
+    "rank": "length_weight",
+    "horizon": 2,
+    "counterexample": {
+      "n": 23,
+      "trajectory": [
+        23,
+        27,
+        31
+      ],
+      "initial_rank": [
+        5,
+        4
+      ],
+      "final_rank": [
+        5,
+        5
+      ]
+    },
+    "minimality": "smallest odd initial state in 1..8191 outside known cycles",
+    "status": "refuted fixed-horizon rank"
+  },
+  {
+    "id": "T16-R05-H4",
+    "rank": "length_weight",
+    "horizon": 4,
+    "counterexample": {
+      "n": 231,
+      "trajectory": [
+        231,
+        237,
+        243,
+        249,
+        255
+      ],
+      "initial_rank": [
+        8,
+        6
+      ],
+      "final_rank": [
+        8,
+        8
+      ]
+    },
+    "minimality": "smallest odd initial state in 1..8191 outside known cycles",
+    "status": "refuted fixed-horizon rank"
+  },
+  {
+    "id": "T16-R05-H8",
+    "rank": "length_weight",
+    "horizon": 8,
+    "counterexample": {
+      "n": 423,
+      "trajectory": [
+        423,
+        429,
+        435,
+        441,
+        447,
+        455,
+        461,
+        467,
+        473
+      ],
+      "initial_rank": [
+        9,
+        6
+      ],
+      "final_rank": [
+        9,
+        6
+      ]
+    },
+    "minimality": "smallest odd initial state in 1..8191 outside known cycles",
+    "status": "refuted fixed-horizon rank"
+  },
+  {
+    "id": "T16-R06-H1",
+    "rank": "weight_length",
+    "horizon": 1,
+    "counterexample": {
+      "n": 9,
+      "trajectory": [
+        9,
+        11
+      ],
+      "initial_rank": [
+        2,
+        4
+      ],
+      "final_rank": [
+        3,
+        4
+      ]
+    },
+    "minimality": "smallest odd initial state in 1..8191 outside known cycles",
+    "status": "refuted fixed-horizon rank"
+  },
+  {
+    "id": "T16-R06-H2",
+    "rank": "weight_length",
+    "horizon": 2,
+    "counterexample": {
+      "n": 17,
+      "trajectory": [
+        17,
+        19,
+        11
+      ],
+      "initial_rank": [
+        2,
+        5
+      ],
+      "final_rank": [
+        3,
+        4
+      ]
+    },
+    "minimality": "smallest odd initial state in 1..8191 outside known cycles",
+    "status": "refuted fixed-horizon rank"
+  },
+  {
+    "id": "T16-R06-H4",
+    "rank": "weight_length",
+    "horizon": 4,
+    "counterexample": {
+      "n": 65,
+      "trajectory": [
+        65,
+        67,
+        35,
+        19,
+        11
+      ],
+      "initial_rank": [
+        2,
+        7
+      ],
+      "final_rank": [
+        3,
+        4
+      ]
+    },
+    "minimality": "smallest odd initial state in 1..8191 outside known cycles",
+    "status": "refuted fixed-horizon rank"
+  },
+  {
+    "id": "T16-R06-H8",
+    "rank": "weight_length",
+    "horizon": 8,
+    "counterexample": {
+      "n": 389,
+      "trajectory": [
+        389,
+        393,
+        397,
+        201,
+        205,
+        105,
+        109,
+        57,
+        61
+      ],
+      "initial_rank": [
+        4,
+        9
+      ],
+      "final_rank": [
+        5,
+        6
+      ]
+    },
+    "minimality": "smallest odd initial state in 1..8191 outside known cycles",
+    "status": "refuted fixed-horizon rank"
+  },
+  {
+    "id": "T16-R07-H1",
+    "rank": "runs_length",
+    "horizon": 1,
+    "counterexample": {
+      "n": 9,
+      "trajectory": [
+        9,
+        11
+      ],
+      "initial_rank": [
+        3,
+        4
+      ],
+      "final_rank": [
+        3,
+        4
+      ]
+    },
+    "minimality": "smallest odd initial state in 1..8191 outside known cycles",
+    "status": "refuted fixed-horizon rank"
+  },
+  {
+    "id": "T16-R07-H2",
+    "rank": "runs_length",
+    "horizon": 2,
+    "counterexample": {
+      "n": 15,
+      "trajectory": [
+        15,
+        19,
+        11
+      ],
+      "initial_rank": [
+        1,
+        4
+      ],
+      "final_rank": [
+        3,
+        4
+      ]
+    },
+    "minimality": "smallest odd initial state in 1..8191 outside known cycles",
+    "status": "refuted fixed-horizon rank"
+  },
+  {
+    "id": "T16-R07-H4",
+    "rank": "runs_length",
+    "horizon": 4,
+    "counterexample": {
+      "n": 127,
+      "trajectory": [
+        127,
+        67,
+        35,
+        19,
+        11
+      ],
+      "initial_rank": [
+        1,
+        7
+      ],
+      "final_rank": [
+        3,
+        4
+      ]
+    },
+    "minimality": "smallest odd initial state in 1..8191 outside known cycles",
+    "status": "refuted fixed-horizon rank"
+  },
+  {
+    "id": "T16-R07-H8",
+    "rank": "runs_length",
+    "horizon": 8,
+    "counterexample": {
+      "n": 231,
+      "trajectory": [
+        231,
+        237,
+        243,
+        249,
+        255,
+        263,
+        267,
+        271,
+        69
+      ],
+      "initial_rank": [
+        3,
+        8
+      ],
+      "final_rank": [
+        5,
+        7
+      ]
+    },
+    "minimality": "smallest odd initial state in 1..8191 outside known cycles",
+    "status": "refuted fixed-horizon rank"
+  },
+  {
+    "id": "T16-R08-H1",
+    "rank": "residue_magnitude",
+    "horizon": 1,
+    "counterexample": {
+      "n": 9,
+      "trajectory": [
+        9,
+        11
+      ],
+      "initial_rank": [
+        1,
+        9
+      ],
+      "final_rank": [
+        3,
+        11
+      ]
+    },
+    "minimality": "smallest odd initial state in 1..8191 outside known cycles",
+    "status": "refuted fixed-horizon rank"
+  },
+  {
+    "id": "T16-R08-H2",
+    "rank": "residue_magnitude",
+    "horizon": 2,
+    "counterexample": {
+      "n": 17,
+      "trajectory": [
+        17,
+        19,
+        11
+      ],
+      "initial_rank": [
+        1,
+        17
+      ],
+      "final_rank": [
+        3,
+        11
+      ]
+    },
+    "minimality": "smallest odd initial state in 1..8191 outside known cycles",
+    "status": "refuted fixed-horizon rank"
+  },
+  {
+    "id": "T16-R08-H4",
+    "rank": "residue_magnitude",
+    "horizon": 4,
+    "counterexample": {
+      "n": 57,
+      "trajectory": [
+        57,
+        61,
+        33,
+        35,
+        19
+      ],
+      "initial_rank": [
+        1,
+        57
+      ],
+      "final_rank": [
+        3,
+        19
+      ]
+    },
+    "minimality": "smallest odd initial state in 1..8191 outside known cycles",
+    "status": "refuted fixed-horizon rank"
+  },
+  {
+    "id": "T16-R08-H8",
+    "rank": "residue_magnitude",
+    "horizon": 8,
+    "counterexample": {
+      "n": 185,
+      "trajectory": [
+        185,
+        95,
+        101,
+        105,
+        109,
+        57,
+        61,
+        33,
+        35
+      ],
+      "initial_rank": [
+        1,
+        185
+      ],
+      "final_rank": [
+        3,
+        35
+      ]
+    },
+    "minimality": "smallest odd initial state in 1..8191 outside known cycles",
+    "status": "refuted fixed-horizon rank"
+  },
+  {
+    "id": "T16-R09-H1",
+    "rank": "valuation_magnitude",
+    "horizon": 1,
+    "counterexample": {
+      "n": 9,
+      "trajectory": [
+        9,
+        11
+      ],
+      "initial_rank": [
+        0,
+        9
+      ],
+      "final_rank": [
+        1,
+        11
+      ]
+    },
+    "minimality": "smallest odd initial state in 1..8191 outside known cycles",
+    "status": "refuted fixed-horizon rank"
+  },
+  {
+    "id": "T16-R09-H2",
+    "rank": "valuation_magnitude",
+    "horizon": 2,
+    "counterexample": {
+      "n": 15,
+      "trajectory": [
+        15,
+        19,
+        11
+      ],
+      "initial_rank": [
+        0,
+        15
+      ],
+      "final_rank": [
+        1,
+        11
+      ]
+    },
+    "minimality": "smallest odd initial state in 1..8191 outside known cycles",
+    "status": "refuted fixed-horizon rank"
+  },
+  {
+    "id": "T16-R09-H4",
+    "rank": "valuation_magnitude",
+    "horizon": 4,
+    "counterexample": {
+      "n": 23,
+      "trajectory": [
+        23,
+        27,
+        31,
+        9,
+        11
+      ],
+      "initial_rank": [
+        0,
+        23
+      ],
+      "final_rank": [
+        1,
+        11
+      ]
+    },
+    "minimality": "smallest odd initial state in 1..8191 outside known cycles",
+    "status": "refuted fixed-horizon rank"
+  },
+  {
+    "id": "T16-R09-H8",
+    "rank": "valuation_magnitude",
+    "horizon": 8,
+    "counterexample": {
+      "n": 95,
+      "trajectory": [
+        95,
+        101,
+        105,
+        109,
+        57,
+        61,
+        33,
+        35,
+        19
+      ],
+      "initial_rank": [
+        0,
+        95
+      ],
+      "final_rank": [
+        1,
+        19
+      ]
+    },
+    "minimality": "smallest odd initial state in 1..8191 outside known cycles",
+    "status": "refuted fixed-horizon rank"
+  }
+]

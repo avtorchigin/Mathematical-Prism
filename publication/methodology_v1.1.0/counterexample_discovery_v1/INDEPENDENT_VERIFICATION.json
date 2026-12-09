@@ -1,0 +1,8 @@
+{
+  "status": "passed",
+  "candidate_object_checks": 278784,
+  "registry_candidates": 56,
+  "trajectory_transitions_checked": 4749,
+  "pairwise_disjoint_sets": true,
+  "limitations": "No formal proof checker or independent verification of every complexity/timing value."
+}

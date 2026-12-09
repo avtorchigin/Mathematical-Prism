@@ -1,0 +1,1415 @@
+{
+  "run": "ARS-017-001",
+  "completed_through": "B017-DYN",
+  "records": [
+    {
+      "task": "B017-INT",
+      "strategy": "S0",
+      "path": [],
+      "node": "R017-POSINT",
+      "guard": "passed",
+      "work_units": 0,
+      "information_preserved": true,
+      "property_preservation": "requires separate proof",
+      "development_errors": {
+        "=0": 7,
+        "=1": 6,
+        "=2": 6,
+        "<0": 7,
+        ">0": 57
+      },
+      "transform_ns": 104200,
+      "detector_ns": 666400
+    },
+    {
+      "task": "B017-INT",
+      "strategy": "S1",
+      "path": [],
+      "node": "R017-POSINT",
+      "guard": "passed",
+      "work_units": 0,
+      "information_preserved": true,
+      "property_preservation": "requires separate proof",
+      "development_errors": {
+        "=0": 7,
+        "=1": 6,
+        "=2": 6,
+        "<0": 7,
+        ">0": 57
+      },
+      "transform_ns": 52200,
+      "detector_ns": 345800
+    },
+    {
+      "task": "B017-INT",
+      "strategy": "S1",
+      "path": [
+        "TR017-01"
+      ],
+      "node": "REP-001",
+      "guard": "passed",
+      "work_units": 1,
+      "information_preserved": true,
+      "property_preservation": "requires separate proof",
+      "development_errors": {},
+      "transform_ns": 206300,
+      "detector_ns": 0
+    },
+    {
+      "task": "B017-INT",
+      "strategy": "S1",
+      "path": [
+        "TR017-02"
+      ],
+      "node": "REP-002",
+      "guard": "passed",
+      "work_units": 1,
+      "information_preserved": true,
+      "property_preservation": "requires separate proof",
+      "development_errors": {},
+      "transform_ns": 139000,
+      "detector_ns": 0
+    },
+    {
+      "task": "B017-INT",
+      "strategy": "S1",
+      "path": [
+        "TR017-03"
+      ],
+      "node": "REP-006",
+      "guard": "passed",
+      "work_units": 1,
+      "information_preserved": false,
+      "property_preservation": "requires separate proof",
+      "development_errors": {
+        "=0": 7,
+        "=1": 0,
+        "=2": 22,
+        "<0": 7,
+        ">0": 57
+      },
+      "transform_ns": 58200,
+      "detector_ns": 249300
+    },
+    {
+      "task": "B017-INT",
+      "strategy": "S1",
+      "path": [
+        "TR017-05"
+      ],
+      "node": "REP-007",
+      "guard": "passed",
+      "work_units": 1,
+      "information_preserved": false,
+      "property_preservation": "requires separate proof",
+      "development_errors": {
+        "=0": 7,
+        "=1": 6,
+        "=2": 7,
+        "<0": 7,
+        ">0": 57
+      },
+      "transform_ns": 57900,
+      "detector_ns": 248400
+    },
+    {
+      "task": "B017-INT",
+      "strategy": "S1",
+      "path": [
+        "TR017-06"
+      ],
+      "node": "REP-005",
+      "guard": "passed",
+      "work_units": 1,
+      "information_preserved": false,
+      "property_preservation": "requires separate proof",
+      "development_errors": {
+        "=0": 27,
+        "=1": 37,
+        "=2": 7,
+        "<0": 7,
+        ">0": 37
+      },
+      "transform_ns": 58400,
+      "detector_ns": 254800
+    },
+    {
+      "task": "B017-INT",
+      "strategy": "S1",
+      "path": [
+        "TR017-07"
+      ],
+      "node": "REP-008",
+      "guard": "passed",
+      "work_units": 1,
+      "information_preserved": true,
+      "property_preservation": "requires separate proof",
+      "development_errors": {},
+      "transform_ns": 101600,
+      "detector_ns": 0
+    },
+    {
+      "task": "B017-INT",
+      "strategy": "S2",
+      "path": [],
+      "node": "R017-POSINT",
+      "guard": "passed",
+      "work_units": 0,
+      "information_preserved": true,
+      "property_preservation": "requires separate proof",
+      "development_errors": {
+        "=0": 7,
+        "=1": 6,
+        "=2": 6,
+        "<0": 7,
+        ">0": 57
+      },
+      "transform_ns": 23000,
+      "detector_ns": 250600
+    },
+    {
+      "task": "B017-INT",
+      "strategy": "S2",
+      "path": [
+        "TR017-01"
+      ],
+      "node": "REP-001",
+      "guard": "passed",
+      "work_units": 1,
+      "information_preserved": true,
+      "property_preservation": "requires separate proof",
+      "development_errors": {},
+      "transform_ns": 185400,
+      "detector_ns": 0
+    },
+    {
+      "task": "B017-INT",
+      "strategy": "S2",
+      "path": [
+        "TR017-02"
+      ],
+      "node": "REP-002",
+      "guard": "passed",
+      "work_units": 1,
+      "information_preserved": true,
+      "property_preservation": "requires separate proof",
+      "development_errors": {},
+      "transform_ns": 133100,
+      "detector_ns": 0
+    },
+    {
+      "task": "B017-INT",
+      "strategy": "S2",
+      "path": [
+        "TR017-03"
+      ],
+      "node": "REP-006",
+      "guard": "passed",
+      "work_units": 1,
+      "information_preserved": false,
+      "property_preservation": "requires separate proof",
+      "development_errors": {
+        "=0": 7,
+        "=1": 0,
+        "=2": 22,
+        "<0": 7,
+        ">0": 57
+      },
+      "transform_ns": 55400,
+      "detector_ns": 248500
+    },
+    {
+      "task": "B017-INT",
+      "strategy": "S2",
+      "path": [
+        "TR017-05"
+      ],
+      "node": "REP-007",
+      "guard": "passed",
+      "work_units": 1,
+      "information_preserved": false,
+      "property_preservation": "requires separate proof",
+      "development_errors": {
+        "=0": 7,
+        "=1": 6,
+        "=2": 7,
+        "<0": 7,
+        ">0": 57
+      },
+      "transform_ns": 55700,
+      "detector_ns": 247200
+    },
+    {
+      "task": "B017-INT",
+      "strategy": "S2",
+      "path": [
+        "TR017-06"
+      ],
+      "node": "REP-005",
+      "guard": "passed",
+      "work_units": 1,
+      "information_preserved": false,
+      "property_preservation": "requires separate proof",
+      "development_errors": {
+        "=0": 27,
+        "=1": 37,
+        "=2": 7,
+        "<0": 7,
+        ">0": 37
+      },
+      "transform_ns": 57100,
+      "detector_ns": 252300
+    },
+    {
+      "task": "B017-INT",
+      "strategy": "S2",
+      "path": [
+        "TR017-07"
+      ],
+      "node": "REP-008",
+      "guard": "passed",
+      "work_units": 1,
+      "information_preserved": true,
+      "property_preservation": "requires separate proof",
+      "development_errors": {},
+      "transform_ns": 94200,
+      "detector_ns": 0
+    },
+    {
+      "task": "B017-INT",
+      "strategy": "S2",
+      "path": [
+        "TR017-01",
+        "TR017-04"
+      ],
+      "node": "REP-006",
+      "guard": "passed",
+      "work_units": 2,
+      "information_preserved": false,
+      "property_preservation": "requires separate proof",
+      "development_errors": {
+        "=0": 7,
+        "=1": 0,
+        "=2": 22,
+        "<0": 7,
+        ">0": 57
+      },
+      "transform_ns": 220200,
+      "detector_ns": 249300
+    },
+    {
+      "task": "B017-INT",
+      "strategy": "S2",
+      "path": [
+        "TR017-02",
+        "TR017-12"
+      ],
+      "node": "R017-DIGITSUM",
+      "guard": "passed",
+      "work_units": 2,
+      "information_preserved": false,
+      "property_preservation": "requires separate proof",
+      "development_errors": {
+        "=0": 7,
+        "=1": 7,
+        "=2": 8,
+        "<0": 7,
+        ">0": 57
+      },
+      "transform_ns": 169000,
+      "detector_ns": 252600
+    },
+    {
+      "task": "B017-INT",
+      "strategy": "S2",
+      "path": [
+        "TR017-07",
+        "TR017-08"
+      ],
+      "node": "R017-DIFF",
+      "guard": "passed",
+      "work_units": 2,
+      "information_preserved": false,
+      "property_preservation": "requires separate proof",
+      "development_errors": {},
+      "transform_ns": 201900,
+      "detector_ns": 0
+    },
+    {
+      "task": "B017-INT",
+      "strategy": "S2",
+      "path": [
+        "TR017-07",
+        "TR017-08",
+        "TR017-10"
+      ],
+      "node": "R017-DISTINCT",
+      "guard": "passed",
+      "work_units": 3,
+      "information_preserved": false,
+      "property_preservation": "requires separate proof",
+      "development_errors": {
+        "=0": 7,
+        "=1": 57,
+        "=2": 7,
+        "<0": 7,
+        ">0": 57
+      },
+      "transform_ns": 245900,
+      "detector_ns": 248700
+    },
+    {
+      "task": "B017-INT",
+      "strategy": "S2",
+      "path": [
+        "TR017-07",
+        "TR017-08",
+        "TR017-11"
+      ],
+      "node": "R017-FIRST",
+      "guard": "passed",
+      "work_units": 3,
+      "information_preserved": false,
+      "property_preservation": "requires separate proof",
+      "development_errors": {
+        "=0": 7,
+        "=1": 6,
+        "=2": 12,
+        "<0": 27,
+        ">0": 37
+      },
+      "transform_ns": 247000,
+      "detector_ns": 250000
+    },
+    {
+      "task": "B017-INT",
+      "strategy": "S3",
+      "path": [],
+      "node": "R017-POSINT",
+      "guard": "passed",
+      "work_units": 0,
+      "information_preserved": true,
+      "property_preservation": "requires separate proof",
+      "development_errors": {
+        "=0": 7,
+        "=1": 6,
+        "=2": 6,
+        "<0": 7,
+        ">0": 57
+      },
+      "transform_ns": 57900,
+      "detector_ns": 247900
+    },
+    {
+      "task": "B017-INT",
+      "strategy": "S3",
+      "path": [
+        "TR017-01"
+      ],
+      "node": "REP-001",
+      "guard": "passed",
+      "work_units": 1,
+      "information_preserved": true,
+      "property_preservation": "requires separate proof",
+      "development_errors": {},
+      "transform_ns": 274200,
+      "detector_ns": 0
+    },
+    {
+      "task": "B017-INT",
+      "strategy": "S3",
+      "path": [
+        "TR017-03"
+      ],
+      "node": "REP-006",
+      "guard": "passed",
+      "work_units": 1,
+      "information_preserved": false,
+      "property_preservation": "requires separate proof",
+      "development_errors": {
+        "=0": 7,
+        "=1": 0,
+        "=2": 22,
+        "<0": 7,
+        ">0": 57
+      },
+      "transform_ns": 55800,
+      "detector_ns": 247900
+    },
+    {
+      "task": "B017-INT",
+      "strategy": "S3",
+      "path": [
+        "TR017-05"
+      ],
+      "node": "REP-007",
+      "guard": "passed",
+      "work_units": 1,
+      "information_preserved": false,
+      "property_preservation": "requires separate proof",
+      "development_errors": {
+        "=0": 7,
+        "=1": 6,
+        "=2": 7,
+        "<0": 7,
+        ">0": 57
+      },
+      "transform_ns": 56100,
+      "detector_ns": 246700
+    },
+    {
+      "task": "B017-INT",
+      "strategy": "S3",
+      "path": [
+        "TR017-06"
+      ],
+      "node": "REP-005",
+      "guard": "passed",
+      "work_units": 1,
+      "information_preserved": false,
+      "property_preservation": "requires separate proof",
+      "development_errors": {
+        "=0": 27,
+        "=1": 37,
+        "=2": 7,
+        "<0": 7,
+        ">0": 37
+      },
+      "transform_ns": 57000,
+      "detector_ns": 255200
+    },
+    {
+      "task": "B017-INT",
+      "strategy": "S3",
+      "path": [
+        "TR017-01",
+        "TR017-04"
+      ],
+      "node": "REP-006",
+      "guard": "passed",
+      "work_units": 2,
+      "information_preserved": false,
+      "property_preservation": "requires separate proof",
+      "development_errors": {
+        "=0": 7,
+        "=1": 0,
+        "=2": 22,
+        "<0": 7,
+        ">0": 57
+      },
+      "transform_ns": 219700,
+      "detector_ns": 247400
+    },
+    {
+      "task": "B017-INT",
+      "strategy": "S3",
+      "path": [
+        "TR017-02"
+      ],
+      "node": "REP-002",
+      "guard": "passed",
+      "work_units": 2,
+      "information_preserved": true,
+      "property_preservation": "requires separate proof",
+      "development_errors": {},
+      "transform_ns": 130400,
+      "detector_ns": 0
+    },
+    {
+      "task": "B017-INT",
+      "strategy": "S3",
+      "path": [
+        "TR017-07"
+      ],
+      "node": "REP-008",
+      "guard": "passed",
+      "work_units": 2,
+      "information_preserved": true,
+      "property_preservation": "requires separate proof",
+      "development_errors": {},
+      "transform_ns": 95100,
+      "detector_ns": 0
+    },
+    {
+      "task": "B017-INT",
+      "strategy": "S3",
+      "path": [
+        "TR017-02",
+        "TR017-12"
+      ],
+      "node": "R017-DIGITSUM",
+      "guard": "passed",
+      "work_units": 3,
+      "information_preserved": false,
+      "property_preservation": "requires separate proof",
+      "development_errors": {
+        "=0": 7,
+        "=1": 7,
+        "=2": 8,
+        "<0": 7,
+        ">0": 57
+      },
+      "transform_ns": 171200,
+      "detector_ns": 251000
+    },
+    {
+      "task": "B017-INT",
+      "strategy": "S3",
+      "path": [
+        "TR017-07",
+        "TR017-08"
+      ],
+      "node": "R017-DIFF",
+      "guard": "passed",
+      "work_units": 3,
+      "information_preserved": false,
+      "property_preservation": "requires separate proof",
+      "development_errors": {},
+      "transform_ns": 198600,
+      "detector_ns": 0
+    },
+    {
+      "task": "B017-INT",
+      "strategy": "S3",
+      "path": [
+        "TR017-07",
+        "TR017-08",
+        "TR017-10"
+      ],
+      "node": "R017-DISTINCT",
+      "guard": "passed",
+      "work_units": 4,
+      "information_preserved": false,
+      "property_preservation": "requires separate proof",
+      "development_errors": {
+        "=0": 7,
+        "=1": 57,
+        "=2": 7,
+        "<0": 7,
+        ">0": 57
+      },
+      "transform_ns": 247200,
+      "detector_ns": 251300
+    },
+    {
+      "task": "B017-INT",
+      "strategy": "S3",
+      "path": [
+        "TR017-07",
+        "TR017-08",
+        "TR017-11"
+      ],
+      "node": "R017-FIRST",
+      "guard": "passed",
+      "work_units": 4,
+      "information_preserved": false,
+      "property_preservation": "requires separate proof",
+      "development_errors": {
+        "=0": 7,
+        "=1": 6,
+        "=2": 12,
+        "<0": 27,
+        ">0": 37
+      },
+      "transform_ns": 235700,
+      "detector_ns": 249500
+    },
+    {
+      "task": "B017-SEQ",
+      "strategy": "S0",
+      "path": [],
+      "node": "R017-SEQ",
+      "guard": "passed",
+      "work_units": 0,
+      "information_preserved": true,
+      "property_preservation": "requires separate proof",
+      "development_errors": {},
+      "transform_ns": 129900,
+      "detector_ns": 0
+    },
+    {
+      "task": "B017-SEQ",
+      "strategy": "S1",
+      "path": [],
+      "node": "R017-SEQ",
+      "guard": "passed",
+      "work_units": 0,
+      "information_preserved": true,
+      "property_preservation": "requires separate proof",
+      "development_errors": {},
+      "transform_ns": 152200,
+      "detector_ns": 0
+    },
+    {
+      "task": "B017-SEQ",
+      "strategy": "S1",
+      "path": [
+        "TR017-09"
+      ],
+      "node": "R017-DIFF",
+      "guard": "passed",
+      "work_units": 1,
+      "information_preserved": false,
+      "property_preservation": "requires separate proof",
+      "development_errors": {},
+      "transform_ns": 374700,
+      "detector_ns": 0
+    },
+    {
+      "task": "B017-SEQ",
+      "strategy": "S2",
+      "path": [],
+      "node": "R017-SEQ",
+      "guard": "passed",
+      "work_units": 0,
+      "information_preserved": true,
+      "property_preservation": "requires separate proof",
+      "development_errors": {},
+      "transform_ns": 122600,
+      "detector_ns": 0
+    },
+    {
+      "task": "B017-SEQ",
+      "strategy": "S2",
+      "path": [
+        "TR017-09"
+      ],
+      "node": "R017-DIFF",
+      "guard": "passed",
+      "work_units": 1,
+      "information_preserved": false,
+      "property_preservation": "requires separate proof",
+      "development_errors": {},
+      "transform_ns": 448300,
+      "detector_ns": 0
+    },
+    {
+      "task": "B017-SEQ",
+      "strategy": "S2",
+      "path": [
+        "TR017-09",
+        "TR017-10"
+      ],
+      "node": "R017-DISTINCT",
+      "guard": "passed",
+      "work_units": 2,
+      "information_preserved": false,
+      "property_preservation": "requires separate proof",
+      "development_errors": {
+        "=0": 8,
+        "=1": 0,
+        "=2": 32,
+        "<0": 8,
+        ">0": 24
+      },
+      "transform_ns": 448200,
+      "detector_ns": 389300
+    },
+    {
+      "task": "B017-SEQ",
+      "strategy": "S2",
+      "path": [
+        "TR017-09",
+        "TR017-11"
+      ],
+      "node": "R017-FIRST",
+      "guard": "passed",
+      "work_units": 2,
+      "information_preserved": false,
+      "property_preservation": "requires separate proof",
+      "development_errors": {
+        "=0": 8,
+        "=1": 16,
+        "=2": 16,
+        "<0": 8,
+        ">0": 24
+      },
+      "transform_ns": 316300,
+      "detector_ns": 280300
+    },
+    {
+      "task": "B017-SEQ",
+      "strategy": "S3",
+      "path": [],
+      "node": "R017-SEQ",
+      "guard": "passed",
+      "work_units": 0,
+      "information_preserved": true,
+      "property_preservation": "requires separate proof",
+      "development_errors": {},
+      "transform_ns": 67800,
+      "detector_ns": 0
+    },
+    {
+      "task": "B017-SEQ",
+      "strategy": "S3",
+      "path": [
+        "TR017-09"
+      ],
+      "node": "R017-DIFF",
+      "guard": "passed",
+      "work_units": 1,
+      "information_preserved": false,
+      "property_preservation": "requires separate proof",
+      "development_errors": {},
+      "transform_ns": 167100,
+      "detector_ns": 0
+    },
+    {
+      "task": "B017-SEQ",
+      "strategy": "S3",
+      "path": [
+        "TR017-09",
+        "TR017-10"
+      ],
+      "node": "R017-DISTINCT",
+      "guard": "passed",
+      "work_units": 2,
+      "information_preserved": false,
+      "property_preservation": "requires separate proof",
+      "development_errors": {
+        "=0": 8,
+        "=1": 0,
+        "=2": 32,
+        "<0": 8,
+        ">0": 24
+      },
+      "transform_ns": 126300,
+      "detector_ns": 132300
+    },
+    {
+      "task": "B017-SEQ",
+      "strategy": "S3",
+      "path": [
+        "TR017-09",
+        "TR017-11"
+      ],
+      "node": "R017-FIRST",
+      "guard": "passed",
+      "work_units": 2,
+      "information_preserved": false,
+      "property_preservation": "requires separate proof",
+      "development_errors": {
+        "=0": 8,
+        "=1": 16,
+        "=2": 16,
+        "<0": 8,
+        ">0": 24
+      },
+      "transform_ns": 125900,
+      "detector_ns": 132700
+    },
+    {
+      "task": "B017-DYN",
+      "strategy": "S0",
+      "path": [],
+      "node": "R017-POSINT",
+      "guard": "passed",
+      "work_units": 0,
+      "information_preserved": true,
+      "property_preservation": "requires separate proof",
+      "development_errors": {
+        "=0": 32,
+        "=1": 33,
+        "=2": 31,
+        "<0": 32,
+        ">0": 32
+      },
+      "transform_ns": 25300,
+      "detector_ns": 330800
+    },
+    {
+      "task": "B017-DYN",
+      "strategy": "S1",
+      "path": [],
+      "node": "R017-POSINT",
+      "guard": "passed",
+      "work_units": 0,
+      "information_preserved": true,
+      "property_preservation": "requires separate proof",
+      "development_errors": {
+        "=0": 32,
+        "=1": 33,
+        "=2": 31,
+        "<0": 32,
+        ">0": 32
+      },
+      "transform_ns": 24100,
+      "detector_ns": 264300
+    },
+    {
+      "task": "B017-DYN",
+      "strategy": "S1",
+      "path": [
+        "TR017-01"
+      ],
+      "node": "REP-001",
+      "guard": "passed",
+      "work_units": 1,
+      "information_preserved": true,
+      "property_preservation": "requires separate proof",
+      "development_errors": {},
+      "transform_ns": 200000,
+      "detector_ns": 0
+    },
+    {
+      "task": "B017-DYN",
+      "strategy": "S1",
+      "path": [
+        "TR017-02"
+      ],
+      "node": "REP-002",
+      "guard": "passed",
+      "work_units": 1,
+      "information_preserved": true,
+      "property_preservation": "requires separate proof",
+      "development_errors": {},
+      "transform_ns": 152600,
+      "detector_ns": 0
+    },
+    {
+      "task": "B017-DYN",
+      "strategy": "S1",
+      "path": [
+        "TR017-03"
+      ],
+      "node": "REP-006",
+      "guard": "passed",
+      "work_units": 1,
+      "information_preserved": false,
+      "property_preservation": "requires separate proof",
+      "development_errors": {
+        "=0": 32,
+        "=1": 27,
+        "=2": 27,
+        "<0": 32,
+        ">0": 32
+      },
+      "transform_ns": 58700,
+      "detector_ns": 277700
+    },
+    {
+      "task": "B017-DYN",
+      "strategy": "S1",
+      "path": [
+        "TR017-05"
+      ],
+      "node": "REP-007",
+      "guard": "passed",
+      "work_units": 1,
+      "information_preserved": false,
+      "property_preservation": "requires separate proof",
+      "development_errors": {
+        "=0": 32,
+        "=1": 33,
+        "=2": 32,
+        "<0": 32,
+        ">0": 32
+      },
+      "transform_ns": 116000,
+      "detector_ns": 392000
+    },
+    {
+      "task": "B017-DYN",
+      "strategy": "S1",
+      "path": [
+        "TR017-06"
+      ],
+      "node": "REP-005",
+      "guard": "passed",
+      "work_units": 1,
+      "information_preserved": false,
+      "property_preservation": "requires separate proof",
+      "development_errors": {
+        "=0": 0,
+        "=1": 64,
+        "=2": 32,
+        "<0": 32,
+        ">0": 64
+      },
+      "transform_ns": 62800,
+      "detector_ns": 257900
+    },
+    {
+      "task": "B017-DYN",
+      "strategy": "S1",
+      "path": [
+        "TR017-07"
+      ],
+      "node": "REP-008",
+      "guard": "passed",
+      "work_units": 1,
+      "information_preserved": true,
+      "property_preservation": "requires separate proof",
+      "development_errors": {},
+      "transform_ns": 99000,
+      "detector_ns": 0
+    },
+    {
+      "task": "B017-DYN",
+      "strategy": "S2",
+      "path": [],
+      "node": "R017-POSINT",
+      "guard": "passed",
+      "work_units": 0,
+      "information_preserved": true,
+      "property_preservation": "requires separate proof",
+      "development_errors": {
+        "=0": 32,
+        "=1": 33,
+        "=2": 31,
+        "<0": 32,
+        ">0": 32
+      },
+      "transform_ns": 23800,
+      "detector_ns": 269300
+    },
+    {
+      "task": "B017-DYN",
+      "strategy": "S2",
+      "path": [
+        "TR017-01"
+      ],
+      "node": "REP-001",
+      "guard": "passed",
+      "work_units": 1,
+      "information_preserved": true,
+      "property_preservation": "requires separate proof",
+      "development_errors": {},
+      "transform_ns": 188500,
+      "detector_ns": 0
+    },
+    {
+      "task": "B017-DYN",
+      "strategy": "S2",
+      "path": [
+        "TR017-02"
+      ],
+      "node": "REP-002",
+      "guard": "passed",
+      "work_units": 1,
+      "information_preserved": true,
+      "property_preservation": "requires separate proof",
+      "development_errors": {},
+      "transform_ns": 138800,
+      "detector_ns": 0
+    },
+    {
+      "task": "B017-DYN",
+      "strategy": "S2",
+      "path": [
+        "TR017-03"
+      ],
+      "node": "REP-006",
+      "guard": "passed",
+      "work_units": 1,
+      "information_preserved": false,
+      "property_preservation": "requires separate proof",
+      "development_errors": {
+        "=0": 32,
+        "=1": 27,
+        "=2": 27,
+        "<0": 32,
+        ">0": 32
+      },
+      "transform_ns": 58600,
+      "detector_ns": 259300
+    },
+    {
+      "task": "B017-DYN",
+      "strategy": "S2",
+      "path": [
+        "TR017-05"
+      ],
+      "node": "REP-007",
+      "guard": "passed",
+      "work_units": 1,
+      "information_preserved": false,
+      "property_preservation": "requires separate proof",
+      "development_errors": {
+        "=0": 32,
+        "=1": 33,
+        "=2": 32,
+        "<0": 32,
+        ">0": 32
+      },
+      "transform_ns": 59000,
+      "detector_ns": 259700
+    },
+    {
+      "task": "B017-DYN",
+      "strategy": "S2",
+      "path": [
+        "TR017-06"
+      ],
+      "node": "REP-005",
+      "guard": "passed",
+      "work_units": 1,
+      "information_preserved": false,
+      "property_preservation": "requires separate proof",
+      "development_errors": {
+        "=0": 0,
+        "=1": 64,
+        "=2": 32,
+        "<0": 32,
+        ">0": 64
+      },
+      "transform_ns": 60200,
+      "detector_ns": 258200
+    },
+    {
+      "task": "B017-DYN",
+      "strategy": "S2",
+      "path": [
+        "TR017-07"
+      ],
+      "node": "REP-008",
+      "guard": "passed",
+      "work_units": 1,
+      "information_preserved": true,
+      "property_preservation": "requires separate proof",
+      "development_errors": {},
+      "transform_ns": 97600,
+      "detector_ns": 0
+    },
+    {
+      "task": "B017-DYN",
+      "strategy": "S2",
+      "path": [
+        "TR017-01",
+        "TR017-04"
+      ],
+      "node": "REP-006",
+      "guard": "passed",
+      "work_units": 2,
+      "information_preserved": false,
+      "property_preservation": "requires separate proof",
+      "development_errors": {
+        "=0": 32,
+        "=1": 27,
+        "=2": 27,
+        "<0": 32,
+        ">0": 32
+      },
+      "transform_ns": 228900,
+      "detector_ns": 266700
+    },
+    {
+      "task": "B017-DYN",
+      "strategy": "S2",
+      "path": [
+        "TR017-02",
+        "TR017-12"
+      ],
+      "node": "R017-DIGITSUM",
+      "guard": "passed",
+      "work_units": 2,
+      "information_preserved": false,
+      "property_preservation": "requires separate proof",
+      "development_errors": {
+        "=0": 32,
+        "=1": 32,
+        "=2": 31,
+        "<0": 32,
+        ">0": 32
+      },
+      "transform_ns": 175900,
+      "detector_ns": 259000
+    },
+    {
+      "task": "B017-DYN",
+      "strategy": "S2",
+      "path": [
+        "TR017-07",
+        "TR017-08"
+      ],
+      "node": "R017-DIFF",
+      "guard": "passed",
+      "work_units": 2,
+      "information_preserved": false,
+      "property_preservation": "requires separate proof",
+      "development_errors": {},
+      "transform_ns": 253600,
+      "detector_ns": 0
+    },
+    {
+      "task": "B017-DYN",
+      "strategy": "S2",
+      "path": [
+        "TR017-07",
+        "TR017-08",
+        "TR017-10"
+      ],
+      "node": "R017-DISTINCT",
+      "guard": "passed",
+      "work_units": 3,
+      "information_preserved": false,
+      "property_preservation": "requires separate proof",
+      "development_errors": {
+        "=0": 32,
+        "=1": 32,
+        "=2": 32,
+        "<0": 32,
+        ">0": 32
+      },
+      "transform_ns": 291400,
+      "detector_ns": 665200
+    },
+    {
+      "task": "B017-DYN",
+      "strategy": "S2",
+      "path": [
+        "TR017-07",
+        "TR017-08",
+        "TR017-11"
+      ],
+      "node": "R017-FIRST",
+      "guard": "passed",
+      "work_units": 3,
+      "information_preserved": false,
+      "property_preservation": "requires separate proof",
+      "development_errors": {
+        "=0": 32,
+        "=1": 33,
+        "=2": 37,
+        "<0": 0,
+        ">0": 64
+      },
+      "transform_ns": 506900,
+      "detector_ns": 340400
+    },
+    {
+      "task": "B017-DYN",
+      "strategy": "S3",
+      "path": [],
+      "node": "R017-POSINT",
+      "guard": "passed",
+      "work_units": 0,
+      "information_preserved": true,
+      "property_preservation": "requires separate proof",
+      "development_errors": {
+        "=0": 32,
+        "=1": 33,
+        "=2": 31,
+        "<0": 32,
+        ">0": 32
+      },
+      "transform_ns": 23800,
+      "detector_ns": 272500
+    },
+    {
+      "task": "B017-DYN",
+      "strategy": "S3",
+      "path": [
+        "TR017-01"
+      ],
+      "node": "REP-001",
+      "guard": "passed",
+      "work_units": 1,
+      "information_preserved": true,
+      "property_preservation": "requires separate proof",
+      "development_errors": {},
+      "transform_ns": 195200,
+      "detector_ns": 0
+    },
+    {
+      "task": "B017-DYN",
+      "strategy": "S3",
+      "path": [
+        "TR017-03"
+      ],
+      "node": "REP-006",
+      "guard": "passed",
+      "work_units": 1,
+      "information_preserved": false,
+      "property_preservation": "requires separate proof",
+      "development_errors": {
+        "=0": 32,
+        "=1": 27,
+        "=2": 27,
+        "<0": 32,
+        ">0": 32
+      },
+      "transform_ns": 59600,
+      "detector_ns": 264700
+    },
+    {
+      "task": "B017-DYN",
+      "strategy": "S3",
+      "path": [
+        "TR017-05"
+      ],
+      "node": "REP-007",
+      "guard": "passed",
+      "work_units": 1,
+      "information_preserved": false,
+      "property_preservation": "requires separate proof",
+      "development_errors": {
+        "=0": 32,
+        "=1": 33,
+        "=2": 32,
+        "<0": 32,
+        ">0": 32
+      },
+      "transform_ns": 60000,
+      "detector_ns": 267500
+    },
+    {
+      "task": "B017-DYN",
+      "strategy": "S3",
+      "path": [
+        "TR017-06"
+      ],
+      "node": "REP-005",
+      "guard": "passed",
+      "work_units": 1,
+      "information_preserved": false,
+      "property_preservation": "requires separate proof",
+      "development_errors": {
+        "=0": 0,
+        "=1": 64,
+        "=2": 32,
+        "<0": 32,
+        ">0": 64
+      },
+      "transform_ns": 60800,
+      "detector_ns": 265300
+    },
+    {
+      "task": "B017-DYN",
+      "strategy": "S3",
+      "path": [
+        "TR017-01",
+        "TR017-04"
+      ],
+      "node": "REP-006",
+      "guard": "passed",
+      "work_units": 2,
+      "information_preserved": false,
+      "property_preservation": "requires separate proof",
+      "development_errors": {
+        "=0": 32,
+        "=1": 27,
+        "=2": 27,
+        "<0": 32,
+        ">0": 32
+      },
+      "transform_ns": 229700,
+      "detector_ns": 262300
+    },
+    {
+      "task": "B017-DYN",
+      "strategy": "S3",
+      "path": [
+        "TR017-02"
+      ],
+      "node": "REP-002",
+      "guard": "passed",
+      "work_units": 2,
+      "information_preserved": true,
+      "property_preservation": "requires separate proof",
+      "development_errors": {},
+      "transform_ns": 142100,
+      "detector_ns": 0
+    },
+    {
+      "task": "B017-DYN",
+      "strategy": "S3",
+      "path": [
+        "TR017-07"
+      ],
+      "node": "REP-008",
+      "guard": "passed",
+      "work_units": 2,
+      "information_preserved": true,
+      "property_preservation": "requires separate proof",
+      "development_errors": {},
+      "transform_ns": 98800,
+      "detector_ns": 0
+    },
+    {
+      "task": "B017-DYN",
+      "strategy": "S3",
+      "path": [
+        "TR017-02",
+        "TR017-12"
+      ],
+      "node": "R017-DIGITSUM",
+      "guard": "passed",
+      "work_units": 3,
+      "information_preserved": false,
+      "property_preservation": "requires separate proof",
+      "development_errors": {
+        "=0": 32,
+        "=1": 32,
+        "=2": 31,
+        "<0": 32,
+        ">0": 32
+      },
+      "transform_ns": 172800,
+      "detector_ns": 260000
+    },
+    {
+      "task": "B017-DYN",
+      "strategy": "S3",
+      "path": [
+        "TR017-07",
+        "TR017-08"
+      ],
+      "node": "R017-DIFF",
+      "guard": "passed",
+      "work_units": 3,
+      "information_preserved": false,
+      "property_preservation": "requires separate proof",
+      "development_errors": {},
+      "transform_ns": 206200,
+      "detector_ns": 0
+    },
+    {
+      "task": "B017-DYN",
+      "strategy": "S3",
+      "path": [
+        "TR017-07",
+        "TR017-08",
+        "TR017-10"
+      ],
+      "node": "R017-DISTINCT",
+      "guard": "passed",
+      "work_units": 4,
+      "information_preserved": false,
+      "property_preservation": "requires separate proof",
+      "development_errors": {
+        "=0": 32,
+        "=1": 32,
+        "=2": 32,
+        "<0": 32,
+        ">0": 32
+      },
+      "transform_ns": 264200,
+      "detector_ns": 390300
+    },
+    {
+      "task": "B017-DYN",
+      "strategy": "S3",
+      "path": [
+        "TR017-07",
+        "TR017-08",
+        "TR017-11"
+      ],
+      "node": "R017-FIRST",
+      "guard": "passed",
+      "work_units": 4,
+      "information_preserved": false,
+      "property_preservation": "requires separate proof",
+      "development_errors": {
+        "=0": 32,
+        "=1": 33,
+        "=2": 37,
+        "<0": 0,
+        ">0": 64
+      },
+      "transform_ns": 252600,
+      "detector_ns": 260400
+    }
+  ]
+}

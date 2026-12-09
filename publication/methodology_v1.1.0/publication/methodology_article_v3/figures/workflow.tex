@@ -1,0 +1,15 @@
+% Figure 1: editable, vector TikZ source; no experimental data.
+\begin{tikzpicture}[node distance=8mm and 12mm, >=Latex,
+  box/.style={draw,rounded corners,align=center,minimum width=27mm,minimum height=11mm,font=\small},
+  arrow/.style={->,thick}]
+\node[box] (problem) {Original object\\and property};
+\node[box,right=of problem] (repr) {Representations\\and valid chains};
+\node[box,right=of repr] (detect) {Detector and\\candidate};
+\node[box,below=of detect] (test) {Counterexample\\search};
+\node[box,left=of test] (verify) {Equivalence / proof\\obligation};
+\node[box,left=of verify] (record) {Record costs,\\evidence, failures};
+\draw[arrow] (problem) -- (repr); \draw[arrow] (repr) -- (detect);
+\draw[arrow] (detect) -- (test); \draw[arrow] (test) -- (verify);
+\draw[arrow] (verify) -- (record);
+\draw[arrow,dashed] (test.east) -- ++(9mm,0) |- (detect.east);
+\end{tikzpicture}

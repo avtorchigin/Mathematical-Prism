@@ -1,20 +1,21 @@
 cff-version: 1.2.0
-message: "Please cite the preferred research preprint below. Original software: MIT; original scientific materials: CC-BY-4.0; see LICENSING.md for scope and third-party rights."
-title: "The A. V. Torchigin Conjectures: Binary Population Count Dynamics, Attractors, and Prefix Symmetries"
+message: "Please cite the preferred methodology preprint below; see publication/INDEX.md for both project articles. Original software: MIT; original research: CC BY 4.0, subject to rights held."
+title: "Mathematical Prism"
 type: software
 authors:
   - family-names: Torchigin
     given-names: Alexander Vladimirovich
+    affiliation: Independent Researcher
     orcid: "https://orcid.org/0009-0001-8021-1929"
-version: "1.0.0"
-abstract: "Open conjectures and finite evidence for a binary population-count dynamical map."
+version: "1.1.0"
 preferred-citation:
   type: generic
-  title: "The A. V. Torchigin Conjectures: Binary Population Count Dynamics, Attractors, and Prefix Symmetries"
+  title: "Mathematical Prism: Systematic Discovery of Mathematical Structures Through Representation Search"
   authors:
     - family-names: Torchigin
       given-names: Alexander Vladimirovich
+      affiliation: Independent Researcher
       orcid: "https://orcid.org/0009-0001-8021-1929"
   year: 2026
-  version: "1.0.0"
-  notes: "Unpublished research preprint; no DOI has been assigned."
+  version: "1.1.0"
+  notes: "Scientific preprint; independent external peer review remains outstanding; no DOI assigned."

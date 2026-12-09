@@ -1,0 +1,9 @@
+{
+  "status": "passed",
+  "odd_identity_inputs": 4096,
+  "ranking_configurations": 36,
+  "ranking_trials": 147348,
+  "boundary_matches": 4,
+  "independent_implementation": "binary-string popcount and repeated halving",
+  "limitations": "Finite computations only; proofs are not formally machine checked."
+}

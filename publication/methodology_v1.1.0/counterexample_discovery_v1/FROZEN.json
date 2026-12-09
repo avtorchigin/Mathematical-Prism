@@ -1,0 +1,14 @@
+{
+  "frozen_utc": "2026-12-09T13:21:01.590954+00:00",
+  "sha256": {
+    "counterexample_discovery_v1/PROTOCOL.md": "54ad5c8be1547db68c8127fbfb020a2b6f14cecd71c9d22300c451b468f1452d",
+    "counterexample_discovery_v1/PRIOR_ART.md": "653d00a33f3baa4be695a8c66d3718e4794b972c8c6a6967b5b916020805e18f",
+    "counterexample_discovery_v1/COUNTEREXAMPLE_ENGINE.md": "06e170ec3c3e29bc16a986f9f7245ea4f7d9bac92f1a1d780e3f30e5025efb61",
+    "counterexample_discovery_v1/CONJECTURE_REFINEMENT.md": "edd40799171adc5b74699ecbb8680aaa1d2bca0b959c938af778e161eff32db9",
+    "counterexample_discovery_v1/GENERALIZATION_ENGINE.md": "cefed7c35cb484ec328ad0d6424ea48b1fa9567f5cfbc2f07eeada33d7609c4b",
+    "counterexample_discovery_v1/EXPANDED_BENCHMARKS.md": "53a05170acdac540f01a51142b5bef9b67fab6955a6e8bfea3e6e7a5d0cc3019",
+    "counterexample_discovery_v1/engine.py": "5ef8e7a0b7ac3a89974508be96a191efb4748fb1f7fea3dfcee1b7570da51be9",
+    "counterexample_discovery_v1/supervise.py": "856bf4e57ae102990a107f840ccc6f756960b534561194c732c55a5bb24443d3",
+    "bitcoin_research_v1/supervisor.py": "8aaebd0031d65f04c192b9d9292744249ddc79cd67ec3b9e336cb4015975adaf"
+  }
+}

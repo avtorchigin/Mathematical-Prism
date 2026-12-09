@@ -1,0 +1,97 @@
+condition,comparison,outcome,difference,approx_95,n,discordant_a_only,discordant_b_only
+SYN-001|N=128|noise=0.5|strength=0.4,raw-minus-alternative:1,positive,-0.025,"[-0.06024871398105451, 0.010248713981054508]",400,21,31
+SYN-001|N=128|noise=0.5|strength=0.4,raw-minus-alternative:1,negative,0.0025,"[-0.022959500254286704, 0.0279595002542867]",400,14,13
+SYN-001|N=128|noise=0.5|strength=0.4,raw-minus-alternative:8,positive,0.2125,"[0.16327175291856108, 0.26172824708143894]",400,102,17
+SYN-001|N=128|noise=0.5|strength=0.4,raw-minus-alternative:8,negative,0.01,"[-0.020189171986154754, 0.04018917198615476]",400,21,17
+SYN-001|N=128|noise=0.5|strength=0.8,raw-minus-alternative:1,positive,0.005,"[-0.01690758456358085, 0.02690758456358085]",400,11,9
+SYN-001|N=128|noise=0.5|strength=0.8,raw-minus-alternative:1,negative,0.0025,"[-0.020997865492011755, 0.025997865492011753]",400,12,11
+SYN-001|N=128|noise=0.5|strength=0.8,raw-minus-alternative:8,positive,0.005,"[-0.001912173614889933, 0.011912173614889932]",400,2,0
+SYN-001|N=128|noise=0.5|strength=0.8,raw-minus-alternative:8,negative,0.0,"[-0.030989751615227223, 0.030989751615227223]",400,20,20
+SYN-001|N=128|noise=1.0|strength=0.4,raw-minus-alternative:1,positive,-0.0125,"[-0.02540593869323441, 0.00040593869323441063]",400,1,6
+SYN-001|N=128|noise=1.0|strength=0.4,raw-minus-alternative:1,negative,0.0075,"[-0.011463031384601838, 0.026463031384601838]",400,9,6
+SYN-001|N=128|noise=1.0|strength=0.4,raw-minus-alternative:8,positive,-0.0025,"[-0.01874931602033246, 0.01374931602033246]",400,5,6
+SYN-001|N=128|noise=1.0|strength=0.4,raw-minus-alternative:8,negative,0.01,"[-0.010765446121451179, 0.030765446121451177]",400,11,7
+SYN-001|N=128|noise=1.0|strength=0.8,raw-minus-alternative:1,positive,0.015,"[-0.022287638728067827, 0.052287638728067826]",400,32,26
+SYN-001|N=128|noise=1.0|strength=0.8,raw-minus-alternative:1,negative,-0.005,"[-0.02690758456358085, 0.01690758456358085]",400,9,11
+SYN-001|N=128|noise=1.0|strength=0.8,raw-minus-alternative:8,positive,0.2,"[0.14768327791475833, 0.2523167220852417]",400,105,25
+SYN-001|N=128|noise=1.0|strength=0.8,raw-minus-alternative:8,negative,0.0225,"[-0.0037945348871363596, 0.04879453488713636]",400,19,10
+SYN-001|N=512|noise=0.5|strength=0.4,raw-minus-alternative:1,positive,-0.0275,"[-0.053748840987134984, -0.0012511590128650163]",400,9,20
+SYN-001|N=512|noise=0.5|strength=0.4,raw-minus-alternative:1,negative,0.035,"[0.011241751843502606, 0.0587582481564974]",400,19,5
+SYN-001|N=512|noise=0.5|strength=0.4,raw-minus-alternative:8,positive,0.1425,"[0.09898242681619267, 0.1860175731838073]",400,72,15
+SYN-001|N=512|noise=0.5|strength=0.4,raw-minus-alternative:8,negative,0.0275,"[0.004155901229820937, 0.050844098770179064]",400,17,6
+SYN-001|N=512|noise=0.5|strength=0.8,raw-minus-alternative:1,positive,0.0,"[0.0, 0.0]",400,0,0
+SYN-001|N=512|noise=0.5|strength=0.8,raw-minus-alternative:1,negative,0.01,"[-0.010765446121451179, 0.030765446121451177]",400,11,7
+SYN-001|N=512|noise=0.5|strength=0.8,raw-minus-alternative:8,positive,0.0,"[0.0, 0.0]",400,0,0
+SYN-001|N=512|noise=0.5|strength=0.8,raw-minus-alternative:8,negative,0.005,"[-0.01578278196372593, 0.025782781963725934]",400,10,8
+SYN-001|N=512|noise=1.0|strength=0.4,raw-minus-alternative:1,positive,0.0,"[0.0, 0.0]",400,0,0
+SYN-001|N=512|noise=1.0|strength=0.4,raw-minus-alternative:1,negative,-0.0275,"[-0.04752229361526431, -0.007477706384735688]",400,3,14
+SYN-001|N=512|noise=1.0|strength=0.4,raw-minus-alternative:8,positive,-0.0125,"[-0.0271486002338858, 0.0021486002338857984]",400,2,7
+SYN-001|N=512|noise=1.0|strength=0.4,raw-minus-alternative:8,negative,-0.015,"[-0.03573652084466979, 0.005736520844669794]",400,6,12
+SYN-001|N=512|noise=1.0|strength=0.8,raw-minus-alternative:1,positive,-0.03,"[-0.05841947777583, -0.001580522224169996]",400,11,23
+SYN-001|N=512|noise=1.0|strength=0.8,raw-minus-alternative:1,negative,0.02,"[-0.0006959575402389027, 0.0406959575402389]",400,13,5
+SYN-001|N=512|noise=1.0|strength=0.8,raw-minus-alternative:8,positive,0.1575,"[0.11337971855719223, 0.20162028144280777]",400,77,14
+SYN-001|N=512|noise=1.0|strength=0.8,raw-minus-alternative:8,negative,0.0225,"[0.002417839922488726, 0.04258216007751127]",400,13,4
+SYN-003|N=128|noise=0.5|strength=0.25,raw-minus-alternative:1,positive,0.045,"[0.015933165817785252, 0.07406683418221474]",400,27,9
+SYN-003|N=128|noise=0.5|strength=0.25,raw-minus-alternative:1,negative,-0.015,"[-0.02878086065701469, -0.0012191393429853079]",400,1,7
+SYN-003|N=128|noise=0.5|strength=0.25,raw-minus-alternative:8,positive,0.0525,"[0.022335691034638342, 0.08266430896536166]",400,30,9
+SYN-003|N=128|noise=0.5|strength=0.25,raw-minus-alternative:8,negative,-0.01,"[-0.030765446121451177, 0.010765446121451179]",400,7,11
+SYN-003|N=128|noise=0.5|strength=0.65,raw-minus-alternative:1,positive,0.0875,"[0.0573197763417338, 0.11768022365826619]",400,38,3
+SYN-003|N=128|noise=0.5|strength=0.65,raw-minus-alternative:1,negative,-0.005,"[-0.01699227312062765, 0.006992273120627648]",400,2,4
+SYN-003|N=128|noise=0.5|strength=0.65,raw-minus-alternative:8,positive,0.1325,"[0.09717389192709079, 0.1678261080729092]",400,56,3
+SYN-003|N=128|noise=0.5|strength=0.65,raw-minus-alternative:8,negative,0.015,"[-0.003274759265831033, 0.03327475926583103]",400,10,4
+SYN-003|N=128|noise=1.0|strength=0.25,raw-minus-alternative:1,positive,0.035,"[0.012274769083526614, 0.05772523091647339]",400,18,4
+SYN-003|N=128|noise=1.0|strength=0.25,raw-minus-alternative:1,negative,-0.0025,"[-0.01874931602033246, 0.01374931602033246]",400,5,6
+SYN-003|N=128|noise=1.0|strength=0.25,raw-minus-alternative:8,positive,0.0025,"[-0.021998324798633697, 0.026998324798633695]",400,13,12
+SYN-003|N=128|noise=1.0|strength=0.25,raw-minus-alternative:8,negative,-0.01,"[-0.03189113948339752, 0.01189113948339752]",400,8,12
+SYN-003|N=128|noise=1.0|strength=0.65,raw-minus-alternative:1,positive,0.1575,"[0.12180204570327408, 0.19319795429672593]",400,63,0
+SYN-003|N=128|noise=1.0|strength=0.65,raw-minus-alternative:1,negative,0.0125,"[-0.0037049290054252636, 0.028704929005425265]",400,8,3
+SYN-003|N=128|noise=1.0|strength=0.65,raw-minus-alternative:8,positive,0.07,"[0.0374829038750998, 0.1025170961249002]",400,37,9
+SYN-003|N=128|noise=1.0|strength=0.65,raw-minus-alternative:8,negative,0.0075,"[-0.010151581346574037, 0.025151581346574036]",400,8,5
+SYN-003|N=512|noise=0.5|strength=0.25,raw-minus-alternative:1,positive,0.1425,"[0.10754969410453477, 0.1774503058954652]",400,58,1
+SYN-003|N=512|noise=0.5|strength=0.25,raw-minus-alternative:1,negative,0.0025,"[-0.01374931602033246, 0.01874931602033246]",400,6,5
+SYN-003|N=512|noise=0.5|strength=0.25,raw-minus-alternative:8,positive,0.08,"[0.044180351116855324, 0.11581964888314468]",400,44,12
+SYN-003|N=512|noise=0.5|strength=0.25,raw-minus-alternative:8,negative,-0.0275,"[-0.04752229361526431, -0.007477706384735688]",400,3,14
+SYN-003|N=512|noise=0.5|strength=0.65,raw-minus-alternative:1,positive,0.0,"[0.0, 0.0]",400,0,0
+SYN-003|N=512|noise=0.5|strength=0.65,raw-minus-alternative:1,negative,-0.0075,"[-0.022181343723153293, 0.007181343723153292]",400,3,6
+SYN-003|N=512|noise=0.5|strength=0.65,raw-minus-alternative:8,positive,0.02,"[0.006280252108219999, 0.033719747891780005]",400,8,0
+SYN-003|N=512|noise=0.5|strength=0.65,raw-minus-alternative:8,negative,0.005,"[-0.011966712126270963, 0.021966712126270965]",400,7,5
+SYN-003|N=512|noise=1.0|strength=0.25,raw-minus-alternative:1,positive,0.1125,"[0.08002076654477522, 0.1449792334552248]",400,47,2
+SYN-003|N=512|noise=1.0|strength=0.25,raw-minus-alternative:1,negative,-0.015,"[-0.02878086065701469, -0.0012191393429853079]",400,1,7
+SYN-003|N=512|noise=1.0|strength=0.25,raw-minus-alternative:8,positive,0.08,"[0.0508300989239987, 0.1091699010760013]",400,35,3
+SYN-003|N=512|noise=1.0|strength=0.25,raw-minus-alternative:8,negative,0.0025,"[-0.010461628007749852, 0.015461628007749853]",400,4,3
+SYN-003|N=512|noise=1.0|strength=0.65,raw-minus-alternative:1,positive,0.1375,"[0.10304784835746329, 0.17195215164253674]",400,56,1
+SYN-003|N=512|noise=1.0|strength=0.65,raw-minus-alternative:1,negative,0.01,"[-0.01189113948339752, 0.03189113948339752]",400,12,8
+SYN-003|N=512|noise=1.0|strength=0.65,raw-minus-alternative:8,positive,0.2075,"[0.16598717739493332, 0.24901282260506666]",400,86,3
+SYN-003|N=512|noise=1.0|strength=0.65,raw-minus-alternative:8,negative,-0.0025,"[-0.02495287169655594, 0.019952871696555942]",400,10,11
+"SYN009 n=128,noise=0.5,strength=0.3",combined_minus_raw,p,-0.1,"[-0.1293994597681, -0.0706005402319]",400,0,40
+"SYN009 n=128,noise=0.5,strength=0.3",combined_minus_raw_budget,p,0.02,"[0.0017712812301570804, 0.03822871876984292]",400,11,3
+"SYN009 n=128,noise=0.5,strength=0.3",combined_minus_raw,v,-0.0525,"[-0.07435683915916783, -0.03064316084083217]",400,0,21
+"SYN009 n=128,noise=0.5,strength=0.3",combined_minus_raw_budget,v,-0.0075,"[-0.015955007258503733, 0.0009550072585037331]",400,0,3
+"SYN009 n=128,noise=0.5,strength=0.7",combined_minus_raw,p,0.01,"[0.00024930229100633174, 0.019750697708993667]",400,4,0
+"SYN009 n=128,noise=0.5,strength=0.7",combined_minus_raw_budget,p,0.015,"[0.0030880780228637553, 0.026911921977136245]",400,6,0
+"SYN009 n=128,noise=0.5,strength=0.7",combined_minus_raw,v,-0.0375,"[-0.057365796511396824, -0.017634203488603173]",400,1,16
+"SYN009 n=128,noise=0.5,strength=0.7",combined_minus_raw_budget,v,-0.0075,"[-0.01843185176445531, 0.003431851764455313]",400,1,4
+"SYN009 n=128,noise=1.0,strength=0.3",combined_minus_raw,p,-0.0775,"[-0.10370306740450369, -0.05129693259549631]",400,0,31
+"SYN009 n=128,noise=1.0,strength=0.3",combined_minus_raw_budget,p,-0.01,"[-0.02196220469106127, 0.001962204691061271]",400,1,5
+"SYN009 n=128,noise=1.0,strength=0.3",combined_minus_raw,v,-0.0275,"[-0.04352615162288914, -0.011473848377110862]",400,0,11
+"SYN009 n=128,noise=1.0,strength=0.3",combined_minus_raw_budget,v,-0.0125,"[-0.02338783809095503, -0.0016121619090449704]",400,0,5
+"SYN009 n=128,noise=1.0,strength=0.7",combined_minus_raw,p,-0.0325,"[-0.04987741859376661, -0.015122581406233387]",400,0,13
+"SYN009 n=128,noise=1.0,strength=0.7",combined_minus_raw_budget,p,0.0325,"[0.015122581406233387, 0.04987741859376661]",400,13,0
+"SYN009 n=128,noise=1.0,strength=0.7",combined_minus_raw,v,-0.01,"[-0.019750697708993667, -0.00024930229100633174]",400,0,4
+"SYN009 n=128,noise=1.0,strength=0.7",combined_minus_raw_budget,v,-0.0125,"[-0.02540593869323441, 0.00040593869323441063]",400,1,6
+"SYN009 n=512,noise=0.5,strength=0.3",combined_minus_raw,p,-0.015,"[-0.02878086065701469, -0.0012191393429853079]",400,1,7
+"SYN009 n=512,noise=0.5,strength=0.3",combined_minus_raw_budget,p,0.0125,"[0.0016121619090449704, 0.02338783809095503]",400,5,0
+"SYN009 n=512,noise=0.5,strength=0.3",combined_minus_raw,v,-0.1025,"[-0.13222331586424244, -0.07277668413575755]",400,0,41
+"SYN009 n=512,noise=0.5,strength=0.3",combined_minus_raw_budget,v,-0.0075,"[-0.015955007258503733, 0.0009550072585037331]",400,0,3
+"SYN009 n=512,noise=0.5,strength=0.7",combined_minus_raw,p,0.0,"[0.0, 0.0]",400,0,0
+"SYN009 n=512,noise=0.5,strength=0.7",combined_minus_raw_budget,p,0.0,"[0.0, 0.0]",400,0,0
+"SYN009 n=512,noise=0.5,strength=0.7",combined_minus_raw,v,-0.01,"[-0.019750697708993667, -0.00024930229100633174]",400,0,4
+"SYN009 n=512,noise=0.5,strength=0.7",combined_minus_raw_budget,v,0.0,"[0.0, 0.0]",400,0,0
+"SYN009 n=512,noise=1.0,strength=0.3",combined_minus_raw,p,-0.045,"[-0.06755555813021816, -0.022444441869781846]",400,2,20
+"SYN009 n=512,noise=1.0,strength=0.3",combined_minus_raw_budget,p,0.0225,"[0.00639911655831377, 0.03860088344168623]",400,10,1
+"SYN009 n=512,noise=1.0,strength=0.3",combined_minus_raw,v,-0.0425,"[-0.06226887483423203, -0.022731125165767974]",400,0,17
+"SYN009 n=512,noise=1.0,strength=0.3",combined_minus_raw_budget,v,-0.01,"[-0.019750697708993667, -0.00024930229100633174]",400,0,4
+"SYN009 n=512,noise=1.0,strength=0.7",combined_minus_raw,p,0.0,"[0.0, 0.0]",400,0,0
+"SYN009 n=512,noise=1.0,strength=0.7",combined_minus_raw_budget,p,0.0,"[0.0, 0.0]",400,0,0
+"SYN009 n=512,noise=1.0,strength=0.7",combined_minus_raw,v,-0.0475,"[-0.06834478367114721, -0.026655216328852784]",400,0,19
+"SYN009 n=512,noise=1.0,strength=0.7",combined_minus_raw_budget,v,-0.0275,"[-0.04352615162288914, -0.011473848377110862]",400,0,11

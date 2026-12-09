@@ -1,0 +1,251 @@
+{
+    "hypothesis_id": "MP-001",
+    "experiment_id": "EXP-004",
+    "tested_numbers": 134217728,
+    "checkpoints": [
+        {
+            "power": 0,
+            "n": 1,
+            "attractor_1": 1,
+            "attractor_2": 0,
+            "percentage_1": 100.0,
+            "percentage_2": 0.0
+        },
+        {
+            "power": 1,
+            "n": 2,
+            "attractor_1": 2,
+            "attractor_2": 0,
+            "percentage_1": 100.0,
+            "percentage_2": 0.0
+        },
+        {
+            "power": 2,
+            "n": 4,
+            "attractor_1": 3,
+            "attractor_2": 1,
+            "percentage_1": 75.0,
+            "percentage_2": 25.0
+        },
+        {
+            "power": 3,
+            "n": 8,
+            "attractor_1": 4,
+            "attractor_2": 4,
+            "percentage_1": 50.0,
+            "percentage_2": 50.0
+        },
+        {
+            "power": 4,
+            "n": 16,
+            "attractor_1": 6,
+            "attractor_2": 10,
+            "percentage_1": 37.5,
+            "percentage_2": 62.5
+        },
+        {
+            "power": 5,
+            "n": 32,
+            "attractor_1": 8,
+            "attractor_2": 24,
+            "percentage_1": 25.0,
+            "percentage_2": 75.0
+        },
+        {
+            "power": 6,
+            "n": 64,
+            "attractor_1": 16,
+            "attractor_2": 48,
+            "percentage_1": 25.0,
+            "percentage_2": 75.0
+        },
+        {
+            "power": 7,
+            "n": 128,
+            "attractor_1": 27,
+            "attractor_2": 101,
+            "percentage_1": 21.09375,
+            "percentage_2": 78.90625
+        },
+        {
+            "power": 8,
+            "n": 256,
+            "attractor_1": 52,
+            "attractor_2": 204,
+            "percentage_1": 20.3125,
+            "percentage_2": 79.6875
+        },
+        {
+            "power": 9,
+            "n": 512,
+            "attractor_1": 100,
+            "attractor_2": 412,
+            "percentage_1": 19.53125,
+            "percentage_2": 80.46875
+        },
+        {
+            "power": 10,
+            "n": 1024,
+            "attractor_1": 194,
+            "attractor_2": 830,
+            "percentage_1": 18.9453125,
+            "percentage_2": 81.0546875
+        },
+        {
+            "power": 11,
+            "n": 2048,
+            "attractor_1": 376,
+            "attractor_2": 1672,
+            "percentage_1": 18.359375,
+            "percentage_2": 81.640625
+        },
+        {
+            "power": 12,
+            "n": 4096,
+            "attractor_1": 768,
+            "attractor_2": 3328,
+            "percentage_1": 18.75,
+            "percentage_2": 81.25
+        },
+        {
+            "power": 13,
+            "n": 8192,
+            "attractor_1": 1538,
+            "attractor_2": 6654,
+            "percentage_1": 18.7744140625,
+            "percentage_2": 81.2255859375
+        },
+        {
+            "power": 14,
+            "n": 16384,
+            "attractor_1": 3053,
+            "attractor_2": 13331,
+            "percentage_1": 18.634033203125,
+            "percentage_2": 81.365966796875
+        },
+        {
+            "power": 15,
+            "n": 32768,
+            "attractor_1": 6094,
+            "attractor_2": 26674,
+            "percentage_1": 18.597412109375,
+            "percentage_2": 81.402587890625
+        },
+        {
+            "power": 16,
+            "n": 65536,
+            "attractor_1": 12186,
+            "attractor_2": 53350,
+            "percentage_1": 18.5943603515625,
+            "percentage_2": 81.4056396484375
+        },
+        {
+            "power": 17,
+            "n": 131072,
+            "attractor_1": 24303,
+            "attractor_2": 106769,
+            "percentage_1": 18.541717529296875,
+            "percentage_2": 81.45828247070312
+        },
+        {
+            "power": 18,
+            "n": 262144,
+            "attractor_1": 48670,
+            "attractor_2": 213474,
+            "percentage_1": 18.566131591796875,
+            "percentage_2": 81.43386840820312
+        },
+        {
+            "power": 19,
+            "n": 524288,
+            "attractor_1": 97471,
+            "attractor_2": 426817,
+            "percentage_1": 18.59111785888672,
+            "percentage_2": 81.40888214111328
+        },
+        {
+            "power": 20,
+            "n": 1048576,
+            "attractor_1": 195021,
+            "attractor_2": 853555,
+            "percentage_1": 18.598651885986328,
+            "percentage_2": 81.40134811401367
+        },
+        {
+            "power": 21,
+            "n": 2097152,
+            "attractor_1": 390280,
+            "attractor_2": 1706872,
+            "percentage_1": 18.610000610351562,
+            "percentage_2": 81.38999938964844
+        },
+        {
+            "power": 22,
+            "n": 4194304,
+            "attractor_1": 780649,
+            "attractor_2": 3413655,
+            "percentage_1": 18.612122535705566,
+            "percentage_2": 81.38787746429443
+        },
+        {
+            "power": 23,
+            "n": 8388608,
+            "attractor_1": 1561734,
+            "attractor_2": 6826874,
+            "percentage_1": 18.61732006072998,
+            "percentage_2": 81.38267993927002
+        },
+        {
+            "power": 24,
+            "n": 16777216,
+            "attractor_1": 3123564,
+            "attractor_2": 13653652,
+            "percentage_1": 18.617892265319824,
+            "percentage_2": 81.38210773468018
+        },
+        {
+            "power": 25,
+            "n": 33554432,
+            "attractor_1": 6248987,
+            "attractor_2": 27305445,
+            "percentage_1": 18.623432517051697,
+            "percentage_2": 81.3765674829483
+        },
+        {
+            "power": 26,
+            "n": 67108864,
+            "attractor_1": 12497079,
+            "attractor_2": 54611785,
+            "percentage_1": 18.622098863124847,
+            "percentage_2": 81.37790113687515
+        },
+        {
+            "power": 27,
+            "n": 134217728,
+            "attractor_1": 24995514,
+            "attractor_2": 109222214,
+            "percentage_1": 18.62310916185379,
+            "percentage_2": 81.37689083814621
+        }
+    ],
+    "elapsed_seconds": 317.15587276002043,
+    "cycles": [
+        {
+            "cycle": [
+                1,
+                2
+            ],
+            "count": 24995514,
+            "percentage": 18.62310916185379
+        },
+        {
+            "cycle": [
+                5,
+                7,
+                10
+            ],
+            "count": 109222214,
+            "percentage": 81.37689083814621
+        }
+    ]
+}

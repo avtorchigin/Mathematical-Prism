@@ -1,0 +1,89 @@
+{
+  "tasks": [
+    {
+      "id": "I01",
+      "family": "integer",
+      "target": "power of three",
+      "scope": "positive integers",
+      "status": "known or elementary property; no novelty claim"
+    },
+    {
+      "id": "I02",
+      "family": "integer",
+      "target": "binary popcount equals two",
+      "scope": "positive integers",
+      "status": "known or elementary property; no novelty claim"
+    },
+    {
+      "id": "I03",
+      "family": "integer",
+      "target": "divisible by five",
+      "scope": "positive integers",
+      "status": "known or elementary property; no novelty claim"
+    },
+    {
+      "id": "I04",
+      "family": "integer",
+      "target": "divisible by seven",
+      "scope": "positive integers",
+      "status": "known or elementary property; no novelty claim"
+    },
+    {
+      "id": "I05",
+      "family": "integer",
+      "target": "perfect square",
+      "scope": "positive integers",
+      "status": "known or elementary property; no novelty claim"
+    },
+    {
+      "id": "I06",
+      "family": "integer",
+      "target": "binary length is even",
+      "scope": "positive integers",
+      "status": "known or elementary property; no novelty claim"
+    },
+    {
+      "id": "D01",
+      "family": "dynamics",
+      "target": "original T(n) strictly increases",
+      "scope": "positive integers",
+      "status": "known or elementary property; no novelty claim"
+    },
+    {
+      "id": "D02",
+      "family": "dynamics",
+      "target": "original T(n) is even",
+      "scope": "positive integers",
+      "status": "known or elementary property; no novelty claim"
+    },
+    {
+      "id": "S01",
+      "family": "sequence",
+      "target": "first two terms equal",
+      "scope": "integer tuples of length five",
+      "status": "registered finite benchmark; general proof only when supplied"
+    },
+    {
+      "id": "S02",
+      "family": "sequence",
+      "target": "arithmetic sequence; exposed control",
+      "scope": "integer tuples of length five",
+      "status": "registered finite benchmark; general proof only when supplied"
+    },
+    {
+      "id": "S03",
+      "family": "sequence",
+      "target": "constant sequence",
+      "scope": "integer tuples of length five",
+      "status": "registered finite benchmark; general proof only when supplied"
+    },
+    {
+      "id": "S04",
+      "family": "recurrence",
+      "target": "positive geometric ratio two recurrence",
+      "scope": "integer tuples of length five",
+      "status": "registered finite benchmark; general proof only when supplied"
+    }
+  ],
+  "selection": "same researcher after graph review; not independently blind"
+}

@@ -1,0 +1,9 @@
+# Frozen benchmark definitions
+
+All three are existing elementary known results, not new discoveries. For each, the registered objective is a Boolean property; representation selection sees only object type, edge guards and static costs. Truth labels are computed separately from the graph.
+
+1. `B017-INT`: positive integers. P(n) iff n=2^k, k≥0. Development n=1..64; evaluation n=65..256. Ground truth n>0 and n&(n−1)=0. On canonical binary digits P iff popcount=1; this is separately proved in historical `structural_complexity_v1/PROOFS.md`.
+2. `B017-SEQ`: integer lists of length 5. P(a) iff consecutive differences are all equal, equivalently second finite differences vanish. Development and evaluation have distinct parameter ranges; each consists of 32 sequences generated from a0∈{0,1,2,3}, step∈{1,2}, and perturbation∈{0,1,2,3} applied only to the last element; evaluation offsets a0 by 20. Ground truth is computed from second differences, not from perturbation label. Nonzero perturbations produce non-arithmetic sequences. First-difference then distinct-count equals 1 exactly when P, for sequences of length at least 2.
+3. `B017-DYN`: positive integers and the original Torchigin T. P(n) iff T(n)<n; development n=1..64, evaluation n=65..256. For even n, T(n)=n/2<n; for odd n, T(n)=n+popcount(n)>n. Thus P iff n is even. The graph can encode one T edge then its first finite difference, but T itself is not replaced by a base-dependent function. The parity feature is a lossy projection sufficient for this particular predicate, not a lossless state representation.
+
+Development and evaluation objects are disjoint within each benchmark. Reusing the same integer values across distinct tasks is not independent research replication. Exact recovery here demonstrates suitability for these three registered properties only.

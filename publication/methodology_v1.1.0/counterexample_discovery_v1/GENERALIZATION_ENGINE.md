@@ -1,0 +1,5 @@
+# Generalization across bases
+
+The primary search compares the property `n=b^k` for some k≥0 with predicates over base-b digit features. The grammar is generic: digit sum, count of ones, count of nonzero digits, constants 0..3, and digit-sum residues modulo 2..12. The expression `digit_sum=1` is one ordinary direct comparison among all generated feature/constant combinations; no dedicated rule returns the expected theorem. Discovery bases 2..5 and a bounded exposed counterexample pool do not establish all bases; final evaluation uses unseen bases 9..12.
+
+The general theorem, if recovered, is justified separately: for every integer b≥2 and positive n, canonical base-b digits are nonnegative integers. Their sum is 1 iff exactly one digit is 1 and all others are zero, equivalently n=b^k. This is a known-result recovery, not a novelty claim. Unseen sequence lengths, recurrence parameters, modular families and other object classes are not automatically generalized by this proof or by finite tests.

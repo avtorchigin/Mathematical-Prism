@@ -1,0 +1,5 @@
+# Independent checks
+
+`independent_verify.py` reimplements positional decoding, binary popcount, parity, differences and other scalar-path operations without importing the search engine. It replays every recorded scalar predicate on the discovery data and every completed counterexample check, verifies charged resource records, and applies the accepted candidate to the previously unopened final data. Its machine-readable results are in `VERIFICATION.json`. It does not prove that the engine enumerated every allowed frontier path or that all non-scalar operations are correct.
+
+The proofs and the (1,2,3,4,5) counterexample are in COMPARATIVE_RESULTS.md. The latter was found by mathematical inspection after the frozen evaluation: it was not used to refine the model or alter earlier results. Evaluation partitions are small and identically constructed by split, explaining why they miss a different kind of nonconstant arithmetic sequence. No Lean or other formal proof assistant was run. Finite tests, informal proofs and independent external peer review are distinct; external review has not occurred.

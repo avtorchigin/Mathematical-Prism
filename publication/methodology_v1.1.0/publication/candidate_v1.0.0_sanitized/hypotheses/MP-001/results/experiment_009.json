@@ -1,0 +1,138 @@
+{
+    "hypothesis_id": "MP-004",
+    "experiment_id": "EXP-009",
+    "suffix_bits": 10,
+    "tested_prefixes": 64,
+    "tested_numbers": 65536,
+    "matching_groups": [
+        {
+            "popcount": 2,
+            "prefixes": [
+                65,
+                66,
+                68
+            ],
+            "binary": [
+                "1000001",
+                "1000010",
+                "1000100"
+            ],
+            "attractor_1_count": 0,
+            "attractor_2_count": 1024,
+            "constant_signature": true
+        },
+        {
+            "popcount": 3,
+            "prefixes": [
+                67,
+                69,
+                100,
+                112
+            ],
+            "binary": [
+                "1000011",
+                "1000101",
+                "1100100",
+                "1110000"
+            ],
+            "attractor_1_count": 0,
+            "attractor_2_count": 1024,
+            "constant_signature": true
+        },
+        {
+            "popcount": 3,
+            "prefixes": [
+                98,
+                104
+            ],
+            "binary": [
+                "1100010",
+                "1101000"
+            ],
+            "attractor_1_count": 1,
+            "attractor_2_count": 1023,
+            "constant_signature": false
+        },
+        {
+            "popcount": 4,
+            "prefixes": [
+                99,
+                102,
+                105,
+                106,
+                108,
+                113,
+                114,
+                116,
+                120
+            ],
+            "binary": [
+                "1100011",
+                "1100110",
+                "1101001",
+                "1101010",
+                "1101100",
+                "1110001",
+                "1110010",
+                "1110100",
+                "1111000"
+            ],
+            "attractor_1_count": 0,
+            "attractor_2_count": 1024,
+            "constant_signature": true
+        },
+        {
+            "popcount": 5,
+            "prefixes": [
+                103,
+                117
+            ],
+            "binary": [
+                "1100111",
+                "1110101"
+            ],
+            "attractor_1_count": 78,
+            "attractor_2_count": 946,
+            "constant_signature": false
+        },
+        {
+            "popcount": 5,
+            "prefixes": [
+                107,
+                109,
+                110,
+                115,
+                121,
+                122
+            ],
+            "binary": [
+                "1101011",
+                "1101101",
+                "1101110",
+                "1110011",
+                "1111001",
+                "1111010"
+            ],
+            "attractor_1_count": 0,
+            "attractor_2_count": 1024,
+            "constant_signature": true
+        },
+        {
+            "popcount": 6,
+            "prefixes": [
+                111,
+                119,
+                123
+            ],
+            "binary": [
+                "1101111",
+                "1110111",
+                "1111011"
+            ],
+            "attractor_1_count": 0,
+            "attractor_2_count": 1024,
+            "constant_signature": true
+        }
+    ],
+    "elapsed_seconds": 0.7525370070070494
+}

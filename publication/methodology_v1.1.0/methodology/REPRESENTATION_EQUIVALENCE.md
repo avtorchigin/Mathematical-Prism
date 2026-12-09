@@ -1,0 +1,9 @@
+# Equivalence, information and invariants
+
+For a fixed domain X, e:X→R is **lossless on X** when a decoder d:e(X)→X satisfies d(e(x))=x for all x∈X. Equivalently, e is injective: the inverse on its image is well-defined. This is a set-theoretic statement and does not guarantee efficient computation or a known implementation. An encoding can be injective only on a restricted subset; record that subset.
+
+Two lossless encodings e:X→R and f:X→S are **representation-equivalent on X**: h=f∘e⁻¹ is a bijection from e(X) to f(X), with inverse e∘f⁻¹. The statement says nothing about time, storage, interpretability, or equivalence of arbitrary operations on R and S. For T:X→X, Tₑ=eTe⁻¹ and T_f=fTf⁻¹ satisfy hTₑ=T_fh. Hence corresponding orbits and cycle periods agree. Proof: substitute the definitions and cancel e⁻¹e and f⁻¹f. No convergence or cycle-completeness assumption is required.
+
+A projection π:X→Y induces fibers π⁻¹(y). A feature-derived map S on π(X) satisfying Sπ=πT exists exactly when π(x)=π(x′) implies π(T(x))=π(T(x′)); this well-definedness condition is both necessary and sufficient. If it fails, treating the feature as a deterministic full state loses information. Even if it holds, the original state need not be recoverable.
+
+A mathematical quantity I:X→Z is representation-independent when encoded evaluations satisfy Iₑ(e(x))=I(x) and I_f(f(x))=I(x); the coordinate formula may differ. A **dynamical invariant** additionally satisfies I(T(x))=I(x). These notions differ: n itself is representation-independent but generally not invariant under T. For the fixed map, actual basin membership is preserved under T; this does not assert every integer has known basin membership. Binary digit strings and ternary strings are distinct coordinates for the same n; replacing popcount₂ with a ternary digit sum changes the rule.

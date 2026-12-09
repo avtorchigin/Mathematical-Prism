@@ -1,0 +1,7 @@
+{
+  "status": "passed",
+  "arithmetic_checks": 320,
+  "validation_conditions": 16,
+  "complementarity_conditions": 8,
+  "limit": "Did not independently regenerate random sequences, recompute scores or audit all confidence intervals."
+}

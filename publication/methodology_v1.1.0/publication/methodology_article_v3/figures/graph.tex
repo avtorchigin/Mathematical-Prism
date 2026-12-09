@@ -1,0 +1,14 @@
+% Figure 2: editable, vector TikZ source; generic typed graph.
+\begin{tikzpicture}[node distance=10mm and 13mm, >=Latex,
+  box/.style={draw,rounded corners,align=center,minimum width=28mm,minimum height=11mm,font=\small},
+  arrow/.style={->,thick}]
+\node[box] (x) {Original\\object};
+\node[box,above right=of x] (bin) {Binary digits\\exact encoding};
+\node[box,below right=of x] (tern) {Ternary digits\\exact encoding};
+\node[box,right=of bin] (count) {Binary weight\\lossy feature};
+\node[box,right=of tern] (sum) {Ternary sum\\lossy feature};
+\node[box,right=of sum] (rule) {Candidate predicate\\proof obligation};
+\draw[arrow] (x) -- (bin); \draw[arrow] (x) -- (tern);
+\draw[arrow] (bin) -- (count); \draw[arrow] (tern) -- (sum);
+\draw[arrow] (sum) -- (rule);
+\end{tikzpicture}

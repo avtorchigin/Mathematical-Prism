@@ -1,0 +1,5 @@
+# Licensing and third-party boundaries
+
+Copyright 2026 Alexander Vladimirovich Torchigin (A. V. Torchigin). The author approved MIT for original software and source code and CC BY 4.0 for original manuscript, scientific documentation, original data and figures, only to the extent he holds the necessary rights. The complete [MIT license](LICENSE) and [CC BY 4.0 notice](LICENSES/CC-BY-4.0.md), with link to the authoritative legal code, accompany this candidate. The copied [original project licensing policy](SOURCE_LICENSING_POLICY.md) documents the approval and reflects its historical preparation status.
+
+Bibliographic citations and URLs are references, not grants of rights to redistribute the cited works. No third-party article PDFs or external software packages are intentionally included. NumPy and TeX distributions remain separate dependencies under their own licenses. Review existing notices and third-party provenance before publication; an automated scan cannot prove all included historical materials are unencumbered. Scientific facts and mathematical ideas are not licensed by this notice. No public release has been authorized by this task.

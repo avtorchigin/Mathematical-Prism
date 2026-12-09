@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "Please cite the methodology manuscript as follows."
+title: "Mathematical Prism: Systematic Discovery of Mathematical Structures Through Representation Search"
+authors:
+  - family-names: Torchigin
+    given-names: Alexander Vladimirovich
+    affiliation: Independent Researcher
+    orcid: "https://orcid.org/0009-0001-8021-1929"
+version: 1.1.0
+license: CC-BY-4.0
+abstract: "A proposed methodology for mathematical discovery through representation search, evaluated with bounded prototypes and documented limitations."
+# The license field applies to original research materials. Original software
+# is separately licensed under MIT; see LICENSING.md.

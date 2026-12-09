@@ -1,0 +1,39 @@
+{
+  "experiment_id": null,
+  "run_id": "boundary-certificate-a4a2c73b-73b2-4e30-81d3-cb133788d08b",
+  "started_utc": "2026-12-07T21:26:00.269867+00:00",
+  "algorithm": "explicit T-step verification with binary-string popcount",
+  "parameters": {
+    "certificate": "verification\\certificates\\task003-smoke.json",
+    "output": "verification\\results\\task003-smoke-20261208.json",
+    "max_suffix_bits": 4096,
+    "max_trajectory_elements": 100001
+  },
+  "code_sha256": "b036fc2ad7fdec53f0d3277dcb37368181635854484ec8f2e71171e27e28dfe9",
+  "input_sha256": "02c1b030b52399c197e8c907b9adf8ee432c0b32b98b6242ea07daddea1964d3",
+  "python": "3.11.3 (tags/v3.11.3:f3909b8, Apr  4 2023, 23:49:59) [MSC v.1934 64 bit (AMD64)]",
+  "platform": "Windows-10-10.0.19045-SP0",
+  "seed": null,
+  "limitations": "Verifies supplied trajectories only; does not establish boundary-set completeness or universal coverage.",
+  "duration_seconds": 0.08513120003044605,
+  "status": "verified",
+  "error": null,
+  "outcomes": [
+    {
+      "prefix": 103,
+      "suffix_bits": 0,
+      "suffix": 0,
+      "attractor": "A2",
+      "steps": 10,
+      "status": "verified"
+    },
+    {
+      "prefix": 117,
+      "suffix_bits": 0,
+      "suffix": 0,
+      "attractor": "A2",
+      "steps": 11,
+      "status": "verified"
+    }
+  ]
+}

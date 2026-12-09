@@ -1,0 +1,5 @@
+# Draft limitations
+
+The scientific evidence is exploratory and limited by small, partly exposed and non-independent task families, detector/representation confounding, uneven resource costs, low-resolution timing, weak baselines and incomplete counterexample tests. Mathematical equivalence is not inferred from finite fit. There is no claim of general superiority, global minimum, novel priority, formal proof checking or external peer review. The previous-publication DOI was supplied by the author but could not be independently verified against a resolvable metadata record. ORCID ownership was not independently verified.
+
+The source metadata and publicly accessible abstracts for the cited related work were reviewed; some publisher pages and DOI/Zenodo endpoints were inaccessible and the literature search is not exhaustive. Draft references and typesetting require author review. The author reported external v2 compilation and preliminary review of its nine pages; this does not validate v3. The local TeX toolchain was unavailable, so v3 TeX has not been compiled or visually inspected.

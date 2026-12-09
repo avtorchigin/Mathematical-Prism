@@ -1,0 +1,3 @@
+# Link and scope audit
+
+The 27 missing relative-link targets recorded in the TASK-024 review have been addressed. Available relevant records and documentation have been included from the project or the previously public v1.0.0 repository, preserving the existing historical source files. One historical internal assignment is intentionally excluded and its path contains a clearly identified exclusion notice instead. All Markdown link and image paths in this package were checked locally; a path to such a notice does not mean that the excluded original document is included. This check does not verify external web links or all transitive software dependencies.

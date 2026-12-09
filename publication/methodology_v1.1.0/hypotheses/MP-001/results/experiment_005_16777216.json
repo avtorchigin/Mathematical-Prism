@@ -1,0 +1,1764 @@
+{
+    "hypothesis_id": "MP-001",
+    "experiment_id": "EXP-005",
+    "tested_numbers": 16777216,
+    "checkpoints": [
+        {
+            "power": 12,
+            "normalized_n": 1.0,
+            "n": 4096,
+            "attractor_1": 768,
+            "attractor_2": 3328,
+            "percentage_1": 18.75,
+            "percentage_2": 81.25
+        },
+        {
+            "power": 12,
+            "normalized_n": 1.0625,
+            "n": 4352,
+            "attractor_1": 768,
+            "attractor_2": 3584,
+            "percentage_1": 17.647058823529413,
+            "percentage_2": 82.35294117647058
+        },
+        {
+            "power": 12,
+            "normalized_n": 1.125,
+            "n": 4608,
+            "attractor_1": 785,
+            "attractor_2": 3823,
+            "percentage_1": 17.03559027777778,
+            "percentage_2": 82.96440972222221
+        },
+        {
+            "power": 12,
+            "normalized_n": 1.1875,
+            "n": 4864,
+            "attractor_1": 836,
+            "attractor_2": 4028,
+            "percentage_1": 17.1875,
+            "percentage_2": 82.8125
+        },
+        {
+            "power": 12,
+            "normalized_n": 1.25,
+            "n": 5120,
+            "attractor_1": 922,
+            "attractor_2": 4198,
+            "percentage_1": 18.0078125,
+            "percentage_2": 81.9921875
+        },
+        {
+            "power": 12,
+            "normalized_n": 1.3125,
+            "n": 5376,
+            "attractor_1": 1126,
+            "attractor_2": 4250,
+            "percentage_1": 20.944940476190478,
+            "percentage_2": 79.05505952380952
+        },
+        {
+            "power": 12,
+            "normalized_n": 1.375,
+            "n": 5632,
+            "attractor_1": 1312,
+            "attractor_2": 4320,
+            "percentage_1": 23.295454545454543,
+            "percentage_2": 76.70454545454545
+        },
+        {
+            "power": 12,
+            "normalized_n": 1.4375,
+            "n": 5888,
+            "attractor_1": 1444,
+            "attractor_2": 4444,
+            "percentage_1": 24.52445652173913,
+            "percentage_2": 75.47554347826086
+        },
+        {
+            "power": 12,
+            "normalized_n": 1.5,
+            "n": 6144,
+            "attractor_1": 1495,
+            "attractor_2": 4649,
+            "percentage_1": 24.332682291666664,
+            "percentage_2": 75.66731770833334
+        },
+        {
+            "power": 12,
+            "normalized_n": 1.5625,
+            "n": 6400,
+            "attractor_1": 1502,
+            "attractor_2": 4898,
+            "percentage_1": 23.46875,
+            "percentage_2": 76.53125
+        },
+        {
+            "power": 12,
+            "normalized_n": 1.625,
+            "n": 6656,
+            "attractor_1": 1510,
+            "attractor_2": 5146,
+            "percentage_1": 22.686298076923077,
+            "percentage_2": 77.31370192307693
+        },
+        {
+            "power": 12,
+            "normalized_n": 1.6875,
+            "n": 6912,
+            "attractor_1": 1510,
+            "attractor_2": 5402,
+            "percentage_1": 21.846064814814813,
+            "percentage_2": 78.15393518518519
+        },
+        {
+            "power": 12,
+            "normalized_n": 1.75,
+            "n": 7168,
+            "attractor_1": 1510,
+            "attractor_2": 5658,
+            "percentage_1": 21.065848214285715,
+            "percentage_2": 78.93415178571429
+        },
+        {
+            "power": 12,
+            "normalized_n": 1.8125,
+            "n": 7424,
+            "attractor_1": 1510,
+            "attractor_2": 5914,
+            "percentage_1": 20.339439655172413,
+            "percentage_2": 79.66056034482759
+        },
+        {
+            "power": 12,
+            "normalized_n": 1.875,
+            "n": 7680,
+            "attractor_1": 1516,
+            "attractor_2": 6164,
+            "percentage_1": 19.739583333333332,
+            "percentage_2": 80.26041666666667
+        },
+        {
+            "power": 12,
+            "normalized_n": 1.9375,
+            "n": 7936,
+            "attractor_1": 1516,
+            "attractor_2": 6420,
+            "percentage_1": 19.102822580645164,
+            "percentage_2": 80.89717741935483
+        },
+        {
+            "power": 13,
+            "normalized_n": 1.0,
+            "n": 8192,
+            "attractor_1": 1538,
+            "attractor_2": 6654,
+            "percentage_1": 18.7744140625,
+            "percentage_2": 81.2255859375
+        },
+        {
+            "power": 13,
+            "normalized_n": 1.0625,
+            "n": 8704,
+            "attractor_1": 1538,
+            "attractor_2": 7166,
+            "percentage_1": 17.67003676470588,
+            "percentage_2": 82.32996323529412
+        },
+        {
+            "power": 13,
+            "normalized_n": 1.125,
+            "n": 9216,
+            "attractor_1": 1573,
+            "attractor_2": 7643,
+            "percentage_1": 17.06814236111111,
+            "percentage_2": 82.93185763888889
+        },
+        {
+            "power": 13,
+            "normalized_n": 1.1875,
+            "n": 9728,
+            "attractor_1": 1670,
+            "attractor_2": 8058,
+            "percentage_1": 17.166940789473685,
+            "percentage_2": 82.83305921052632
+        },
+        {
+            "power": 13,
+            "normalized_n": 1.25,
+            "n": 10240,
+            "attractor_1": 1846,
+            "attractor_2": 8394,
+            "percentage_1": 18.02734375,
+            "percentage_2": 81.97265625
+        },
+        {
+            "power": 13,
+            "normalized_n": 1.3125,
+            "n": 10752,
+            "attractor_1": 2263,
+            "attractor_2": 8489,
+            "percentage_1": 21.047247023809522,
+            "percentage_2": 78.95275297619048
+        },
+        {
+            "power": 13,
+            "normalized_n": 1.375,
+            "n": 11264,
+            "attractor_1": 2623,
+            "attractor_2": 8641,
+            "percentage_1": 23.286576704545457,
+            "percentage_2": 76.71342329545455
+        },
+        {
+            "power": 13,
+            "normalized_n": 1.4375,
+            "n": 11776,
+            "attractor_1": 2877,
+            "attractor_2": 8899,
+            "percentage_1": 24.431046195652172,
+            "percentage_2": 75.56895380434783
+        },
+        {
+            "power": 13,
+            "normalized_n": 1.5,
+            "n": 12288,
+            "attractor_1": 2973,
+            "attractor_2": 9315,
+            "percentage_1": 24.1943359375,
+            "percentage_2": 75.8056640625
+        },
+        {
+            "power": 13,
+            "normalized_n": 1.5625,
+            "n": 12800,
+            "attractor_1": 2983,
+            "attractor_2": 9817,
+            "percentage_1": 23.3046875,
+            "percentage_2": 76.6953125
+        },
+        {
+            "power": 13,
+            "normalized_n": 1.625,
+            "n": 13312,
+            "attractor_1": 3000,
+            "attractor_2": 10312,
+            "percentage_1": 22.536057692307693,
+            "percentage_2": 77.4639423076923
+        },
+        {
+            "power": 13,
+            "normalized_n": 1.6875,
+            "n": 13824,
+            "attractor_1": 3000,
+            "attractor_2": 10824,
+            "percentage_1": 21.70138888888889,
+            "percentage_2": 78.29861111111111
+        },
+        {
+            "power": 13,
+            "normalized_n": 1.75,
+            "n": 14336,
+            "attractor_1": 3000,
+            "attractor_2": 11336,
+            "percentage_1": 20.926339285714285,
+            "percentage_2": 79.07366071428571
+        },
+        {
+            "power": 13,
+            "normalized_n": 1.8125,
+            "n": 14848,
+            "attractor_1": 3000,
+            "attractor_2": 11848,
+            "percentage_1": 20.204741379310345,
+            "percentage_2": 79.79525862068965
+        },
+        {
+            "power": 13,
+            "normalized_n": 1.875,
+            "n": 15360,
+            "attractor_1": 3014,
+            "attractor_2": 12346,
+            "percentage_1": 19.622395833333332,
+            "percentage_2": 80.37760416666667
+        },
+        {
+            "power": 13,
+            "normalized_n": 1.9375,
+            "n": 15872,
+            "attractor_1": 3014,
+            "attractor_2": 12858,
+            "percentage_1": 18.989415322580644,
+            "percentage_2": 81.01058467741935
+        },
+        {
+            "power": 14,
+            "normalized_n": 1.0,
+            "n": 16384,
+            "attractor_1": 3053,
+            "attractor_2": 13331,
+            "percentage_1": 18.634033203125,
+            "percentage_2": 81.365966796875
+        },
+        {
+            "power": 14,
+            "normalized_n": 1.0625,
+            "n": 17408,
+            "attractor_1": 3053,
+            "attractor_2": 14355,
+            "percentage_1": 17.537913602941178,
+            "percentage_2": 82.46208639705883
+        },
+        {
+            "power": 14,
+            "normalized_n": 1.125,
+            "n": 18432,
+            "attractor_1": 3117,
+            "attractor_2": 15315,
+            "percentage_1": 16.910807291666664,
+            "percentage_2": 83.08919270833334
+        },
+        {
+            "power": 14,
+            "normalized_n": 1.1875,
+            "n": 19456,
+            "attractor_1": 3322,
+            "attractor_2": 16134,
+            "percentage_1": 17.074424342105264,
+            "percentage_2": 82.92557565789474
+        },
+        {
+            "power": 14,
+            "normalized_n": 1.25,
+            "n": 20480,
+            "attractor_1": 3669,
+            "attractor_2": 16811,
+            "percentage_1": 17.9150390625,
+            "percentage_2": 82.0849609375
+        },
+        {
+            "power": 14,
+            "normalized_n": 1.3125,
+            "n": 21504,
+            "attractor_1": 4509,
+            "attractor_2": 16995,
+            "percentage_1": 20.968191964285715,
+            "percentage_2": 79.03180803571429
+        },
+        {
+            "power": 14,
+            "normalized_n": 1.375,
+            "n": 22528,
+            "attractor_1": 5240,
+            "attractor_2": 17288,
+            "percentage_1": 23.259943181818183,
+            "percentage_2": 76.74005681818183
+        },
+        {
+            "power": 14,
+            "normalized_n": 1.4375,
+            "n": 23552,
+            "attractor_1": 5745,
+            "attractor_2": 17807,
+            "percentage_1": 24.392832880434785,
+            "percentage_2": 75.60716711956522
+        },
+        {
+            "power": 14,
+            "normalized_n": 1.5,
+            "n": 24576,
+            "attractor_1": 5950,
+            "attractor_2": 18626,
+            "percentage_1": 24.210611979166664,
+            "percentage_2": 75.78938802083334
+        },
+        {
+            "power": 14,
+            "normalized_n": 1.5625,
+            "n": 25600,
+            "attractor_1": 5965,
+            "attractor_2": 19635,
+            "percentage_1": 23.30078125,
+            "percentage_2": 76.69921875
+        },
+        {
+            "power": 14,
+            "normalized_n": 1.625,
+            "n": 26624,
+            "attractor_1": 5993,
+            "attractor_2": 20631,
+            "percentage_1": 22.509765625,
+            "percentage_2": 77.490234375
+        },
+        {
+            "power": 14,
+            "normalized_n": 1.6875,
+            "n": 27648,
+            "attractor_1": 5993,
+            "attractor_2": 21655,
+            "percentage_1": 21.67607060185185,
+            "percentage_2": 78.32392939814815
+        },
+        {
+            "power": 14,
+            "normalized_n": 1.75,
+            "n": 28672,
+            "attractor_1": 5993,
+            "attractor_2": 22679,
+            "percentage_1": 20.901925223214285,
+            "percentage_2": 79.09807477678571
+        },
+        {
+            "power": 14,
+            "normalized_n": 1.8125,
+            "n": 29696,
+            "attractor_1": 5993,
+            "attractor_2": 23703,
+            "percentage_1": 20.181169181034484,
+            "percentage_2": 79.81883081896551
+        },
+        {
+            "power": 14,
+            "normalized_n": 1.875,
+            "n": 30720,
+            "attractor_1": 6015,
+            "attractor_2": 24705,
+            "percentage_1": 19.580078125,
+            "percentage_2": 80.419921875
+        },
+        {
+            "power": 14,
+            "normalized_n": 1.9375,
+            "n": 31744,
+            "attractor_1": 6015,
+            "attractor_2": 25729,
+            "percentage_1": 18.948462701612904,
+            "percentage_2": 81.0515372983871
+        },
+        {
+            "power": 15,
+            "normalized_n": 1.0,
+            "n": 32768,
+            "attractor_1": 6094,
+            "attractor_2": 26674,
+            "percentage_1": 18.597412109375,
+            "percentage_2": 81.402587890625
+        },
+        {
+            "power": 15,
+            "normalized_n": 1.0625,
+            "n": 34816,
+            "attractor_1": 6094,
+            "attractor_2": 28722,
+            "percentage_1": 17.50344669117647,
+            "percentage_2": 82.49655330882352
+        },
+        {
+            "power": 15,
+            "normalized_n": 1.125,
+            "n": 36864,
+            "attractor_1": 6240,
+            "attractor_2": 30624,
+            "percentage_1": 16.927083333333336,
+            "percentage_2": 83.07291666666666
+        },
+        {
+            "power": 15,
+            "normalized_n": 1.1875,
+            "n": 38912,
+            "attractor_1": 6647,
+            "attractor_2": 32265,
+            "percentage_1": 17.082134046052634,
+            "percentage_2": 82.91786595394737
+        },
+        {
+            "power": 15,
+            "normalized_n": 1.25,
+            "n": 40960,
+            "attractor_1": 7323,
+            "attractor_2": 33637,
+            "percentage_1": 17.87841796875,
+            "percentage_2": 82.12158203125
+        },
+        {
+            "power": 15,
+            "normalized_n": 1.3125,
+            "n": 43008,
+            "attractor_1": 9038,
+            "attractor_2": 33970,
+            "percentage_1": 21.014694940476193,
+            "percentage_2": 78.98530505952381
+        },
+        {
+            "power": 15,
+            "normalized_n": 1.375,
+            "n": 45056,
+            "attractor_1": 10524,
+            "attractor_2": 34532,
+            "percentage_1": 23.357599431818183,
+            "percentage_2": 76.64240056818183
+        },
+        {
+            "power": 15,
+            "normalized_n": 1.4375,
+            "n": 47104,
+            "attractor_1": 11519,
+            "attractor_2": 35585,
+            "percentage_1": 24.454398777173914,
+            "percentage_2": 75.5456012228261
+        },
+        {
+            "power": 15,
+            "normalized_n": 1.5,
+            "n": 49152,
+            "attractor_1": 11930,
+            "attractor_2": 37222,
+            "percentage_1": 24.271647135416664,
+            "percentage_2": 75.72835286458334
+        },
+        {
+            "power": 15,
+            "normalized_n": 1.5625,
+            "n": 51200,
+            "attractor_1": 11957,
+            "attractor_2": 39243,
+            "percentage_1": 23.353515625,
+            "percentage_2": 76.646484375
+        },
+        {
+            "power": 15,
+            "normalized_n": 1.625,
+            "n": 53248,
+            "attractor_1": 12010,
+            "attractor_2": 41238,
+            "percentage_1": 22.554837740384613,
+            "percentage_2": 77.44516225961539
+        },
+        {
+            "power": 15,
+            "normalized_n": 1.6875,
+            "n": 55296,
+            "attractor_1": 12010,
+            "attractor_2": 43286,
+            "percentage_1": 21.71947337962963,
+            "percentage_2": 78.28052662037037
+        },
+        {
+            "power": 15,
+            "normalized_n": 1.75,
+            "n": 57344,
+            "attractor_1": 12010,
+            "attractor_2": 45334,
+            "percentage_1": 20.943777901785715,
+            "percentage_2": 79.05622209821429
+        },
+        {
+            "power": 15,
+            "normalized_n": 1.8125,
+            "n": 59392,
+            "attractor_1": 12010,
+            "attractor_2": 47382,
+            "percentage_1": 20.221578663793103,
+            "percentage_2": 79.77842133620689
+        },
+        {
+            "power": 15,
+            "normalized_n": 1.875,
+            "n": 61440,
+            "attractor_1": 12049,
+            "attractor_2": 49391,
+            "percentage_1": 19.611002604166668,
+            "percentage_2": 80.38899739583333
+        },
+        {
+            "power": 15,
+            "normalized_n": 1.9375,
+            "n": 63488,
+            "attractor_1": 12049,
+            "attractor_2": 51439,
+            "percentage_1": 18.978389616935484,
+            "percentage_2": 81.02161038306451
+        },
+        {
+            "power": 16,
+            "normalized_n": 1.0,
+            "n": 65536,
+            "attractor_1": 12186,
+            "attractor_2": 53350,
+            "percentage_1": 18.5943603515625,
+            "percentage_2": 81.4056396484375
+        },
+        {
+            "power": 16,
+            "normalized_n": 1.0625,
+            "n": 69632,
+            "attractor_1": 12186,
+            "attractor_2": 57446,
+            "percentage_1": 17.500574448529413,
+            "percentage_2": 82.49942555147058
+        },
+        {
+            "power": 16,
+            "normalized_n": 1.125,
+            "n": 73728,
+            "attractor_1": 12491,
+            "attractor_2": 61237,
+            "percentage_1": 16.942003038194446,
+            "percentage_2": 83.05799696180556
+        },
+        {
+            "power": 16,
+            "normalized_n": 1.1875,
+            "n": 77824,
+            "attractor_1": 13263,
+            "attractor_2": 64561,
+            "percentage_1": 17.042300575657894,
+            "percentage_2": 82.9576994243421
+        },
+        {
+            "power": 16,
+            "normalized_n": 1.25,
+            "n": 81920,
+            "attractor_1": 14668,
+            "attractor_2": 67252,
+            "percentage_1": 17.9052734375,
+            "percentage_2": 82.0947265625
+        },
+        {
+            "power": 16,
+            "normalized_n": 1.3125,
+            "n": 86016,
+            "attractor_1": 18097,
+            "attractor_2": 67919,
+            "percentage_1": 21.039109002976193,
+            "percentage_2": 78.96089099702381
+        },
+        {
+            "power": 16,
+            "normalized_n": 1.375,
+            "n": 90112,
+            "attractor_1": 21022,
+            "attractor_2": 69090,
+            "percentage_1": 23.328746448863637,
+            "percentage_2": 76.67125355113636
+        },
+        {
+            "power": 16,
+            "normalized_n": 1.4375,
+            "n": 94208,
+            "attractor_1": 22996,
+            "attractor_2": 71212,
+            "percentage_1": 24.409816576086957,
+            "percentage_2": 75.59018342391305
+        },
+        {
+            "power": 16,
+            "normalized_n": 1.5,
+            "n": 98304,
+            "attractor_1": 23807,
+            "attractor_2": 74497,
+            "percentage_1": 24.217732747395836,
+            "percentage_2": 75.78226725260416
+        },
+        {
+            "power": 16,
+            "normalized_n": 1.5625,
+            "n": 102400,
+            "attractor_1": 23850,
+            "attractor_2": 78550,
+            "percentage_1": 23.291015625,
+            "percentage_2": 76.708984375
+        },
+        {
+            "power": 16,
+            "normalized_n": 1.625,
+            "n": 106496,
+            "attractor_1": 23951,
+            "attractor_2": 82545,
+            "percentage_1": 22.490046574519234,
+            "percentage_2": 77.50995342548077
+        },
+        {
+            "power": 16,
+            "normalized_n": 1.6875,
+            "n": 110592,
+            "attractor_1": 23951,
+            "attractor_2": 86641,
+            "percentage_1": 21.657081886574073,
+            "percentage_2": 78.34291811342592
+        },
+        {
+            "power": 16,
+            "normalized_n": 1.75,
+            "n": 114688,
+            "attractor_1": 23951,
+            "attractor_2": 90737,
+            "percentage_1": 20.883614676339285,
+            "percentage_2": 79.11638532366071
+        },
+        {
+            "power": 16,
+            "normalized_n": 1.8125,
+            "n": 118784,
+            "attractor_1": 23951,
+            "attractor_2": 94833,
+            "percentage_1": 20.163490032327587,
+            "percentage_2": 79.83650996767241
+        },
+        {
+            "power": 16,
+            "normalized_n": 1.875,
+            "n": 122880,
+            "attractor_1": 24030,
+            "attractor_2": 98850,
+            "percentage_1": 19.5556640625,
+            "percentage_2": 80.4443359375
+        },
+        {
+            "power": 16,
+            "normalized_n": 1.9375,
+            "n": 126976,
+            "attractor_1": 24030,
+            "attractor_2": 102946,
+            "percentage_1": 18.924836189516128,
+            "percentage_2": 81.07516381048387
+        },
+        {
+            "power": 17,
+            "normalized_n": 1.0,
+            "n": 131072,
+            "attractor_1": 24303,
+            "attractor_2": 106769,
+            "percentage_1": 18.541717529296875,
+            "percentage_2": 81.45828247070312
+        },
+        {
+            "power": 17,
+            "normalized_n": 1.0625,
+            "n": 139264,
+            "attractor_1": 24303,
+            "attractor_2": 114961,
+            "percentage_1": 17.451028262867645,
+            "percentage_2": 82.54897173713235
+        },
+        {
+            "power": 17,
+            "normalized_n": 1.125,
+            "n": 147456,
+            "attractor_1": 24904,
+            "attractor_2": 122552,
+            "percentage_1": 16.88910590277778,
+            "percentage_2": 83.11089409722221
+        },
+        {
+            "power": 17,
+            "normalized_n": 1.1875,
+            "n": 155648,
+            "attractor_1": 26518,
+            "attractor_2": 129130,
+            "percentage_1": 17.037160773026315,
+            "percentage_2": 82.96283922697368
+        },
+        {
+            "power": 17,
+            "normalized_n": 1.25,
+            "n": 163840,
+            "attractor_1": 29362,
+            "attractor_2": 134478,
+            "percentage_1": 17.921142578125,
+            "percentage_2": 82.078857421875
+        },
+        {
+            "power": 17,
+            "normalized_n": 1.3125,
+            "n": 172032,
+            "attractor_1": 36241,
+            "attractor_2": 135791,
+            "percentage_1": 21.066429501488095,
+            "percentage_2": 78.93357049851191
+        },
+        {
+            "power": 17,
+            "normalized_n": 1.375,
+            "n": 180224,
+            "attractor_1": 42100,
+            "attractor_2": 138124,
+            "percentage_1": 23.359818892045457,
+            "percentage_2": 76.64018110795455
+        },
+        {
+            "power": 17,
+            "normalized_n": 1.4375,
+            "n": 188416,
+            "attractor_1": 46097,
+            "attractor_2": 142319,
+            "percentage_1": 24.465544327445652,
+            "percentage_2": 75.53445567255434
+        },
+        {
+            "power": 17,
+            "normalized_n": 1.5,
+            "n": 196608,
+            "attractor_1": 47709,
+            "attractor_2": 148899,
+            "percentage_1": 24.26605224609375,
+            "percentage_2": 75.73394775390625
+        },
+        {
+            "power": 17,
+            "normalized_n": 1.5625,
+            "n": 204800,
+            "attractor_1": 47789,
+            "attractor_2": 157011,
+            "percentage_1": 23.33447265625,
+            "percentage_2": 76.66552734375
+        },
+        {
+            "power": 17,
+            "normalized_n": 1.625,
+            "n": 212992,
+            "attractor_1": 47965,
+            "attractor_2": 165027,
+            "percentage_1": 22.519625150240387,
+            "percentage_2": 77.48037484975961
+        },
+        {
+            "power": 17,
+            "normalized_n": 1.6875,
+            "n": 221184,
+            "attractor_1": 47965,
+            "attractor_2": 173219,
+            "percentage_1": 21.68556495949074,
+            "percentage_2": 78.31443504050925
+        },
+        {
+            "power": 17,
+            "normalized_n": 1.75,
+            "n": 229376,
+            "attractor_1": 47965,
+            "attractor_2": 181411,
+            "percentage_1": 20.911080496651785,
+            "percentage_2": 79.08891950334821
+        },
+        {
+            "power": 17,
+            "normalized_n": 1.8125,
+            "n": 237568,
+            "attractor_1": 47965,
+            "attractor_2": 189603,
+            "percentage_1": 20.190008755387932,
+            "percentage_2": 79.80999124461206
+        },
+        {
+            "power": 17,
+            "normalized_n": 1.875,
+            "n": 245760,
+            "attractor_1": 48102,
+            "attractor_2": 197658,
+            "percentage_1": 19.57275390625,
+            "percentage_2": 80.42724609375
+        },
+        {
+            "power": 17,
+            "normalized_n": 1.9375,
+            "n": 253952,
+            "attractor_1": 48102,
+            "attractor_2": 205850,
+            "percentage_1": 18.941374747983872,
+            "percentage_2": 81.05862525201613
+        },
+        {
+            "power": 18,
+            "normalized_n": 1.0,
+            "n": 262144,
+            "attractor_1": 48670,
+            "attractor_2": 213474,
+            "percentage_1": 18.566131591796875,
+            "percentage_2": 81.43386840820312
+        },
+        {
+            "power": 18,
+            "normalized_n": 1.0625,
+            "n": 278528,
+            "attractor_1": 48670,
+            "attractor_2": 229858,
+            "percentage_1": 17.47400620404412,
+            "percentage_2": 82.52599379595588
+        },
+        {
+            "power": 18,
+            "normalized_n": 1.125,
+            "n": 294912,
+            "attractor_1": 49866,
+            "attractor_2": 245046,
+            "percentage_1": 16.908772786458336,
+            "percentage_2": 83.09122721354166
+        },
+        {
+            "power": 18,
+            "normalized_n": 1.1875,
+            "n": 311296,
+            "attractor_1": 53112,
+            "attractor_2": 258184,
+            "percentage_1": 17.061574835526315,
+            "percentage_2": 82.93842516447368
+        },
+        {
+            "power": 18,
+            "normalized_n": 1.25,
+            "n": 327680,
+            "attractor_1": 58759,
+            "attractor_2": 268921,
+            "percentage_1": 17.93182373046875,
+            "percentage_2": 82.06817626953125
+        },
+        {
+            "power": 18,
+            "normalized_n": 1.3125,
+            "n": 344064,
+            "attractor_1": 72604,
+            "attractor_2": 271460,
+            "percentage_1": 21.101888020833336,
+            "percentage_2": 78.89811197916666
+        },
+        {
+            "power": 18,
+            "normalized_n": 1.375,
+            "n": 360448,
+            "attractor_1": 84382,
+            "attractor_2": 276066,
+            "percentage_1": 23.41031161221591,
+            "percentage_2": 76.5896883877841
+        },
+        {
+            "power": 18,
+            "normalized_n": 1.4375,
+            "n": 376832,
+            "attractor_1": 92385,
+            "attractor_2": 284447,
+            "percentage_1": 24.51623004415761,
+            "percentage_2": 75.48376995584239
+        },
+        {
+            "power": 18,
+            "normalized_n": 1.5,
+            "n": 393216,
+            "attractor_1": 95616,
+            "attractor_2": 297600,
+            "percentage_1": 24.31640625,
+            "percentage_2": 75.68359375
+        },
+        {
+            "power": 18,
+            "normalized_n": 1.5625,
+            "n": 409600,
+            "attractor_1": 95760,
+            "attractor_2": 313840,
+            "percentage_1": 23.37890625,
+            "percentage_2": 76.62109375
+        },
+        {
+            "power": 18,
+            "normalized_n": 1.625,
+            "n": 425984,
+            "attractor_1": 96112,
+            "attractor_2": 329872,
+            "percentage_1": 22.562349759615387,
+            "percentage_2": 77.43765024038461
+        },
+        {
+            "power": 18,
+            "normalized_n": 1.6875,
+            "n": 442368,
+            "attractor_1": 96112,
+            "attractor_2": 346256,
+            "percentage_1": 21.726707175925927,
+            "percentage_2": 78.27329282407408
+        },
+        {
+            "power": 18,
+            "normalized_n": 1.75,
+            "n": 458752,
+            "attractor_1": 96112,
+            "attractor_2": 362640,
+            "percentage_1": 20.950753348214285,
+            "percentage_2": 79.04924665178571
+        },
+        {
+            "power": 18,
+            "normalized_n": 1.8125,
+            "n": 475136,
+            "attractor_1": 96112,
+            "attractor_2": 379024,
+            "percentage_1": 20.228313577586206,
+            "percentage_2": 79.7716864224138
+        },
+        {
+            "power": 18,
+            "normalized_n": 1.875,
+            "n": 491520,
+            "attractor_1": 96385,
+            "attractor_2": 395135,
+            "percentage_1": 19.609578450520836,
+            "percentage_2": 80.39042154947916
+        },
+        {
+            "power": 18,
+            "normalized_n": 1.9375,
+            "n": 507904,
+            "attractor_1": 96385,
+            "attractor_2": 411519,
+            "percentage_1": 18.977011403729836,
+            "percentage_2": 81.02298859627017
+        },
+        {
+            "power": 19,
+            "normalized_n": 1.0,
+            "n": 524288,
+            "attractor_1": 97471,
+            "attractor_2": 426817,
+            "percentage_1": 18.59111785888672,
+            "percentage_2": 81.40888214111328
+        },
+        {
+            "power": 19,
+            "normalized_n": 1.0625,
+            "n": 557056,
+            "attractor_1": 97471,
+            "attractor_2": 459585,
+            "percentage_1": 17.497522690716913,
+            "percentage_2": 82.50247730928308
+        },
+        {
+            "power": 19,
+            "normalized_n": 1.125,
+            "n": 589824,
+            "attractor_1": 99849,
+            "attractor_2": 489975,
+            "percentage_1": 16.928609212239586,
+            "percentage_2": 83.07139078776041
+        },
+        {
+            "power": 19,
+            "normalized_n": 1.1875,
+            "n": 622592,
+            "attractor_1": 106242,
+            "attractor_2": 516350,
+            "percentage_1": 17.06446597450658,
+            "percentage_2": 82.93553402549342
+        },
+        {
+            "power": 19,
+            "normalized_n": 1.25,
+            "n": 655360,
+            "attractor_1": 117526,
+            "attractor_2": 537834,
+            "percentage_1": 17.93304443359375,
+            "percentage_2": 82.06695556640625
+        },
+        {
+            "power": 19,
+            "normalized_n": 1.3125,
+            "n": 688128,
+            "attractor_1": 145247,
+            "attractor_2": 542881,
+            "percentage_1": 21.107555571056547,
+            "percentage_2": 78.89244442894345
+        },
+        {
+            "power": 19,
+            "normalized_n": 1.375,
+            "n": 720896,
+            "attractor_1": 168816,
+            "attractor_2": 552080,
+            "percentage_1": 23.417524857954543,
+            "percentage_2": 76.58247514204545
+        },
+        {
+            "power": 19,
+            "normalized_n": 1.4375,
+            "n": 753664,
+            "attractor_1": 184886,
+            "attractor_2": 568778,
+            "percentage_1": 24.53162151834239,
+            "percentage_2": 75.46837848165761
+        },
+        {
+            "power": 19,
+            "normalized_n": 1.5,
+            "n": 786432,
+            "attractor_1": 191348,
+            "attractor_2": 595084,
+            "percentage_1": 24.331156412760414,
+            "percentage_2": 75.66884358723959
+        },
+        {
+            "power": 19,
+            "normalized_n": 1.5625,
+            "n": 819200,
+            "attractor_1": 191604,
+            "attractor_2": 627596,
+            "percentage_1": 23.38916015625,
+            "percentage_2": 76.61083984375
+        },
+        {
+            "power": 19,
+            "normalized_n": 1.625,
+            "n": 851968,
+            "attractor_1": 192309,
+            "attractor_2": 659659,
+            "percentage_1": 22.57232666015625,
+            "percentage_2": 77.42767333984375
+        },
+        {
+            "power": 19,
+            "normalized_n": 1.6875,
+            "n": 884736,
+            "attractor_1": 192309,
+            "attractor_2": 692427,
+            "percentage_1": 21.736314561631946,
+            "percentage_2": 78.26368543836806
+        },
+        {
+            "power": 19,
+            "normalized_n": 1.75,
+            "n": 917504,
+            "attractor_1": 192309,
+            "attractor_2": 725195,
+            "percentage_1": 20.960017613002233,
+            "percentage_2": 79.03998238699776
+        },
+        {
+            "power": 19,
+            "normalized_n": 1.8125,
+            "n": 950272,
+            "attractor_1": 192309,
+            "attractor_2": 757963,
+            "percentage_1": 20.23725838496767,
+            "percentage_2": 79.76274161503233
+        },
+        {
+            "power": 19,
+            "normalized_n": 1.875,
+            "n": 983040,
+            "attractor_1": 192877,
+            "attractor_2": 790163,
+            "percentage_1": 19.620463053385418,
+            "percentage_2": 80.37953694661458
+        },
+        {
+            "power": 19,
+            "normalized_n": 1.9375,
+            "n": 1015808,
+            "attractor_1": 192877,
+            "attractor_2": 822931,
+            "percentage_1": 18.987544890372984,
+            "percentage_2": 81.01245510962701
+        },
+        {
+            "power": 20,
+            "normalized_n": 1.0,
+            "n": 1048576,
+            "attractor_1": 195021,
+            "attractor_2": 853555,
+            "percentage_1": 18.598651885986328,
+            "percentage_2": 81.40134811401367
+        },
+        {
+            "power": 20,
+            "normalized_n": 1.0625,
+            "n": 1114112,
+            "attractor_1": 195021,
+            "attractor_2": 919091,
+            "percentage_1": 17.504613539751837,
+            "percentage_2": 82.49538646024817
+        },
+        {
+            "power": 20,
+            "normalized_n": 1.125,
+            "n": 1179648,
+            "attractor_1": 199699,
+            "attractor_2": 979949,
+            "percentage_1": 16.92869398328993,
+            "percentage_2": 83.07130601671007
+        },
+        {
+            "power": 20,
+            "normalized_n": 1.1875,
+            "n": 1245184,
+            "attractor_1": 212488,
+            "attractor_2": 1032696,
+            "percentage_1": 17.064787212171055,
+            "percentage_2": 82.93521278782895
+        },
+        {
+            "power": 20,
+            "normalized_n": 1.25,
+            "n": 1310720,
+            "attractor_1": 235024,
+            "attractor_2": 1075696,
+            "percentage_1": 17.930908203125,
+            "percentage_2": 82.069091796875
+        },
+        {
+            "power": 20,
+            "normalized_n": 1.3125,
+            "n": 1376256,
+            "attractor_1": 290611,
+            "attractor_2": 1085645,
+            "percentage_1": 21.11605689639137,
+            "percentage_2": 78.88394310360863
+        },
+        {
+            "power": 20,
+            "normalized_n": 1.375,
+            "n": 1441792,
+            "attractor_1": 337784,
+            "attractor_2": 1104008,
+            "percentage_1": 23.42806729403409,
+            "percentage_2": 76.5719327059659
+        },
+        {
+            "power": 20,
+            "normalized_n": 1.4375,
+            "n": 1507328,
+            "attractor_1": 369996,
+            "attractor_2": 1137332,
+            "percentage_1": 24.546482252038043,
+            "percentage_2": 75.45351774796195
+        },
+        {
+            "power": 20,
+            "normalized_n": 1.5,
+            "n": 1572864,
+            "attractor_1": 382988,
+            "attractor_2": 1189876,
+            "percentage_1": 24.34972127278646,
+            "percentage_2": 75.65027872721353
+        },
+        {
+            "power": 20,
+            "normalized_n": 1.5625,
+            "n": 1638400,
+            "attractor_1": 383484,
+            "attractor_2": 1254916,
+            "percentage_1": 23.406005859375,
+            "percentage_2": 76.593994140625
+        },
+        {
+            "power": 20,
+            "normalized_n": 1.625,
+            "n": 1703936,
+            "attractor_1": 384843,
+            "attractor_2": 1319093,
+            "percentage_1": 22.585531381460335,
+            "percentage_2": 77.41446861853967
+        },
+        {
+            "power": 20,
+            "normalized_n": 1.6875,
+            "n": 1769472,
+            "attractor_1": 384843,
+            "attractor_2": 1384629,
+            "percentage_1": 21.74903021918403,
+            "percentage_2": 78.25096978081596
+        },
+        {
+            "power": 20,
+            "normalized_n": 1.75,
+            "n": 1835008,
+            "attractor_1": 384843,
+            "attractor_2": 1450165,
+            "percentage_1": 20.972279139927455,
+            "percentage_2": 79.02772086007255
+        },
+        {
+            "power": 20,
+            "normalized_n": 1.8125,
+            "n": 1900544,
+            "attractor_1": 384843,
+            "attractor_2": 1515701,
+            "percentage_1": 20.24909710061961,
+            "percentage_2": 79.75090289938038
+        },
+        {
+            "power": 20,
+            "normalized_n": 1.875,
+            "n": 1966080,
+            "attractor_1": 385929,
+            "attractor_2": 1580151,
+            "percentage_1": 19.629364013671875,
+            "percentage_2": 80.37063598632812
+        },
+        {
+            "power": 20,
+            "normalized_n": 1.9375,
+            "n": 2031616,
+            "attractor_1": 385929,
+            "attractor_2": 1645687,
+            "percentage_1": 18.996158722908266,
+            "percentage_2": 81.00384127709174
+        },
+        {
+            "power": 21,
+            "normalized_n": 1.0,
+            "n": 2097152,
+            "attractor_1": 390280,
+            "attractor_2": 1706872,
+            "percentage_1": 18.610000610351562,
+            "percentage_2": 81.38999938964844
+        },
+        {
+            "power": 21,
+            "normalized_n": 1.0625,
+            "n": 2228224,
+            "attractor_1": 390280,
+            "attractor_2": 1837944,
+            "percentage_1": 17.515294692095587,
+            "percentage_2": 82.48470530790442
+        },
+        {
+            "power": 21,
+            "normalized_n": 1.125,
+            "n": 2359296,
+            "attractor_1": 399701,
+            "attractor_2": 1959595,
+            "percentage_1": 16.941536797417534,
+            "percentage_2": 83.05846320258247
+        },
+        {
+            "power": 21,
+            "normalized_n": 1.1875,
+            "n": 2490368,
+            "attractor_1": 425197,
+            "attractor_2": 2065171,
+            "percentage_1": 17.07366140265214,
+            "percentage_2": 82.92633859734786
+        },
+        {
+            "power": 21,
+            "normalized_n": 1.25,
+            "n": 2621440,
+            "attractor_1": 470088,
+            "attractor_2": 2151352,
+            "percentage_1": 17.93243408203125,
+            "percentage_2": 82.06756591796875
+        },
+        {
+            "power": 21,
+            "normalized_n": 1.3125,
+            "n": 2752512,
+            "attractor_1": 581369,
+            "attractor_2": 2171143,
+            "percentage_1": 21.121397472563245,
+            "percentage_2": 78.87860252743675
+        },
+        {
+            "power": 21,
+            "normalized_n": 1.375,
+            "n": 2883584,
+            "attractor_1": 675758,
+            "attractor_2": 2207826,
+            "percentage_1": 23.43465631658381,
+            "percentage_2": 76.5653436834162
+        },
+        {
+            "power": 21,
+            "normalized_n": 1.4375,
+            "n": 3014656,
+            "attractor_1": 740413,
+            "attractor_2": 2274243,
+            "percentage_1": 24.56044736115829,
+            "percentage_2": 75.43955263884172
+        },
+        {
+            "power": 21,
+            "normalized_n": 1.5,
+            "n": 3145728,
+            "attractor_1": 766270,
+            "attractor_2": 2379458,
+            "percentage_1": 24.359067281087242,
+            "percentage_2": 75.64093271891275
+        },
+        {
+            "power": 21,
+            "normalized_n": 1.5625,
+            "n": 3276800,
+            "attractor_1": 767231,
+            "attractor_2": 2509569,
+            "percentage_1": 23.414031982421875,
+            "percentage_2": 76.58596801757812
+        },
+        {
+            "power": 21,
+            "normalized_n": 1.625,
+            "n": 3407872,
+            "attractor_1": 769943,
+            "attractor_2": 2637929,
+            "percentage_1": 22.593072744516228,
+            "percentage_2": 77.40692725548377
+        },
+        {
+            "power": 21,
+            "normalized_n": 1.6875,
+            "n": 3538944,
+            "attractor_1": 769943,
+            "attractor_2": 2769001,
+            "percentage_1": 21.756292272497106,
+            "percentage_2": 78.2437077275029
+        },
+        {
+            "power": 21,
+            "normalized_n": 1.75,
+            "n": 3670016,
+            "attractor_1": 769943,
+            "attractor_2": 2900073,
+            "percentage_1": 20.97928183419364,
+            "percentage_2": 79.02071816580636
+        },
+        {
+            "power": 21,
+            "normalized_n": 1.8125,
+            "n": 3801088,
+            "attractor_1": 769943,
+            "attractor_2": 3031145,
+            "percentage_1": 20.25585832266972,
+            "percentage_2": 79.74414167733028
+        },
+        {
+            "power": 21,
+            "normalized_n": 1.875,
+            "n": 3932160,
+            "attractor_1": 772087,
+            "attractor_2": 3160073,
+            "percentage_1": 19.63518778483073,
+            "percentage_2": 80.36481221516927
+        },
+        {
+            "power": 21,
+            "normalized_n": 1.9375,
+            "n": 4063232,
+            "attractor_1": 772087,
+            "attractor_2": 3291145,
+            "percentage_1": 19.00179463048135,
+            "percentage_2": 80.99820536951864
+        },
+        {
+            "power": 22,
+            "normalized_n": 1.0,
+            "n": 4194304,
+            "attractor_1": 780649,
+            "attractor_2": 3413655,
+            "percentage_1": 18.612122535705566,
+            "percentage_2": 81.38787746429443
+        },
+        {
+            "power": 22,
+            "normalized_n": 1.0625,
+            "n": 4456448,
+            "attractor_1": 780649,
+            "attractor_2": 3675799,
+            "percentage_1": 17.51729179831112,
+            "percentage_2": 82.48270820168888
+        },
+        {
+            "power": 22,
+            "normalized_n": 1.125,
+            "n": 4718592,
+            "attractor_1": 799527,
+            "attractor_2": 3919065,
+            "percentage_1": 16.944185892740883,
+            "percentage_2": 83.05581410725912
+        },
+        {
+            "power": 22,
+            "normalized_n": 1.1875,
+            "n": 4980736,
+            "attractor_1": 850473,
+            "attractor_2": 4130263,
+            "percentage_1": 17.075247513620475,
+            "percentage_2": 82.92475248637953
+        },
+        {
+            "power": 22,
+            "normalized_n": 1.25,
+            "n": 5242880,
+            "attractor_1": 940525,
+            "attractor_2": 4302355,
+            "percentage_1": 17.939090728759766,
+            "percentage_2": 82.06090927124023
+        },
+        {
+            "power": 22,
+            "normalized_n": 1.3125,
+            "n": 5505024,
+            "attractor_1": 1163291,
+            "attractor_2": 4341733,
+            "percentage_1": 21.13144284202939,
+            "percentage_2": 78.86855715797061
+        },
+        {
+            "power": 22,
+            "normalized_n": 1.375,
+            "n": 5767168,
+            "attractor_1": 1351880,
+            "attractor_2": 4415288,
+            "percentage_1": 23.440967906605113,
+            "percentage_2": 76.55903209339489
+        },
+        {
+            "power": 22,
+            "normalized_n": 1.4375,
+            "n": 6029312,
+            "attractor_1": 1481118,
+            "attractor_2": 4548194,
+            "percentage_1": 24.5652903681216,
+            "percentage_2": 75.43470963187839
+        },
+        {
+            "power": 22,
+            "normalized_n": 1.5,
+            "n": 6291456,
+            "attractor_1": 1533074,
+            "attractor_2": 4758382,
+            "percentage_1": 24.367554982503258,
+            "percentage_2": 75.63244501749674
+        },
+        {
+            "power": 22,
+            "normalized_n": 1.5625,
+            "n": 6553600,
+            "attractor_1": 1534929,
+            "attractor_2": 5018671,
+            "percentage_1": 23.421157836914062,
+            "percentage_2": 76.57884216308594
+        },
+        {
+            "power": 22,
+            "normalized_n": 1.625,
+            "n": 6815744,
+            "attractor_1": 1540366,
+            "attractor_2": 5275378,
+            "percentage_1": 22.600115262545074,
+            "percentage_2": 77.39988473745493
+        },
+        {
+            "power": 22,
+            "normalized_n": 1.6875,
+            "n": 7077888,
+            "attractor_1": 1540366,
+            "attractor_2": 5537522,
+            "percentage_1": 21.763073956524885,
+            "percentage_2": 78.23692604347512
+        },
+        {
+            "power": 22,
+            "normalized_n": 1.75,
+            "n": 7340032,
+            "attractor_1": 1540366,
+            "attractor_2": 5799666,
+            "percentage_1": 20.985821315220424,
+            "percentage_2": 79.01417868477958
+        },
+        {
+            "power": 22,
+            "normalized_n": 1.8125,
+            "n": 7602176,
+            "attractor_1": 1540366,
+            "attractor_2": 6061810,
+            "percentage_1": 20.262172304350752,
+            "percentage_2": 79.73782769564924
+        },
+        {
+            "power": 22,
+            "normalized_n": 1.875,
+            "n": 7864320,
+            "attractor_1": 1544717,
+            "attractor_2": 6319603,
+            "percentage_1": 19.64209238688151,
+            "percentage_2": 80.35790761311848
+        },
+        {
+            "power": 22,
+            "normalized_n": 1.9375,
+            "n": 8126464,
+            "attractor_1": 1544717,
+            "attractor_2": 6581747,
+            "percentage_1": 19.00847650343372,
+            "percentage_2": 80.99152349656627
+        },
+        {
+            "power": 23,
+            "normalized_n": 1.0,
+            "n": 8388608,
+            "attractor_1": 1561734,
+            "attractor_2": 6826874,
+            "percentage_1": 18.61732006072998,
+            "percentage_2": 81.38267993927002
+        },
+        {
+            "power": 23,
+            "normalized_n": 1.0625,
+            "n": 8912896,
+            "attractor_1": 1561734,
+            "attractor_2": 7351162,
+            "percentage_1": 17.522183586569394,
+            "percentage_2": 82.4778164134306
+        },
+        {
+            "power": 23,
+            "normalized_n": 1.125,
+            "n": 9437184,
+            "attractor_1": 1599162,
+            "attractor_2": 7838022,
+            "percentage_1": 16.94533030192057,
+            "percentage_2": 83.05466969807944
+        },
+        {
+            "power": 23,
+            "normalized_n": 1.1875,
+            "n": 9961472,
+            "attractor_1": 1701130,
+            "attractor_2": 8260342,
+            "percentage_1": 17.0770946301912,
+            "percentage_2": 82.9229053698088
+        },
+        {
+            "power": 23,
+            "normalized_n": 1.25,
+            "n": 10485760,
+            "attractor_1": 1881112,
+            "attractor_2": 8604648,
+            "percentage_1": 17.939682006835938,
+            "percentage_2": 82.06031799316406
+        },
+        {
+            "power": 23,
+            "normalized_n": 1.3125,
+            "n": 11010048,
+            "attractor_1": 2326472,
+            "attractor_2": 8683576,
+            "percentage_1": 21.130443754650297,
+            "percentage_2": 78.8695562453497
+        },
+        {
+            "power": 23,
+            "normalized_n": 1.375,
+            "n": 11534336,
+            "attractor_1": 2703859,
+            "attractor_2": 8830477,
+            "percentage_1": 23.44182621348988,
+            "percentage_2": 76.55817378651012
+        },
+        {
+            "power": 23,
+            "normalized_n": 1.4375,
+            "n": 12058624,
+            "attractor_1": 2962875,
+            "attractor_2": 9095749,
+            "percentage_1": 24.570589480192766,
+            "percentage_2": 75.42941051980723
+        },
+        {
+            "power": 23,
+            "normalized_n": 1.5,
+            "n": 12582912,
+            "attractor_1": 3066611,
+            "attractor_2": 9516301,
+            "percentage_1": 24.371234575907387,
+            "percentage_2": 75.62876542409262
+        },
+        {
+            "power": 23,
+            "normalized_n": 1.5625,
+            "n": 13107200,
+            "attractor_1": 3070284,
+            "attractor_2": 10036916,
+            "percentage_1": 23.424407958984375,
+            "percentage_2": 76.57559204101562
+        },
+        {
+            "power": 23,
+            "normalized_n": 1.625,
+            "n": 13631488,
+            "attractor_1": 3080990,
+            "attractor_2": 10550498,
+            "percentage_1": 22.602007939265327,
+            "percentage_2": 77.39799206073468
+        },
+        {
+            "power": 23,
+            "normalized_n": 1.6875,
+            "n": 14155776,
+            "attractor_1": 3080990,
+            "attractor_2": 11074786,
+            "percentage_1": 21.76489653410735,
+            "percentage_2": 78.23510346589265
+        },
+        {
+            "power": 23,
+            "normalized_n": 1.75,
+            "n": 14680064,
+            "attractor_1": 3080990,
+            "attractor_2": 11599074,
+            "percentage_1": 20.987578800746373,
+            "percentage_2": 79.01242119925362
+        },
+        {
+            "power": 23,
+            "normalized_n": 1.8125,
+            "n": 15204352,
+            "attractor_1": 3080990,
+            "attractor_2": 12123362,
+            "percentage_1": 20.263869186927533,
+            "percentage_2": 79.73613081307246
+        },
+        {
+            "power": 23,
+            "normalized_n": 1.875,
+            "n": 15728640,
+            "attractor_1": 3089552,
+            "attractor_2": 12639088,
+            "percentage_1": 19.642842610677082,
+            "percentage_2": 80.35715738932292
+        },
+        {
+            "power": 23,
+            "normalized_n": 1.9375,
+            "n": 16252928,
+            "attractor_1": 3089552,
+            "attractor_2": 13163376,
+            "percentage_1": 19.009202526461692,
+            "percentage_2": 80.99079747353831
+        },
+        {
+            "power": 24,
+            "normalized_n": 1.0,
+            "n": 16777216,
+            "attractor_1": 3123564,
+            "attractor_2": 13653652,
+            "percentage_1": 18.617892265319824,
+            "percentage_2": 81.38210773468018
+        }
+    ],
+    "elapsed_seconds": 38.343809520010836,
+    "cycles": [
+        {
+            "cycle": [
+                1,
+                2
+            ],
+            "count": 3123564,
+            "percentage": 18.617892265319824
+        },
+        {
+            "cycle": [
+                5,
+                7,
+                10
+            ],
+            "count": 13653652,
+            "percentage": 81.38210773468018
+        }
+    ]
+}

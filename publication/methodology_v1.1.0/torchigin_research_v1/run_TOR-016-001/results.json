@@ -1,0 +1,1097 @@
+{
+  "run_id": "TOR-016-001",
+  "ranking": [
+    {
+      "id": "T16-R01-H1",
+      "rank": "magnitude",
+      "horizon": 1,
+      "trials": 4093,
+      "cycle_reached": 15,
+      "descent": 2032,
+      "failures": 2046,
+      "first_failure": {
+        "n": 9,
+        "trajectory": [
+          9,
+          11
+        ],
+        "initial_rank": 9,
+        "final_rank": 11
+      }
+    },
+    {
+      "id": "T16-R01-H2",
+      "rank": "magnitude",
+      "horizon": 2,
+      "trials": 4093,
+      "cycle_reached": 51,
+      "descent": 3041,
+      "failures": 1001,
+      "first_failure": {
+        "n": 23,
+        "trajectory": [
+          23,
+          27,
+          31
+        ],
+        "initial_rank": 23,
+        "final_rank": 31
+      }
+    },
+    {
+      "id": "T16-R01-H4",
+      "rank": "magnitude",
+      "horizon": 4,
+      "trials": 4093,
+      "cycle_reached": 189,
+      "descent": 3631,
+      "failures": 273,
+      "first_failure": {
+        "n": 231,
+        "trajectory": [
+          231,
+          237,
+          243,
+          249,
+          255
+        ],
+        "initial_rank": 231,
+        "final_rank": 255
+      }
+    },
+    {
+      "id": "T16-R01-H8",
+      "rank": "magnitude",
+      "horizon": 8,
+      "trials": 4093,
+      "cycle_reached": 1131,
+      "descent": 2917,
+      "failures": 45,
+      "first_failure": {
+        "n": 423,
+        "trajectory": [
+          423,
+          429,
+          435,
+          441,
+          447,
+          455,
+          461,
+          467,
+          473
+        ],
+        "initial_rank": 423,
+        "final_rank": 473
+      }
+    },
+    {
+      "id": "T16-R02-H1",
+      "rank": "bit_length",
+      "horizon": 1,
+      "trials": 4093,
+      "cycle_reached": 15,
+      "descent": 2024,
+      "failures": 2054,
+      "first_failure": {
+        "n": 9,
+        "trajectory": [
+          9,
+          11
+        ],
+        "initial_rank": 4,
+        "final_rank": 4
+      }
+    },
+    {
+      "id": "T16-R02-H2",
+      "rank": "bit_length",
+      "horizon": 2,
+      "trials": 4093,
+      "cycle_reached": 51,
+      "descent": 3017,
+      "failures": 1025,
+      "first_failure": {
+        "n": 15,
+        "trajectory": [
+          15,
+          19,
+          11
+        ],
+        "initial_rank": 4,
+        "final_rank": 4
+      }
+    },
+    {
+      "id": "T16-R02-H4",
+      "rank": "bit_length",
+      "horizon": 4,
+      "trials": 4093,
+      "cycle_reached": 189,
+      "descent": 3617,
+      "failures": 287,
+      "first_failure": {
+        "n": 53,
+        "trajectory": [
+          53,
+          57,
+          61,
+          33,
+          35
+        ],
+        "initial_rank": 6,
+        "final_rank": 6
+      }
+    },
+    {
+      "id": "T16-R02-H8",
+      "rank": "bit_length",
+      "horizon": 8,
+      "trials": 4093,
+      "cycle_reached": 1131,
+      "descent": 2916,
+      "failures": 46,
+      "first_failure": {
+        "n": 423,
+        "trajectory": [
+          423,
+          429,
+          435,
+          441,
+          447,
+          455,
+          461,
+          467,
+          473
+        ],
+        "initial_rank": 9,
+        "final_rank": 9
+      }
+    },
+    {
+      "id": "T16-R03-H1",
+      "rank": "popcount",
+      "horizon": 1,
+      "trials": 4093,
+      "cycle_reached": 15,
+      "descent": 1701,
+      "failures": 2377,
+      "first_failure": {
+        "n": 9,
+        "trajectory": [
+          9,
+          11
+        ],
+        "initial_rank": 2,
+        "final_rank": 3
+      }
+    },
+    {
+      "id": "T16-R03-H2",
+      "rank": "popcount",
+      "horizon": 2,
+      "trials": 4093,
+      "cycle_reached": 51,
+      "descent": 2108,
+      "failures": 1934,
+      "first_failure": {
+        "n": 17,
+        "trajectory": [
+          17,
+          19,
+          11
+        ],
+        "initial_rank": 2,
+        "final_rank": 3
+      }
+    },
+    {
+      "id": "T16-R03-H4",
+      "rank": "popcount",
+      "horizon": 4,
+      "trials": 4093,
+      "cycle_reached": 189,
+      "descent": 2637,
+      "failures": 1267,
+      "first_failure": {
+        "n": 65,
+        "trajectory": [
+          65,
+          67,
+          35,
+          19,
+          11
+        ],
+        "initial_rank": 2,
+        "final_rank": 3
+      }
+    },
+    {
+      "id": "T16-R03-H8",
+      "rank": "popcount",
+      "horizon": 8,
+      "trials": 4093,
+      "cycle_reached": 1131,
+      "descent": 2540,
+      "failures": 422,
+      "first_failure": {
+        "n": 389,
+        "trajectory": [
+          389,
+          393,
+          397,
+          201,
+          205,
+          105,
+          109,
+          57,
+          61
+        ],
+        "initial_rank": 4,
+        "final_rank": 5
+      }
+    },
+    {
+      "id": "T16-R04-H1",
+      "rank": "run_count",
+      "horizon": 1,
+      "trials": 4093,
+      "cycle_reached": 15,
+      "descent": 1589,
+      "failures": 2489,
+      "first_failure": {
+        "n": 9,
+        "trajectory": [
+          9,
+          11
+        ],
+        "initial_rank": 3,
+        "final_rank": 3
+      }
+    },
+    {
+      "id": "T16-R04-H2",
+      "rank": "run_count",
+      "horizon": 2,
+      "trials": 4093,
+      "cycle_reached": 51,
+      "descent": 1979,
+      "failures": 2063,
+      "first_failure": {
+        "n": 15,
+        "trajectory": [
+          15,
+          19,
+          11
+        ],
+        "initial_rank": 1,
+        "final_rank": 3
+      }
+    },
+    {
+      "id": "T16-R04-H4",
+      "rank": "run_count",
+      "horizon": 4,
+      "trials": 4093,
+      "cycle_reached": 189,
+      "descent": 2491,
+      "failures": 1413,
+      "first_failure": {
+        "n": 23,
+        "trajectory": [
+          23,
+          27,
+          31,
+          9,
+          11
+        ],
+        "initial_rank": 3,
+        "final_rank": 3
+      }
+    },
+    {
+      "id": "T16-R04-H8",
+      "rank": "run_count",
+      "horizon": 8,
+      "trials": 4093,
+      "cycle_reached": 1131,
+      "descent": 2459,
+      "failures": 503,
+      "first_failure": {
+        "n": 95,
+        "trajectory": [
+          95,
+          101,
+          105,
+          109,
+          57,
+          61,
+          33,
+          35,
+          19
+        ],
+        "initial_rank": 3,
+        "final_rank": 3
+      }
+    },
+    {
+      "id": "T16-R05-H1",
+      "rank": "length_weight",
+      "horizon": 1,
+      "trials": 4093,
+      "cycle_reached": 15,
+      "descent": 2611,
+      "failures": 1467,
+      "first_failure": {
+        "n": 9,
+        "trajectory": [
+          9,
+          11
+        ],
+        "initial_rank": [
+          4,
+          2
+        ],
+        "final_rank": [
+          4,
+          3
+        ]
+      }
+    },
+    {
+      "id": "T16-R05-H2",
+      "rank": "length_weight",
+      "horizon": 2,
+      "trials": 4093,
+      "cycle_reached": 51,
+      "descent": 3263,
+      "failures": 779,
+      "first_failure": {
+        "n": 23,
+        "trajectory": [
+          23,
+          27,
+          31
+        ],
+        "initial_rank": [
+          5,
+          4
+        ],
+        "final_rank": [
+          5,
+          5
+        ]
+      }
+    },
+    {
+      "id": "T16-R05-H4",
+      "rank": "length_weight",
+      "horizon": 4,
+      "trials": 4093,
+      "cycle_reached": 189,
+      "descent": 3669,
+      "failures": 235,
+      "first_failure": {
+        "n": 231,
+        "trajectory": [
+          231,
+          237,
+          243,
+          249,
+          255
+        ],
+        "initial_rank": [
+          8,
+          6
+        ],
+        "final_rank": [
+          8,
+          8
+        ]
+      }
+    },
+    {
+      "id": "T16-R05-H8",
+      "rank": "length_weight",
+      "horizon": 8,
+      "trials": 4093,
+      "cycle_reached": 1131,
+      "descent": 2916,
+      "failures": 46,
+      "first_failure": {
+        "n": 423,
+        "trajectory": [
+          423,
+          429,
+          435,
+          441,
+          447,
+          455,
+          461,
+          467,
+          473
+        ],
+        "initial_rank": [
+          9,
+          6
+        ],
+        "final_rank": [
+          9,
+          6
+        ]
+      }
+    },
+    {
+      "id": "T16-R06-H1",
+      "rank": "weight_length",
+      "horizon": 1,
+      "trials": 4093,
+      "cycle_reached": 15,
+      "descent": 2373,
+      "failures": 1705,
+      "first_failure": {
+        "n": 9,
+        "trajectory": [
+          9,
+          11
+        ],
+        "initial_rank": [
+          2,
+          4
+        ],
+        "final_rank": [
+          3,
+          4
+        ]
+      }
+    },
+    {
+      "id": "T16-R06-H2",
+      "rank": "weight_length",
+      "horizon": 2,
+      "trials": 4093,
+      "cycle_reached": 51,
+      "descent": 2941,
+      "failures": 1101,
+      "first_failure": {
+        "n": 17,
+        "trajectory": [
+          17,
+          19,
+          11
+        ],
+        "initial_rank": [
+          2,
+          5
+        ],
+        "final_rank": [
+          3,
+          4
+        ]
+      }
+    },
+    {
+      "id": "T16-R06-H4",
+      "rank": "weight_length",
+      "horizon": 4,
+      "trials": 4093,
+      "cycle_reached": 189,
+      "descent": 3170,
+      "failures": 734,
+      "first_failure": {
+        "n": 65,
+        "trajectory": [
+          65,
+          67,
+          35,
+          19,
+          11
+        ],
+        "initial_rank": [
+          2,
+          7
+        ],
+        "final_rank": [
+          3,
+          4
+        ]
+      }
+    },
+    {
+      "id": "T16-R06-H8",
+      "rank": "weight_length",
+      "horizon": 8,
+      "trials": 4093,
+      "cycle_reached": 1131,
+      "descent": 2747,
+      "failures": 215,
+      "first_failure": {
+        "n": 389,
+        "trajectory": [
+          389,
+          393,
+          397,
+          201,
+          205,
+          105,
+          109,
+          57,
+          61
+        ],
+        "initial_rank": [
+          4,
+          9
+        ],
+        "final_rank": [
+          5,
+          6
+        ]
+      }
+    },
+    {
+      "id": "T16-R07-H1",
+      "rank": "runs_length",
+      "horizon": 1,
+      "trials": 4093,
+      "cycle_reached": 15,
+      "descent": 2414,
+      "failures": 1664,
+      "first_failure": {
+        "n": 9,
+        "trajectory": [
+          9,
+          11
+        ],
+        "initial_rank": [
+          3,
+          4
+        ],
+        "final_rank": [
+          3,
+          4
+        ]
+      }
+    },
+    {
+      "id": "T16-R07-H2",
+      "rank": "runs_length",
+      "horizon": 2,
+      "trials": 4093,
+      "cycle_reached": 51,
+      "descent": 3091,
+      "failures": 951,
+      "first_failure": {
+        "n": 15,
+        "trajectory": [
+          15,
+          19,
+          11
+        ],
+        "initial_rank": [
+          1,
+          4
+        ],
+        "final_rank": [
+          3,
+          4
+        ]
+      }
+    },
+    {
+      "id": "T16-R07-H4",
+      "rank": "runs_length",
+      "horizon": 4,
+      "trials": 4093,
+      "cycle_reached": 189,
+      "descent": 3522,
+      "failures": 382,
+      "first_failure": {
+        "n": 127,
+        "trajectory": [
+          127,
+          67,
+          35,
+          19,
+          11
+        ],
+        "initial_rank": [
+          1,
+          7
+        ],
+        "final_rank": [
+          3,
+          4
+        ]
+      }
+    },
+    {
+      "id": "T16-R07-H8",
+      "rank": "runs_length",
+      "horizon": 8,
+      "trials": 4093,
+      "cycle_reached": 1131,
+      "descent": 2887,
+      "failures": 75,
+      "first_failure": {
+        "n": 231,
+        "trajectory": [
+          231,
+          237,
+          243,
+          249,
+          255,
+          263,
+          267,
+          271,
+          69
+        ],
+        "initial_rank": [
+          3,
+          8
+        ],
+        "final_rank": [
+          5,
+          7
+        ]
+      }
+    },
+    {
+      "id": "T16-R08-H1",
+      "rank": "residue_magnitude",
+      "horizon": 1,
+      "trials": 4093,
+      "cycle_reached": 15,
+      "descent": 2019,
+      "failures": 2059,
+      "first_failure": {
+        "n": 9,
+        "trajectory": [
+          9,
+          11
+        ],
+        "initial_rank": [
+          1,
+          9
+        ],
+        "final_rank": [
+          3,
+          11
+        ]
+      }
+    },
+    {
+      "id": "T16-R08-H2",
+      "rank": "residue_magnitude",
+      "horizon": 2,
+      "trials": 4093,
+      "cycle_reached": 51,
+      "descent": 2435,
+      "failures": 1607,
+      "first_failure": {
+        "n": 17,
+        "trajectory": [
+          17,
+          19,
+          11
+        ],
+        "initial_rank": [
+          1,
+          17
+        ],
+        "final_rank": [
+          3,
+          11
+        ]
+      }
+    },
+    {
+      "id": "T16-R08-H4",
+      "rank": "residue_magnitude",
+      "horizon": 4,
+      "trials": 4093,
+      "cycle_reached": 189,
+      "descent": 2273,
+      "failures": 1631,
+      "first_failure": {
+        "n": 57,
+        "trajectory": [
+          57,
+          61,
+          33,
+          35,
+          19
+        ],
+        "initial_rank": [
+          1,
+          57
+        ],
+        "final_rank": [
+          3,
+          19
+        ]
+      }
+    },
+    {
+      "id": "T16-R08-H8",
+      "rank": "residue_magnitude",
+      "horizon": 8,
+      "trials": 4093,
+      "cycle_reached": 1131,
+      "descent": 1983,
+      "failures": 979,
+      "first_failure": {
+        "n": 185,
+        "trajectory": [
+          185,
+          95,
+          101,
+          105,
+          109,
+          57,
+          61,
+          33,
+          35
+        ],
+        "initial_rank": [
+          1,
+          185
+        ],
+        "final_rank": [
+          3,
+          35
+        ]
+      }
+    },
+    {
+      "id": "T16-R09-H1",
+      "rank": "valuation_magnitude",
+      "horizon": 1,
+      "trials": 4093,
+      "cycle_reached": 15,
+      "descent": 1748,
+      "failures": 2330,
+      "first_failure": {
+        "n": 9,
+        "trajectory": [
+          9,
+          11
+        ],
+        "initial_rank": [
+          0,
+          9
+        ],
+        "final_rank": [
+          1,
+          11
+        ]
+      }
+    },
+    {
+      "id": "T16-R09-H2",
+      "rank": "valuation_magnitude",
+      "horizon": 2,
+      "trials": 4093,
+      "cycle_reached": 51,
+      "descent": 2310,
+      "failures": 1732,
+      "first_failure": {
+        "n": 15,
+        "trajectory": [
+          15,
+          19,
+          11
+        ],
+        "initial_rank": [
+          0,
+          15
+        ],
+        "final_rank": [
+          1,
+          11
+        ]
+      }
+    },
+    {
+      "id": "T16-R09-H4",
+      "rank": "valuation_magnitude",
+      "horizon": 4,
+      "trials": 4093,
+      "cycle_reached": 189,
+      "descent": 2399,
+      "failures": 1505,
+      "first_failure": {
+        "n": 23,
+        "trajectory": [
+          23,
+          27,
+          31,
+          9,
+          11
+        ],
+        "initial_rank": [
+          0,
+          23
+        ],
+        "final_rank": [
+          1,
+          11
+        ]
+      }
+    },
+    {
+      "id": "T16-R09-H8",
+      "rank": "valuation_magnitude",
+      "horizon": 8,
+      "trials": 4093,
+      "cycle_reached": 1131,
+      "descent": 1678,
+      "failures": 1284,
+      "first_failure": {
+        "n": 95,
+        "trajectory": [
+          95,
+          101,
+          105,
+          109,
+          57,
+          61,
+          33,
+          35,
+          19
+        ],
+        "initial_rank": [
+          0,
+          95
+        ],
+        "final_rank": [
+          1,
+          19
+        ]
+      }
+    }
+  ],
+  "identity_T16_I02": {
+    "tested": 4096,
+    "violations": []
+  },
+  "family_T16_I03": [
+    {
+      "k": 3,
+      "n": 9,
+      "U": 11,
+      "U2": 7,
+      "matches_formula": true
+    },
+    {
+      "k": 4,
+      "n": 17,
+      "U": 19,
+      "U2": 11,
+      "matches_formula": true
+    },
+    {
+      "k": 5,
+      "n": 33,
+      "U": 35,
+      "U2": 19,
+      "matches_formula": true
+    },
+    {
+      "k": 6,
+      "n": 65,
+      "U": 67,
+      "U2": 35,
+      "matches_formula": true
+    },
+    {
+      "k": 7,
+      "n": 129,
+      "U": 131,
+      "U2": 67,
+      "matches_formula": true
+    },
+    {
+      "k": 8,
+      "n": 257,
+      "U": 259,
+      "U2": 131,
+      "matches_formula": true
+    },
+    {
+      "k": 9,
+      "n": 513,
+      "U": 515,
+      "U2": 259,
+      "matches_formula": true
+    },
+    {
+      "k": 10,
+      "n": 1025,
+      "U": 1027,
+      "U2": 515,
+      "matches_formula": true
+    },
+    {
+      "k": 11,
+      "n": 2049,
+      "U": 2051,
+      "U2": 1027,
+      "matches_formula": true
+    },
+    {
+      "k": 12,
+      "n": 4097,
+      "U": 4099,
+      "U2": 2051,
+      "matches_formula": true
+    },
+    {
+      "k": 13,
+      "n": 8193,
+      "U": 8195,
+      "U2": 4099,
+      "matches_formula": true
+    },
+    {
+      "k": 14,
+      "n": 16385,
+      "U": 16387,
+      "U2": 8195,
+      "matches_formula": true
+    },
+    {
+      "k": 15,
+      "n": 32769,
+      "U": 32771,
+      "U2": 16387,
+      "matches_formula": true
+    },
+    {
+      "k": 16,
+      "n": 65537,
+      "U": 65539,
+      "U2": 32771,
+      "matches_formula": true
+    },
+    {
+      "k": 17,
+      "n": 131073,
+      "U": 131075,
+      "U2": 65539,
+      "matches_formula": true
+    },
+    {
+      "k": 18,
+      "n": 262145,
+      "U": 262147,
+      "U2": 131075,
+      "matches_formula": true
+    },
+    {
+      "k": 19,
+      "n": 524289,
+      "U": 524291,
+      "U2": 262147,
+      "matches_formula": true
+    },
+    {
+      "k": 20,
+      "n": 1048577,
+      "U": 1048579,
+      "U2": 524291,
+      "matches_formula": true
+    },
+    {
+      "k": 21,
+      "n": 2097153,
+      "U": 2097155,
+      "U2": 1048579,
+      "matches_formula": true
+    },
+    {
+      "k": 22,
+      "n": 4194305,
+      "U": 4194307,
+      "U2": 2097155,
+      "matches_formula": true
+    },
+    {
+      "k": 23,
+      "n": 8388609,
+      "U": 8388611,
+      "U2": 4194307,
+      "matches_formula": true
+    },
+    {
+      "k": 24,
+      "n": 16777217,
+      "U": 16777219,
+      "U2": 8388611,
+      "matches_formula": true
+    }
+  ],
+  "boundary_tested": 4095,
+  "boundary_T16_I04": [
+    {
+      "m": 4,
+      "r": 9,
+      "left": 1657,
+      "right": 1881,
+      "T_left": 1664,
+      "T_right": 1888,
+      "U_left": 13,
+      "U_right": 59,
+      "U2_left": 1,
+      "U2_right": 1,
+      "identity_holds": true
+    },
+    {
+      "m": 5,
+      "r": 23,
+      "left": 3319,
+      "right": 3767,
+      "T_left": 3328,
+      "T_right": 3776,
+      "U_left": 13,
+      "U_right": 59,
+      "U2_left": 1,
+      "U2_right": 1,
+      "identity_holds": true
+    },
+    {
+      "m": 8,
+      "r": 245,
+      "left": 26613,
+      "right": 30197,
+      "T_left": 26624,
+      "T_right": 30208,
+      "U_left": 13,
+      "U_right": 59,
+      "U2_left": 1,
+      "U2_right": 1,
+      "identity_holds": true
+    },
+    {
+      "m": 10,
+      "r": 1011,
+      "left": 106483,
+      "right": 120819,
+      "T_left": 106496,
+      "T_right": 120832,
+      "U_left": 13,
+      "U_right": 59,
+      "U2_left": 1,
+      "U2_right": 1,
+      "identity_holds": true
+    }
+  ],
+  "counts": {
+    "rank_evaluations": 269748,
+    "U_calls": 30834,
+    "induced_T_transitions": 58760,
+    "direct_T_transitions": 8
+  },
+  "worker_seconds": 0.875,
+  "python": "3.11.3 (tags/v3.11.3:f3909b8, Apr  4 2023, 23:49:59) [MSC v.1934 64 bit (AMD64)]",
+  "platform": "Windows-10-10.0.19045-SP0",
+  "formal_status": "not machine checked"
+}

@@ -1,0 +1,2090 @@
+{
+  "status": "pass",
+  "verified_discovery_and_counterexample_predicate_object_evaluations": 33872,
+  "verification_replay_transformation_applications": 39720,
+  "independent_final_predicate_object_evaluations": 592,
+  "independent_final_transformation_applications": 960,
+  "wall_ns": 90659000,
+  "cpu_ns": 93750000,
+  "results": [
+    {
+      "task": "D01",
+      "strategy": "original",
+      "seed": 1901,
+      "accepted": null,
+      "final_errors": null,
+      "counterexamples": []
+    },
+    {
+      "task": "D01",
+      "strategy": "bfs",
+      "seed": 1901,
+      "accepted": {
+        "path": [
+          "TR017-06"
+        ],
+        "node": "REP-005",
+        "predicate": "=1",
+        "visit": 6,
+        "work_units": 1
+      },
+      "final_errors": 0,
+      "counterexamples": []
+    },
+    {
+      "task": "D01",
+      "strategy": "random",
+      "seed": 1901,
+      "accepted": null,
+      "final_errors": null,
+      "counterexamples": []
+    },
+    {
+      "task": "D01",
+      "strategy": "random",
+      "seed": 1902,
+      "accepted": {
+        "path": [
+          "TR017-06"
+        ],
+        "node": "REP-005",
+        "predicate": "=1",
+        "visit": 8,
+        "work_units": 1
+      },
+      "final_errors": 0,
+      "counterexamples": []
+    },
+    {
+      "task": "D01",
+      "strategy": "random",
+      "seed": 1903,
+      "accepted": null,
+      "final_errors": null,
+      "counterexamples": []
+    },
+    {
+      "task": "D01",
+      "strategy": "random",
+      "seed": 1904,
+      "accepted": {
+        "path": [
+          "TR017-06"
+        ],
+        "node": "REP-005",
+        "predicate": "=1",
+        "visit": 3,
+        "work_units": 1
+      },
+      "final_errors": 0,
+      "counterexamples": []
+    },
+    {
+      "task": "D01",
+      "strategy": "random",
+      "seed": 1905,
+      "accepted": null,
+      "final_errors": null,
+      "counterexamples": []
+    },
+    {
+      "task": "D01",
+      "strategy": "random",
+      "seed": 1906,
+      "accepted": {
+        "path": [
+          "TR017-06"
+        ],
+        "node": "REP-005",
+        "predicate": "=1",
+        "visit": 11,
+        "work_units": 1
+      },
+      "final_errors": 0,
+      "counterexamples": []
+    },
+    {
+      "task": "D01",
+      "strategy": "random",
+      "seed": 1907,
+      "accepted": null,
+      "final_errors": null,
+      "counterexamples": []
+    },
+    {
+      "task": "D01",
+      "strategy": "random",
+      "seed": 1908,
+      "accepted": null,
+      "final_errors": null,
+      "counterexamples": []
+    },
+    {
+      "task": "D01",
+      "strategy": "random",
+      "seed": 1909,
+      "accepted": {
+        "path": [
+          "TR017-06"
+        ],
+        "node": "REP-005",
+        "predicate": "=1",
+        "visit": 2,
+        "work_units": 1
+      },
+      "final_errors": 0,
+      "counterexamples": []
+    },
+    {
+      "task": "D01",
+      "strategy": "random",
+      "seed": 1910,
+      "accepted": null,
+      "final_errors": null,
+      "counterexamples": []
+    },
+    {
+      "task": "D01",
+      "strategy": "beam",
+      "seed": 1901,
+      "accepted": null,
+      "final_errors": null,
+      "counterexamples": []
+    },
+    {
+      "task": "D01",
+      "strategy": "adaptive",
+      "seed": 1901,
+      "accepted": {
+        "path": [
+          "TR017-06"
+        ],
+        "node": "REP-005",
+        "predicate": "=1",
+        "visit": 5,
+        "work_units": 1
+      },
+      "final_errors": 0,
+      "counterexamples": []
+    },
+    {
+      "task": "D01",
+      "strategy": "exhaustive",
+      "seed": 1901,
+      "accepted": {
+        "path": [
+          "TR017-06"
+        ],
+        "node": "REP-005",
+        "predicate": "=1",
+        "visit": 6,
+        "work_units": 1
+      },
+      "final_errors": 0,
+      "counterexamples": []
+    },
+    {
+      "task": "D02",
+      "strategy": "original",
+      "seed": 1901,
+      "accepted": null,
+      "final_errors": null,
+      "counterexamples": []
+    },
+    {
+      "task": "D02",
+      "strategy": "bfs",
+      "seed": 1901,
+      "accepted": null,
+      "final_errors": null,
+      "counterexamples": []
+    },
+    {
+      "task": "D02",
+      "strategy": "random",
+      "seed": 1901,
+      "accepted": null,
+      "final_errors": null,
+      "counterexamples": []
+    },
+    {
+      "task": "D02",
+      "strategy": "random",
+      "seed": 1902,
+      "accepted": null,
+      "final_errors": null,
+      "counterexamples": []
+    },
+    {
+      "task": "D02",
+      "strategy": "random",
+      "seed": 1903,
+      "accepted": null,
+      "final_errors": null,
+      "counterexamples": []
+    },
+    {
+      "task": "D02",
+      "strategy": "random",
+      "seed": 1904,
+      "accepted": null,
+      "final_errors": null,
+      "counterexamples": []
+    },
+    {
+      "task": "D02",
+      "strategy": "random",
+      "seed": 1905,
+      "accepted": null,
+      "final_errors": null,
+      "counterexamples": []
+    },
+    {
+      "task": "D02",
+      "strategy": "random",
+      "seed": 1906,
+      "accepted": null,
+      "final_errors": null,
+      "counterexamples": []
+    },
+    {
+      "task": "D02",
+      "strategy": "random",
+      "seed": 1907,
+      "accepted": null,
+      "final_errors": null,
+      "counterexamples": []
+    },
+    {
+      "task": "D02",
+      "strategy": "random",
+      "seed": 1908,
+      "accepted": null,
+      "final_errors": null,
+      "counterexamples": []
+    },
+    {
+      "task": "D02",
+      "strategy": "random",
+      "seed": 1909,
+      "accepted": null,
+      "final_errors": null,
+      "counterexamples": []
+    },
+    {
+      "task": "D02",
+      "strategy": "random",
+      "seed": 1910,
+      "accepted": null,
+      "final_errors": null,
+      "counterexamples": []
+    },
+    {
+      "task": "D02",
+      "strategy": "beam",
+      "seed": 1901,
+      "accepted": null,
+      "final_errors": null,
+      "counterexamples": []
+    },
+    {
+      "task": "D02",
+      "strategy": "adaptive",
+      "seed": 1901,
+      "accepted": null,
+      "final_errors": null,
+      "counterexamples": []
+    },
+    {
+      "task": "D02",
+      "strategy": "exhaustive",
+      "seed": 1901,
+      "accepted": null,
+      "final_errors": null,
+      "counterexamples": []
+    },
+    {
+      "task": "I01",
+      "strategy": "original",
+      "seed": 1901,
+      "accepted": null,
+      "final_errors": null,
+      "counterexamples": []
+    },
+    {
+      "task": "I01",
+      "strategy": "bfs",
+      "seed": 1901,
+      "accepted": null,
+      "final_errors": null,
+      "counterexamples": []
+    },
+    {
+      "task": "I01",
+      "strategy": "random",
+      "seed": 1901,
+      "accepted": null,
+      "final_errors": null,
+      "counterexamples": []
+    },
+    {
+      "task": "I01",
+      "strategy": "random",
+      "seed": 1902,
+      "accepted": null,
+      "final_errors": null,
+      "counterexamples": []
+    },
+    {
+      "task": "I01",
+      "strategy": "random",
+      "seed": 1903,
+      "accepted": null,
+      "final_errors": null,
+      "counterexamples": []
+    },
+    {
+      "task": "I01",
+      "strategy": "random",
+      "seed": 1904,
+      "accepted": null,
+      "final_errors": null,
+      "counterexamples": []
+    },
+    {
+      "task": "I01",
+      "strategy": "random",
+      "seed": 1905,
+      "accepted": null,
+      "final_errors": null,
+      "counterexamples": []
+    },
+    {
+      "task": "I01",
+      "strategy": "random",
+      "seed": 1906,
+      "accepted": null,
+      "final_errors": null,
+      "counterexamples": []
+    },
+    {
+      "task": "I01",
+      "strategy": "random",
+      "seed": 1907,
+      "accepted": null,
+      "final_errors": null,
+      "counterexamples": []
+    },
+    {
+      "task": "I01",
+      "strategy": "random",
+      "seed": 1908,
+      "accepted": null,
+      "final_errors": null,
+      "counterexamples": []
+    },
+    {
+      "task": "I01",
+      "strategy": "random",
+      "seed": 1909,
+      "accepted": null,
+      "final_errors": null,
+      "counterexamples": []
+    },
+    {
+      "task": "I01",
+      "strategy": "random",
+      "seed": 1910,
+      "accepted": null,
+      "final_errors": null,
+      "counterexamples": []
+    },
+    {
+      "task": "I01",
+      "strategy": "beam",
+      "seed": 1901,
+      "accepted": null,
+      "final_errors": null,
+      "counterexamples": []
+    },
+    {
+      "task": "I01",
+      "strategy": "adaptive",
+      "seed": 1901,
+      "accepted": null,
+      "final_errors": null,
+      "counterexamples": []
+    },
+    {
+      "task": "I01",
+      "strategy": "exhaustive",
+      "seed": 1901,
+      "accepted": {
+        "path": [
+          "TR018-01",
+          "TR018-25"
+        ],
+        "node": "R018-SUM3",
+        "predicate": "=1",
+        "visit": 28,
+        "work_units": 3
+      },
+      "final_errors": 0,
+      "counterexamples": []
+    },
+    {
+      "task": "I02",
+      "strategy": "original",
+      "seed": 1901,
+      "accepted": null,
+      "final_errors": null,
+      "counterexamples": []
+    },
+    {
+      "task": "I02",
+      "strategy": "bfs",
+      "seed": 1901,
+      "accepted": {
+        "path": [
+          "TR017-03"
+        ],
+        "node": "REP-006",
+        "predicate": "=2",
+        "visit": 4,
+        "work_units": 1
+      },
+      "final_errors": 0,
+      "counterexamples": []
+    },
+    {
+      "task": "I02",
+      "strategy": "random",
+      "seed": 1901,
+      "accepted": {
+        "path": [
+          "TR017-01",
+          "TR017-04"
+        ],
+        "node": "REP-006",
+        "predicate": "=2",
+        "visit": 11,
+        "work_units": 2
+      },
+      "final_errors": 0,
+      "counterexamples": []
+    },
+    {
+      "task": "I02",
+      "strategy": "random",
+      "seed": 1902,
+      "accepted": null,
+      "final_errors": null,
+      "counterexamples": []
+    },
+    {
+      "task": "I02",
+      "strategy": "random",
+      "seed": 1903,
+      "accepted": {
+        "path": [
+          "TR017-03"
+        ],
+        "node": "REP-006",
+        "predicate": "=2",
+        "visit": 11,
+        "work_units": 1
+      },
+      "final_errors": 0,
+      "counterexamples": []
+    },
+    {
+      "task": "I02",
+      "strategy": "random",
+      "seed": 1904,
+      "accepted": {
+        "path": [
+          "TR017-03"
+        ],
+        "node": "REP-006",
+        "predicate": "=2",
+        "visit": 12,
+        "work_units": 1
+      },
+      "final_errors": 0,
+      "counterexamples": []
+    },
+    {
+      "task": "I02",
+      "strategy": "random",
+      "seed": 1905,
+      "accepted": {
+        "path": [
+          "TR017-01",
+          "TR017-04"
+        ],
+        "node": "REP-006",
+        "predicate": "=2",
+        "visit": 7,
+        "work_units": 2
+      },
+      "final_errors": 0,
+      "counterexamples": []
+    },
+    {
+      "task": "I02",
+      "strategy": "random",
+      "seed": 1906,
+      "accepted": {
+        "path": [
+          "TR017-03"
+        ],
+        "node": "REP-006",
+        "predicate": "=2",
+        "visit": 12,
+        "work_units": 1
+      },
+      "final_errors": 0,
+      "counterexamples": []
+    },
+    {
+      "task": "I02",
+      "strategy": "random",
+      "seed": 1907,
+      "accepted": null,
+      "final_errors": null,
+      "counterexamples": []
+    },
+    {
+      "task": "I02",
+      "strategy": "random",
+      "seed": 1908,
+      "accepted": null,
+      "final_errors": null,
+      "counterexamples": []
+    },
+    {
+      "task": "I02",
+      "strategy": "random",
+      "seed": 1909,
+      "accepted": null,
+      "final_errors": null,
+      "counterexamples": []
+    },
+    {
+      "task": "I02",
+      "strategy": "random",
+      "seed": 1910,
+      "accepted": {
+        "path": [
+          "TR017-01",
+          "TR017-04"
+        ],
+        "node": "REP-006",
+        "predicate": "=2",
+        "visit": 8,
+        "work_units": 2
+      },
+      "final_errors": 0,
+      "counterexamples": []
+    },
+    {
+      "task": "I02",
+      "strategy": "beam",
+      "seed": 1901,
+      "accepted": {
+        "path": [
+          "TR017-03"
+        ],
+        "node": "REP-006",
+        "predicate": "=2",
+        "visit": 3,
+        "work_units": 1
+      },
+      "final_errors": 0,
+      "counterexamples": []
+    },
+    {
+      "task": "I02",
+      "strategy": "adaptive",
+      "seed": 1901,
+      "accepted": {
+        "path": [
+          "TR017-03"
+        ],
+        "node": "REP-006",
+        "predicate": "=2",
+        "visit": 3,
+        "work_units": 1
+      },
+      "final_errors": 0,
+      "counterexamples": []
+    },
+    {
+      "task": "I02",
+      "strategy": "exhaustive",
+      "seed": 1901,
+      "accepted": {
+        "path": [
+          "TR017-03"
+        ],
+        "node": "REP-006",
+        "predicate": "=2",
+        "visit": 4,
+        "work_units": 1
+      },
+      "final_errors": 0,
+      "counterexamples": []
+    },
+    {
+      "task": "I03",
+      "strategy": "original",
+      "seed": 1901,
+      "accepted": null,
+      "final_errors": null,
+      "counterexamples": []
+    },
+    {
+      "task": "I03",
+      "strategy": "bfs",
+      "seed": 1901,
+      "accepted": null,
+      "final_errors": null,
+      "counterexamples": []
+    },
+    {
+      "task": "I03",
+      "strategy": "random",
+      "seed": 1901,
+      "accepted": {
+        "path": [
+          "TR018-10"
+        ],
+        "node": "R018-MOD5",
+        "predicate": "=0",
+        "visit": 4,
+        "work_units": 1
+      },
+      "final_errors": 0,
+      "counterexamples": []
+    },
+    {
+      "task": "I03",
+      "strategy": "random",
+      "seed": 1902,
+      "accepted": null,
+      "final_errors": null,
+      "counterexamples": []
+    },
+    {
+      "task": "I03",
+      "strategy": "random",
+      "seed": 1903,
+      "accepted": null,
+      "final_errors": null,
+      "counterexamples": []
+    },
+    {
+      "task": "I03",
+      "strategy": "random",
+      "seed": 1904,
+      "accepted": null,
+      "final_errors": null,
+      "counterexamples": []
+    },
+    {
+      "task": "I03",
+      "strategy": "random",
+      "seed": 1905,
+      "accepted": {
+        "path": [
+          "TR018-10"
+        ],
+        "node": "R018-MOD5",
+        "predicate": "=0",
+        "visit": 10,
+        "work_units": 1
+      },
+      "final_errors": 0,
+      "counterexamples": []
+    },
+    {
+      "task": "I03",
+      "strategy": "random",
+      "seed": 1906,
+      "accepted": {
+        "path": [
+          "TR018-10"
+        ],
+        "node": "R018-MOD5",
+        "predicate": "=0",
+        "visit": 9,
+        "work_units": 1
+      },
+      "final_errors": 0,
+      "counterexamples": []
+    },
+    {
+      "task": "I03",
+      "strategy": "random",
+      "seed": 1907,
+      "accepted": {
+        "path": [
+          "TR018-10"
+        ],
+        "node": "R018-MOD5",
+        "predicate": "=0",
+        "visit": 4,
+        "work_units": 1
+      },
+      "final_errors": 0,
+      "counterexamples": []
+    },
+    {
+      "task": "I03",
+      "strategy": "random",
+      "seed": 1908,
+      "accepted": {
+        "path": [
+          "TR018-10"
+        ],
+        "node": "R018-MOD5",
+        "predicate": "=0",
+        "visit": 3,
+        "work_units": 1
+      },
+      "final_errors": 0,
+      "counterexamples": []
+    },
+    {
+      "task": "I03",
+      "strategy": "random",
+      "seed": 1909,
+      "accepted": null,
+      "final_errors": null,
+      "counterexamples": []
+    },
+    {
+      "task": "I03",
+      "strategy": "random",
+      "seed": 1910,
+      "accepted": {
+        "path": [
+          "TR018-10"
+        ],
+        "node": "R018-MOD5",
+        "predicate": "=0",
+        "visit": 2,
+        "work_units": 1
+      },
+      "final_errors": 0,
+      "counterexamples": []
+    },
+    {
+      "task": "I03",
+      "strategy": "beam",
+      "seed": 1901,
+      "accepted": null,
+      "final_errors": null,
+      "counterexamples": []
+    },
+    {
+      "task": "I03",
+      "strategy": "adaptive",
+      "seed": 1901,
+      "accepted": {
+        "path": [
+          "TR018-10"
+        ],
+        "node": "R018-MOD5",
+        "predicate": "=0",
+        "visit": 8,
+        "work_units": 1
+      },
+      "final_errors": 0,
+      "counterexamples": []
+    },
+    {
+      "task": "I03",
+      "strategy": "exhaustive",
+      "seed": 1901,
+      "accepted": {
+        "path": [
+          "TR018-10"
+        ],
+        "node": "R018-MOD5",
+        "predicate": "=0",
+        "visit": 17,
+        "work_units": 1
+      },
+      "final_errors": 0,
+      "counterexamples": []
+    },
+    {
+      "task": "I04",
+      "strategy": "original",
+      "seed": 1901,
+      "accepted": null,
+      "final_errors": null,
+      "counterexamples": []
+    },
+    {
+      "task": "I04",
+      "strategy": "bfs",
+      "seed": 1901,
+      "accepted": null,
+      "final_errors": null,
+      "counterexamples": []
+    },
+    {
+      "task": "I04",
+      "strategy": "random",
+      "seed": 1901,
+      "accepted": null,
+      "final_errors": null,
+      "counterexamples": []
+    },
+    {
+      "task": "I04",
+      "strategy": "random",
+      "seed": 1902,
+      "accepted": {
+        "path": [
+          "TR018-12"
+        ],
+        "node": "R018-MOD7",
+        "predicate": "=0",
+        "visit": 5,
+        "work_units": 1
+      },
+      "final_errors": 0,
+      "counterexamples": []
+    },
+    {
+      "task": "I04",
+      "strategy": "random",
+      "seed": 1903,
+      "accepted": {
+        "path": [
+          "TR018-12"
+        ],
+        "node": "R018-MOD7",
+        "predicate": "=0",
+        "visit": 5,
+        "work_units": 1
+      },
+      "final_errors": 0,
+      "counterexamples": []
+    },
+    {
+      "task": "I04",
+      "strategy": "random",
+      "seed": 1904,
+      "accepted": null,
+      "final_errors": null,
+      "counterexamples": []
+    },
+    {
+      "task": "I04",
+      "strategy": "random",
+      "seed": 1905,
+      "accepted": {
+        "path": [
+          "TR018-12"
+        ],
+        "node": "R018-MOD7",
+        "predicate": "=0",
+        "visit": 11,
+        "work_units": 1
+      },
+      "final_errors": 0,
+      "counterexamples": []
+    },
+    {
+      "task": "I04",
+      "strategy": "random",
+      "seed": 1906,
+      "accepted": null,
+      "final_errors": null,
+      "counterexamples": []
+    },
+    {
+      "task": "I04",
+      "strategy": "random",
+      "seed": 1907,
+      "accepted": null,
+      "final_errors": null,
+      "counterexamples": []
+    },
+    {
+      "task": "I04",
+      "strategy": "random",
+      "seed": 1908,
+      "accepted": {
+        "path": [
+          "TR018-12"
+        ],
+        "node": "R018-MOD7",
+        "predicate": "=0",
+        "visit": 12,
+        "work_units": 1
+      },
+      "final_errors": 0,
+      "counterexamples": []
+    },
+    {
+      "task": "I04",
+      "strategy": "random",
+      "seed": 1909,
+      "accepted": null,
+      "final_errors": null,
+      "counterexamples": []
+    },
+    {
+      "task": "I04",
+      "strategy": "random",
+      "seed": 1910,
+      "accepted": null,
+      "final_errors": null,
+      "counterexamples": []
+    },
+    {
+      "task": "I04",
+      "strategy": "beam",
+      "seed": 1901,
+      "accepted": null,
+      "final_errors": null,
+      "counterexamples": []
+    },
+    {
+      "task": "I04",
+      "strategy": "adaptive",
+      "seed": 1901,
+      "accepted": {
+        "path": [
+          "TR018-12"
+        ],
+        "node": "R018-MOD7",
+        "predicate": "=0",
+        "visit": 10,
+        "work_units": 1
+      },
+      "final_errors": 0,
+      "counterexamples": []
+    },
+    {
+      "task": "I04",
+      "strategy": "exhaustive",
+      "seed": 1901,
+      "accepted": {
+        "path": [
+          "TR018-12"
+        ],
+        "node": "R018-MOD7",
+        "predicate": "=0",
+        "visit": 19,
+        "work_units": 1
+      },
+      "final_errors": 0,
+      "counterexamples": []
+    },
+    {
+      "task": "I05",
+      "strategy": "original",
+      "seed": 1901,
+      "accepted": null,
+      "final_errors": null,
+      "counterexamples": []
+    },
+    {
+      "task": "I05",
+      "strategy": "bfs",
+      "seed": 1901,
+      "accepted": null,
+      "final_errors": null,
+      "counterexamples": []
+    },
+    {
+      "task": "I05",
+      "strategy": "random",
+      "seed": 1901,
+      "accepted": null,
+      "final_errors": null,
+      "counterexamples": []
+    },
+    {
+      "task": "I05",
+      "strategy": "random",
+      "seed": 1902,
+      "accepted": null,
+      "final_errors": null,
+      "counterexamples": []
+    },
+    {
+      "task": "I05",
+      "strategy": "random",
+      "seed": 1903,
+      "accepted": null,
+      "final_errors": null,
+      "counterexamples": []
+    },
+    {
+      "task": "I05",
+      "strategy": "random",
+      "seed": 1904,
+      "accepted": null,
+      "final_errors": null,
+      "counterexamples": []
+    },
+    {
+      "task": "I05",
+      "strategy": "random",
+      "seed": 1905,
+      "accepted": null,
+      "final_errors": null,
+      "counterexamples": []
+    },
+    {
+      "task": "I05",
+      "strategy": "random",
+      "seed": 1906,
+      "accepted": null,
+      "final_errors": null,
+      "counterexamples": []
+    },
+    {
+      "task": "I05",
+      "strategy": "random",
+      "seed": 1907,
+      "accepted": null,
+      "final_errors": null,
+      "counterexamples": []
+    },
+    {
+      "task": "I05",
+      "strategy": "random",
+      "seed": 1908,
+      "accepted": null,
+      "final_errors": null,
+      "counterexamples": []
+    },
+    {
+      "task": "I05",
+      "strategy": "random",
+      "seed": 1909,
+      "accepted": null,
+      "final_errors": null,
+      "counterexamples": []
+    },
+    {
+      "task": "I05",
+      "strategy": "random",
+      "seed": 1910,
+      "accepted": null,
+      "final_errors": null,
+      "counterexamples": []
+    },
+    {
+      "task": "I05",
+      "strategy": "beam",
+      "seed": 1901,
+      "accepted": null,
+      "final_errors": null,
+      "counterexamples": []
+    },
+    {
+      "task": "I05",
+      "strategy": "adaptive",
+      "seed": 1901,
+      "accepted": null,
+      "final_errors": null,
+      "counterexamples": []
+    },
+    {
+      "task": "I05",
+      "strategy": "exhaustive",
+      "seed": 1901,
+      "accepted": null,
+      "final_errors": null,
+      "counterexamples": []
+    },
+    {
+      "task": "I06",
+      "strategy": "original",
+      "seed": 1901,
+      "accepted": null,
+      "final_errors": null,
+      "counterexamples": []
+    },
+    {
+      "task": "I06",
+      "strategy": "bfs",
+      "seed": 1901,
+      "accepted": null,
+      "final_errors": null,
+      "counterexamples": []
+    },
+    {
+      "task": "I06",
+      "strategy": "random",
+      "seed": 1901,
+      "accepted": null,
+      "final_errors": null,
+      "counterexamples": []
+    },
+    {
+      "task": "I06",
+      "strategy": "random",
+      "seed": 1902,
+      "accepted": null,
+      "final_errors": null,
+      "counterexamples": []
+    },
+    {
+      "task": "I06",
+      "strategy": "random",
+      "seed": 1903,
+      "accepted": null,
+      "final_errors": null,
+      "counterexamples": []
+    },
+    {
+      "task": "I06",
+      "strategy": "random",
+      "seed": 1904,
+      "accepted": null,
+      "final_errors": null,
+      "counterexamples": []
+    },
+    {
+      "task": "I06",
+      "strategy": "random",
+      "seed": 1905,
+      "accepted": null,
+      "final_errors": null,
+      "counterexamples": []
+    },
+    {
+      "task": "I06",
+      "strategy": "random",
+      "seed": 1906,
+      "accepted": null,
+      "final_errors": null,
+      "counterexamples": []
+    },
+    {
+      "task": "I06",
+      "strategy": "random",
+      "seed": 1907,
+      "accepted": null,
+      "final_errors": null,
+      "counterexamples": []
+    },
+    {
+      "task": "I06",
+      "strategy": "random",
+      "seed": 1908,
+      "accepted": null,
+      "final_errors": null,
+      "counterexamples": []
+    },
+    {
+      "task": "I06",
+      "strategy": "random",
+      "seed": 1909,
+      "accepted": null,
+      "final_errors": null,
+      "counterexamples": []
+    },
+    {
+      "task": "I06",
+      "strategy": "random",
+      "seed": 1910,
+      "accepted": null,
+      "final_errors": null,
+      "counterexamples": []
+    },
+    {
+      "task": "I06",
+      "strategy": "beam",
+      "seed": 1901,
+      "accepted": null,
+      "final_errors": null,
+      "counterexamples": []
+    },
+    {
+      "task": "I06",
+      "strategy": "adaptive",
+      "seed": 1901,
+      "accepted": null,
+      "final_errors": null,
+      "counterexamples": []
+    },
+    {
+      "task": "I06",
+      "strategy": "exhaustive",
+      "seed": 1901,
+      "accepted": null,
+      "final_errors": null,
+      "counterexamples": []
+    },
+    {
+      "task": "S01",
+      "strategy": "original",
+      "seed": 1901,
+      "accepted": null,
+      "final_errors": null,
+      "counterexamples": []
+    },
+    {
+      "task": "S01",
+      "strategy": "bfs",
+      "seed": 1901,
+      "accepted": {
+        "path": [
+          "TR017-09",
+          "TR017-11"
+        ],
+        "node": "R017-FIRST",
+        "predicate": "=0",
+        "visit": 7,
+        "work_units": 2
+      },
+      "final_errors": 0,
+      "counterexamples": []
+    },
+    {
+      "task": "S01",
+      "strategy": "random",
+      "seed": 1901,
+      "accepted": {
+        "path": [
+          "TR017-09",
+          "TR017-11"
+        ],
+        "node": "R017-FIRST",
+        "predicate": "=0",
+        "visit": 8,
+        "work_units": 2
+      },
+      "final_errors": 0,
+      "counterexamples": []
+    },
+    {
+      "task": "S01",
+      "strategy": "random",
+      "seed": 1902,
+      "accepted": {
+        "path": [
+          "TR017-09",
+          "TR017-11"
+        ],
+        "node": "R017-FIRST",
+        "predicate": "=0",
+        "visit": 4,
+        "work_units": 2
+      },
+      "final_errors": 0,
+      "counterexamples": []
+    },
+    {
+      "task": "S01",
+      "strategy": "random",
+      "seed": 1903,
+      "accepted": {
+        "path": [
+          "TR017-09",
+          "TR017-11"
+        ],
+        "node": "R017-FIRST",
+        "predicate": "=0",
+        "visit": 5,
+        "work_units": 2
+      },
+      "final_errors": 0,
+      "counterexamples": []
+    },
+    {
+      "task": "S01",
+      "strategy": "random",
+      "seed": 1904,
+      "accepted": {
+        "path": [
+          "TR017-09",
+          "TR017-11"
+        ],
+        "node": "R017-FIRST",
+        "predicate": "=0",
+        "visit": 6,
+        "work_units": 2
+      },
+      "final_errors": 0,
+      "counterexamples": []
+    },
+    {
+      "task": "S01",
+      "strategy": "random",
+      "seed": 1905,
+      "accepted": {
+        "path": [
+          "TR017-09",
+          "TR017-11"
+        ],
+        "node": "R017-FIRST",
+        "predicate": "=0",
+        "visit": 6,
+        "work_units": 2
+      },
+      "final_errors": 0,
+      "counterexamples": []
+    },
+    {
+      "task": "S01",
+      "strategy": "random",
+      "seed": 1906,
+      "accepted": {
+        "path": [
+          "TR017-09",
+          "TR017-11"
+        ],
+        "node": "R017-FIRST",
+        "predicate": "=0",
+        "visit": 7,
+        "work_units": 2
+      },
+      "final_errors": 0,
+      "counterexamples": []
+    },
+    {
+      "task": "S01",
+      "strategy": "random",
+      "seed": 1907,
+      "accepted": {
+        "path": [
+          "TR017-09",
+          "TR017-11"
+        ],
+        "node": "R017-FIRST",
+        "predicate": "=0",
+        "visit": 7,
+        "work_units": 2
+      },
+      "final_errors": 0,
+      "counterexamples": []
+    },
+    {
+      "task": "S01",
+      "strategy": "random",
+      "seed": 1908,
+      "accepted": {
+        "path": [
+          "TR017-09",
+          "TR017-11"
+        ],
+        "node": "R017-FIRST",
+        "predicate": "=0",
+        "visit": 6,
+        "work_units": 2
+      },
+      "final_errors": 0,
+      "counterexamples": []
+    },
+    {
+      "task": "S01",
+      "strategy": "random",
+      "seed": 1909,
+      "accepted": {
+        "path": [
+          "TR017-09",
+          "TR017-11"
+        ],
+        "node": "R017-FIRST",
+        "predicate": "=0",
+        "visit": 6,
+        "work_units": 2
+      },
+      "final_errors": 0,
+      "counterexamples": []
+    },
+    {
+      "task": "S01",
+      "strategy": "random",
+      "seed": 1910,
+      "accepted": {
+        "path": [
+          "TR017-09",
+          "TR017-11"
+        ],
+        "node": "R017-FIRST",
+        "predicate": "=0",
+        "visit": 8,
+        "work_units": 2
+      },
+      "final_errors": 0,
+      "counterexamples": []
+    },
+    {
+      "task": "S01",
+      "strategy": "beam",
+      "seed": 1901,
+      "accepted": {
+        "path": [
+          "TR017-09",
+          "TR017-11"
+        ],
+        "node": "R017-FIRST",
+        "predicate": "=0",
+        "visit": 6,
+        "work_units": 2
+      },
+      "final_errors": 0,
+      "counterexamples": []
+    },
+    {
+      "task": "S01",
+      "strategy": "adaptive",
+      "seed": 1901,
+      "accepted": {
+        "path": [
+          "TR017-09",
+          "TR017-11"
+        ],
+        "node": "R017-FIRST",
+        "predicate": "=0",
+        "visit": 4,
+        "work_units": 2
+      },
+      "final_errors": 0,
+      "counterexamples": []
+    },
+    {
+      "task": "S01",
+      "strategy": "exhaustive",
+      "seed": 1901,
+      "accepted": {
+        "path": [
+          "TR017-09",
+          "TR017-11"
+        ],
+        "node": "R017-FIRST",
+        "predicate": "=0",
+        "visit": 7,
+        "work_units": 2
+      },
+      "final_errors": 0,
+      "counterexamples": []
+    },
+    {
+      "task": "S02",
+      "strategy": "original",
+      "seed": 1901,
+      "accepted": null,
+      "final_errors": null,
+      "counterexamples": []
+    },
+    {
+      "task": "S02",
+      "strategy": "bfs",
+      "seed": 1901,
+      "accepted": {
+        "path": [
+          "TR017-09",
+          "TR017-10"
+        ],
+        "node": "R017-DISTINCT",
+        "predicate": "=1",
+        "visit": 6,
+        "work_units": 2
+      },
+      "final_errors": 0,
+      "counterexamples": []
+    },
+    {
+      "task": "S02",
+      "strategy": "random",
+      "seed": 1901,
+      "accepted": {
+        "path": [
+          "TR017-09",
+          "TR017-10"
+        ],
+        "node": "R017-DISTINCT",
+        "predicate": "=1",
+        "visit": 7,
+        "work_units": 2
+      },
+      "final_errors": 0,
+      "counterexamples": []
+    },
+    {
+      "task": "S02",
+      "strategy": "random",
+      "seed": 1902,
+      "accepted": {
+        "path": [
+          "TR017-09",
+          "TR017-10"
+        ],
+        "node": "R017-DISTINCT",
+        "predicate": "=1",
+        "visit": 3,
+        "work_units": 2
+      },
+      "final_errors": 0,
+      "counterexamples": []
+    },
+    {
+      "task": "S02",
+      "strategy": "random",
+      "seed": 1903,
+      "accepted": {
+        "path": [
+          "TR017-09",
+          "TR017-10"
+        ],
+        "node": "R017-DISTINCT",
+        "predicate": "=1",
+        "visit": 6,
+        "work_units": 2
+      },
+      "final_errors": 0,
+      "counterexamples": []
+    },
+    {
+      "task": "S02",
+      "strategy": "random",
+      "seed": 1904,
+      "accepted": {
+        "path": [
+          "TR017-09",
+          "TR017-10"
+        ],
+        "node": "R017-DISTINCT",
+        "predicate": "=1",
+        "visit": 7,
+        "work_units": 2
+      },
+      "final_errors": 0,
+      "counterexamples": []
+    },
+    {
+      "task": "S02",
+      "strategy": "random",
+      "seed": 1905,
+      "accepted": {
+        "path": [
+          "TR017-09",
+          "TR017-10"
+        ],
+        "node": "R017-DISTINCT",
+        "predicate": "=1",
+        "visit": 7,
+        "work_units": 2
+      },
+      "final_errors": 0,
+      "counterexamples": []
+    },
+    {
+      "task": "S02",
+      "strategy": "random",
+      "seed": 1906,
+      "accepted": {
+        "path": [
+          "TR017-09",
+          "TR017-10"
+        ],
+        "node": "R017-DISTINCT",
+        "predicate": "=1",
+        "visit": 6,
+        "work_units": 2
+      },
+      "final_errors": 0,
+      "counterexamples": []
+    },
+    {
+      "task": "S02",
+      "strategy": "random",
+      "seed": 1907,
+      "accepted": {
+        "path": [
+          "TR017-09",
+          "TR017-10"
+        ],
+        "node": "R017-DISTINCT",
+        "predicate": "=1",
+        "visit": 8,
+        "work_units": 2
+      },
+      "final_errors": 0,
+      "counterexamples": []
+    },
+    {
+      "task": "S02",
+      "strategy": "random",
+      "seed": 1908,
+      "accepted": {
+        "path": [
+          "TR017-09",
+          "TR017-10"
+        ],
+        "node": "R017-DISTINCT",
+        "predicate": "=1",
+        "visit": 8,
+        "work_units": 2
+      },
+      "final_errors": 0,
+      "counterexamples": []
+    },
+    {
+      "task": "S02",
+      "strategy": "random",
+      "seed": 1909,
+      "accepted": {
+        "path": [
+          "TR017-09",
+          "TR017-10"
+        ],
+        "node": "R017-DISTINCT",
+        "predicate": "=1",
+        "visit": 7,
+        "work_units": 2
+      },
+      "final_errors": 0,
+      "counterexamples": []
+    },
+    {
+      "task": "S02",
+      "strategy": "random",
+      "seed": 1910,
+      "accepted": {
+        "path": [
+          "TR017-09",
+          "TR017-10"
+        ],
+        "node": "R017-DISTINCT",
+        "predicate": "=1",
+        "visit": 7,
+        "work_units": 2
+      },
+      "final_errors": 0,
+      "counterexamples": []
+    },
+    {
+      "task": "S02",
+      "strategy": "beam",
+      "seed": 1901,
+      "accepted": {
+        "path": [
+          "TR017-09",
+          "TR017-10"
+        ],
+        "node": "R017-DISTINCT",
+        "predicate": "=1",
+        "visit": 5,
+        "work_units": 2
+      },
+      "final_errors": 0,
+      "counterexamples": []
+    },
+    {
+      "task": "S02",
+      "strategy": "adaptive",
+      "seed": 1901,
+      "accepted": {
+        "path": [
+          "TR017-09",
+          "TR017-10"
+        ],
+        "node": "R017-DISTINCT",
+        "predicate": "=1",
+        "visit": 3,
+        "work_units": 2
+      },
+      "final_errors": 0,
+      "counterexamples": []
+    },
+    {
+      "task": "S02",
+      "strategy": "exhaustive",
+      "seed": 1901,
+      "accepted": {
+        "path": [
+          "TR017-09",
+          "TR017-10"
+        ],
+        "node": "R017-DISTINCT",
+        "predicate": "=1",
+        "visit": 6,
+        "work_units": 2
+      },
+      "final_errors": 0,
+      "counterexamples": []
+    },
+    {
+      "task": "S03",
+      "strategy": "original",
+      "seed": 1901,
+      "accepted": null,
+      "final_errors": null,
+      "counterexamples": []
+    },
+    {
+      "task": "S03",
+      "strategy": "bfs",
+      "seed": 1901,
+      "accepted": {
+        "path": [
+          "TR017-09",
+          "TR017-10"
+        ],
+        "node": "R017-DISTINCT",
+        "predicate": "=1",
+        "visit": 6,
+        "work_units": 2
+      },
+      "final_errors": 0,
+      "counterexamples": []
+    },
+    {
+      "task": "S03",
+      "strategy": "random",
+      "seed": 1901,
+      "accepted": {
+        "path": [
+          "TR017-09",
+          "TR017-10"
+        ],
+        "node": "R017-DISTINCT",
+        "predicate": "=1",
+        "visit": 7,
+        "work_units": 2
+      },
+      "final_errors": 0,
+      "counterexamples": []
+    },
+    {
+      "task": "S03",
+      "strategy": "random",
+      "seed": 1902,
+      "accepted": {
+        "path": [
+          "TR017-09",
+          "TR017-10"
+        ],
+        "node": "R017-DISTINCT",
+        "predicate": "=1",
+        "visit": 3,
+        "work_units": 2
+      },
+      "final_errors": 0,
+      "counterexamples": []
+    },
+    {
+      "task": "S03",
+      "strategy": "random",
+      "seed": 1903,
+      "accepted": {
+        "path": [
+          "TR017-09",
+          "TR017-10"
+        ],
+        "node": "R017-DISTINCT",
+        "predicate": "=1",
+        "visit": 6,
+        "work_units": 2
+      },
+      "final_errors": 0,
+      "counterexamples": []
+    },
+    {
+      "task": "S03",
+      "strategy": "random",
+      "seed": 1904,
+      "accepted": {
+        "path": [
+          "TR017-09",
+          "TR017-10"
+        ],
+        "node": "R017-DISTINCT",
+        "predicate": "=1",
+        "visit": 7,
+        "work_units": 2
+      },
+      "final_errors": 0,
+      "counterexamples": []
+    },
+    {
+      "task": "S03",
+      "strategy": "random",
+      "seed": 1905,
+      "accepted": {
+        "path": [
+          "TR017-09",
+          "TR017-10"
+        ],
+        "node": "R017-DISTINCT",
+        "predicate": "=1",
+        "visit": 7,
+        "work_units": 2
+      },
+      "final_errors": 0,
+      "counterexamples": []
+    },
+    {
+      "task": "S03",
+      "strategy": "random",
+      "seed": 1906,
+      "accepted": {
+        "path": [
+          "TR017-09",
+          "TR017-10"
+        ],
+        "node": "R017-DISTINCT",
+        "predicate": "=1",
+        "visit": 6,
+        "work_units": 2
+      },
+      "final_errors": 0,
+      "counterexamples": []
+    },
+    {
+      "task": "S03",
+      "strategy": "random",
+      "seed": 1907,
+      "accepted": {
+        "path": [
+          "TR017-09",
+          "TR017-10"
+        ],
+        "node": "R017-DISTINCT",
+        "predicate": "=1",
+        "visit": 8,
+        "work_units": 2
+      },
+      "final_errors": 0,
+      "counterexamples": []
+    },
+    {
+      "task": "S03",
+      "strategy": "random",
+      "seed": 1908,
+      "accepted": {
+        "path": [
+          "TR017-09",
+          "TR017-10"
+        ],
+        "node": "R017-DISTINCT",
+        "predicate": "=1",
+        "visit": 8,
+        "work_units": 2
+      },
+      "final_errors": 0,
+      "counterexamples": []
+    },
+    {
+      "task": "S03",
+      "strategy": "random",
+      "seed": 1909,
+      "accepted": {
+        "path": [
+          "TR017-09",
+          "TR017-10"
+        ],
+        "node": "R017-DISTINCT",
+        "predicate": "=1",
+        "visit": 7,
+        "work_units": 2
+      },
+      "final_errors": 0,
+      "counterexamples": []
+    },
+    {
+      "task": "S03",
+      "strategy": "random",
+      "seed": 1910,
+      "accepted": {
+        "path": [
+          "TR017-09",
+          "TR017-10"
+        ],
+        "node": "R017-DISTINCT",
+        "predicate": "=1",
+        "visit": 7,
+        "work_units": 2
+      },
+      "final_errors": 0,
+      "counterexamples": []
+    },
+    {
+      "task": "S03",
+      "strategy": "beam",
+      "seed": 1901,
+      "accepted": {
+        "path": [
+          "TR017-09",
+          "TR017-10"
+        ],
+        "node": "R017-DISTINCT",
+        "predicate": "=1",
+        "visit": 5,
+        "work_units": 2
+      },
+      "final_errors": 0,
+      "counterexamples": []
+    },
+    {
+      "task": "S03",
+      "strategy": "adaptive",
+      "seed": 1901,
+      "accepted": {
+        "path": [
+          "TR017-09",
+          "TR017-10"
+        ],
+        "node": "R017-DISTINCT",
+        "predicate": "=1",
+        "visit": 3,
+        "work_units": 2
+      },
+      "final_errors": 0,
+      "counterexamples": []
+    },
+    {
+      "task": "S03",
+      "strategy": "exhaustive",
+      "seed": 1901,
+      "accepted": {
+        "path": [
+          "TR017-09",
+          "TR017-10"
+        ],
+        "node": "R017-DISTINCT",
+        "predicate": "=1",
+        "visit": 6,
+        "work_units": 2
+      },
+      "final_errors": 0,
+      "counterexamples": []
+    },
+    {
+      "task": "S04",
+      "strategy": "original",
+      "seed": 1901,
+      "accepted": null,
+      "final_errors": null,
+      "counterexamples": []
+    },
+    {
+      "task": "S04",
+      "strategy": "bfs",
+      "seed": 1901,
+      "accepted": null,
+      "final_errors": null,
+      "counterexamples": []
+    },
+    {
+      "task": "S04",
+      "strategy": "random",
+      "seed": 1901,
+      "accepted": null,
+      "final_errors": null,
+      "counterexamples": []
+    },
+    {
+      "task": "S04",
+      "strategy": "random",
+      "seed": 1902,
+      "accepted": null,
+      "final_errors": null,
+      "counterexamples": []
+    },
+    {
+      "task": "S04",
+      "strategy": "random",
+      "seed": 1903,
+      "accepted": null,
+      "final_errors": null,
+      "counterexamples": []
+    },
+    {
+      "task": "S04",
+      "strategy": "random",
+      "seed": 1904,
+      "accepted": null,
+      "final_errors": null,
+      "counterexamples": []
+    },
+    {
+      "task": "S04",
+      "strategy": "random",
+      "seed": 1905,
+      "accepted": null,
+      "final_errors": null,
+      "counterexamples": []
+    },
+    {
+      "task": "S04",
+      "strategy": "random",
+      "seed": 1906,
+      "accepted": null,
+      "final_errors": null,
+      "counterexamples": []
+    },
+    {
+      "task": "S04",
+      "strategy": "random",
+      "seed": 1907,
+      "accepted": null,
+      "final_errors": null,
+      "counterexamples": []
+    },
+    {
+      "task": "S04",
+      "strategy": "random",
+      "seed": 1908,
+      "accepted": null,
+      "final_errors": null,
+      "counterexamples": []
+    },
+    {
+      "task": "S04",
+      "strategy": "random",
+      "seed": 1909,
+      "accepted": null,
+      "final_errors": null,
+      "counterexamples": []
+    },
+    {
+      "task": "S04",
+      "strategy": "random",
+      "seed": 1910,
+      "accepted": null,
+      "final_errors": null,
+      "counterexamples": []
+    },
+    {
+      "task": "S04",
+      "strategy": "beam",
+      "seed": 1901,
+      "accepted": null,
+      "final_errors": null,
+      "counterexamples": []
+    },
+    {
+      "task": "S04",
+      "strategy": "adaptive",
+      "seed": 1901,
+      "accepted": null,
+      "final_errors": null,
+      "counterexamples": []
+    },
+    {
+      "task": "S04",
+      "strategy": "exhaustive",
+      "seed": 1901,
+      "accepted": null,
+      "final_errors": null,
+      "counterexamples": []
+    }
+  ],
+  "scope": "independent arithmetic replay, counts, final tests; not a universal proof or an independently selected benchmark"
+}

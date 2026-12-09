@@ -1,0 +1,14 @@
+% Figure 3: editable, vector TikZ source; evidence statuses are labels.
+\begin{tikzpicture}[node distance=8mm and 11mm, >=Latex,
+  box/.style={draw,rounded corners,align=center,minimum width=28mm,minimum height=11mm,font=\small},
+  arrow/.style={->,thick}]
+\node[box] (p) {Original\\property $P$};
+\node[box,right=of p] (r) {Transformation\\$C$};
+\node[box,right=of r] (q) {Candidate\\$Q(C(x))$};
+\node[box,below=of q] (status) {Verify both\\implications};
+\node[box,below left=of status] (proof) {PROVEN:\\proof on domain};
+\node[box,below=of status] (unknown) {UNRESOLVED:\\finite fit only};
+\node[box,below right=of status] (refute) {REFUTED:\\counterexample};
+\draw[arrow] (p) -- (r); \draw[arrow] (r) -- (q); \draw[arrow] (q) -- (status);
+\draw[arrow] (status) -- (proof); \draw[arrow] (status) -- (unknown); \draw[arrow] (status) -- (refute);
+\end{tikzpicture}

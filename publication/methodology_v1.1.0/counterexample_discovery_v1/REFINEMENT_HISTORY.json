@@ -1,0 +1,167 @@
+[
+  {
+    "iteration": 1,
+    "candidate_id": "CEG15-c8a8f028cc2acc86062e779953bd031f9ed7ecfc93cfaf01dbef72877bff90dd",
+    "ast": [
+      "residue",
+      5,
+      1
+    ],
+    "counterexample": [
+      7,
+      6
+    ],
+    "counterexample_pool": "exhaustive",
+    "eligible_before": 9,
+    "rejected_ids": [
+      "CEG15-c8a8f028cc2acc86062e779953bd031f9ed7ecfc93cfaf01dbef72877bff90dd"
+    ],
+    "status": "refuted"
+  },
+  {
+    "iteration": 2,
+    "candidate_id": "CEG15-935d7a7a5232a7bd1788b108a76f56ec3250eb7305e83bee2f879482bc4b834e",
+    "ast": [
+      "residue",
+      6,
+      1
+    ],
+    "counterexample": [
+      8,
+      7
+    ],
+    "counterexample_pool": "exhaustive",
+    "eligible_before": 8,
+    "rejected_ids": [
+      "CEG15-935d7a7a5232a7bd1788b108a76f56ec3250eb7305e83bee2f879482bc4b834e"
+    ],
+    "status": "refuted"
+  },
+  {
+    "iteration": 3,
+    "candidate_id": "CEG15-adeea60df3cb9354ea82d8878dba2a1c19b55f2019bc7842b6f3eebbc437bf8f",
+    "ast": [
+      "residue",
+      7,
+      1
+    ],
+    "counterexample": [
+      8,
+      15
+    ],
+    "counterexample_pool": "exhaustive",
+    "eligible_before": 7,
+    "rejected_ids": [
+      "CEG15-adeea60df3cb9354ea82d8878dba2a1c19b55f2019bc7842b6f3eebbc437bf8f"
+    ],
+    "status": "refuted"
+  },
+  {
+    "iteration": 4,
+    "candidate_id": "CEG15-7c7d7801e3b235f8eb35c1e4f76a3a767b43a5a8ea55d2cb54a673c94c7fd509",
+    "ast": [
+      "residue",
+      8,
+      1
+    ],
+    "counterexample": [
+      8,
+      23
+    ],
+    "counterexample_pool": "exhaustive",
+    "eligible_before": 6,
+    "rejected_ids": [
+      "CEG15-7c7d7801e3b235f8eb35c1e4f76a3a767b43a5a8ea55d2cb54a673c94c7fd509"
+    ],
+    "status": "refuted"
+  },
+  {
+    "iteration": 5,
+    "candidate_id": "CEG15-8fc18f6604f30151ec524b42757d70385066ace7c7f4f3a73279705eedf24188",
+    "ast": [
+      "residue",
+      9,
+      1
+    ],
+    "counterexample": [
+      8,
+      31
+    ],
+    "counterexample_pool": "exhaustive",
+    "eligible_before": 5,
+    "rejected_ids": [
+      "CEG15-8fc18f6604f30151ec524b42757d70385066ace7c7f4f3a73279705eedf24188"
+    ],
+    "status": "refuted"
+  },
+  {
+    "iteration": 6,
+    "candidate_id": "CEG15-98683f371082a6379cf230544a6af4720c8d58de1bc7ccd163ed77bb4394b06e",
+    "ast": [
+      "residue",
+      10,
+      1
+    ],
+    "counterexample": [
+      8,
+      39
+    ],
+    "counterexample_pool": "exhaustive",
+    "eligible_before": 4,
+    "rejected_ids": [
+      "CEG15-98683f371082a6379cf230544a6af4720c8d58de1bc7ccd163ed77bb4394b06e"
+    ],
+    "status": "refuted"
+  },
+  {
+    "iteration": 7,
+    "candidate_id": "CEG15-df415516156040e9705deee18aee5e9cc58837973d78121637b36b099bfb7838",
+    "ast": [
+      "residue",
+      11,
+      1
+    ],
+    "counterexample": [
+      8,
+      47
+    ],
+    "counterexample_pool": "exhaustive",
+    "eligible_before": 3,
+    "rejected_ids": [
+      "CEG15-df415516156040e9705deee18aee5e9cc58837973d78121637b36b099bfb7838"
+    ],
+    "status": "refuted"
+  },
+  {
+    "iteration": 8,
+    "candidate_id": "CEG15-d95314976f3f1e79600413cf35ac77cadace3a03abb1ea7152f7ae9e57e6edb2",
+    "ast": [
+      "residue",
+      12,
+      1
+    ],
+    "counterexample": [
+      8,
+      55
+    ],
+    "counterexample_pool": "exhaustive",
+    "eligible_before": 2,
+    "rejected_ids": [
+      "CEG15-d95314976f3f1e79600413cf35ac77cadace3a03abb1ea7152f7ae9e57e6edb2"
+    ],
+    "status": "refuted"
+  },
+  {
+    "iteration": 9,
+    "candidate_id": "CEG15-f03983b14ce91aa25b78eec59efb51313be639bf0864c1ec891f1aac6639bccd",
+    "ast": [
+      "sum",
+      null,
+      1
+    ],
+    "counterexample": null,
+    "counterexample_pool": null,
+    "eligible_before": 1,
+    "status": "finite_pool_survivor"
+  }
+]

@@ -1,0 +1,5 @@
+# Figures and tables
+
+Three editable vector TikZ sources are included: [workflow](figures/workflow.tex), [typed graph](figures/graph.tex) and [verification outcomes](figures/verification.tex). They are conceptual diagrams, not empirical plots; status labels distinguish proved, unresolved and refuted cases. The generated `main.tex` embeds each using `\input` and scales it to the text width. The TeX caption text omits the explicit figure number because LaTeX supplies it. The author reported external v2 compilation and preliminary review; v3 has not been compiled or visually inspected in this environment.
+
+Seven numbered tables are embedded in the manuscript, with the last split into parts 7a and 7b. Table 1 reports three recorded SCM cells and explicitly marks unmeasured per-candidate transformation and formal proof costs. Table sources, frozen inputs and checks are listed in [the evidence map](CLAIMS_AND_EVIDENCE.md) and [source manifest](REPRODUCIBILITY_MANIFEST.csv). The example Representation Gain calculation is expressly hypothetical; no experimental data are fabricated.

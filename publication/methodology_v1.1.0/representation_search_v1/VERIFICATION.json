@@ -1,0 +1,6 @@
+{
+  "status": "pass",
+  "independently_checked_predicate_object_evaluations": 16064,
+  "checked_paths": 75,
+  "scope": "Counts and typed graph paths; no external proof checker or independent peer review."
+}

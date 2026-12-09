@@ -1,0 +1,115 @@
+{
+    "hypothesis_id": "MP-001",
+    "experiment_id": "EXP-007",
+    "elapsed_seconds": 0.6769887729897164,
+    "results": [
+        {
+            "power": 12,
+            "shift": 896,
+            "tested_pairs": 64,
+            "matches": 64,
+            "mismatches": 0,
+            "match_percentage": 100.0,
+            "first_mismatch": null
+        },
+        {
+            "power": 13,
+            "shift": 1792,
+            "tested_pairs": 128,
+            "matches": 128,
+            "mismatches": 0,
+            "match_percentage": 100.0,
+            "first_mismatch": null
+        },
+        {
+            "power": 14,
+            "shift": 3584,
+            "tested_pairs": 256,
+            "matches": 256,
+            "mismatches": 0,
+            "match_percentage": 100.0,
+            "first_mismatch": null
+        },
+        {
+            "power": 15,
+            "shift": 7168,
+            "tested_pairs": 512,
+            "matches": 512,
+            "mismatches": 0,
+            "match_percentage": 100.0,
+            "first_mismatch": null
+        },
+        {
+            "power": 16,
+            "shift": 14336,
+            "tested_pairs": 1024,
+            "matches": 1024,
+            "mismatches": 0,
+            "match_percentage": 100.0,
+            "first_mismatch": null
+        },
+        {
+            "power": 17,
+            "shift": 28672,
+            "tested_pairs": 2048,
+            "matches": 2048,
+            "mismatches": 0,
+            "match_percentage": 100.0,
+            "first_mismatch": null
+        },
+        {
+            "power": 18,
+            "shift": 57344,
+            "tested_pairs": 4096,
+            "matches": 4096,
+            "mismatches": 0,
+            "match_percentage": 100.0,
+            "first_mismatch": null
+        },
+        {
+            "power": 19,
+            "shift": 114688,
+            "tested_pairs": 8192,
+            "matches": 8192,
+            "mismatches": 0,
+            "match_percentage": 100.0,
+            "first_mismatch": null
+        },
+        {
+            "power": 20,
+            "shift": 229376,
+            "tested_pairs": 16384,
+            "matches": 16384,
+            "mismatches": 0,
+            "match_percentage": 100.0,
+            "first_mismatch": null
+        },
+        {
+            "power": 21,
+            "shift": 458752,
+            "tested_pairs": 32768,
+            "matches": 32768,
+            "mismatches": 0,
+            "match_percentage": 100.0,
+            "first_mismatch": null
+        },
+        {
+            "power": 22,
+            "shift": 917504,
+            "tested_pairs": 65536,
+            "matches": 65536,
+            "mismatches": 0,
+            "match_percentage": 100.0,
+            "first_mismatch": null
+        },
+        {
+            "power": 23,
+            "shift": 1835008,
+            "tested_pairs": 131072,
+            "matches": 131072,
+            "mismatches": 0,
+            "match_percentage": 100.0,
+            "first_mismatch": null
+        }
+    ]
+}

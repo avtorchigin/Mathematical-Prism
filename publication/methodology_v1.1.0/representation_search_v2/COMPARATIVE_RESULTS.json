@@ -1,0 +1,869 @@
+{
+  "summary": [
+    {
+      "task": "B018-DIV",
+      "strategy": "adaptive",
+      "successes": 1,
+      "runs": 1,
+      "random_seed_success_wilson_95": null,
+      "individual_runs": [
+        {
+          "seed": 1101,
+          "paths": 12,
+          "predicate_object_evaluations": 3712,
+          "success": true,
+          "first_valid_visit": 6,
+          "shortest_path_edges": 1,
+          "minimum_static_work_units": 1,
+          "search_ns": 8420400,
+          "successful_candidates": 1,
+          "frontier_remaining": 12
+        }
+      ]
+    },
+    {
+      "task": "B018-DIV",
+      "strategy": "beam",
+      "successes": 0,
+      "runs": 1,
+      "random_seed_success_wilson_95": null,
+      "individual_runs": [
+        {
+          "seed": 1101,
+          "paths": 7,
+          "predicate_object_evaluations": 1600,
+          "success": false,
+          "first_valid_visit": null,
+          "shortest_path_edges": null,
+          "minimum_static_work_units": null,
+          "search_ns": 2643000,
+          "successful_candidates": 0,
+          "frontier_remaining": 0
+        }
+      ]
+    },
+    {
+      "task": "B018-DIV",
+      "strategy": "bfs",
+      "successes": 0,
+      "runs": 1,
+      "random_seed_success_wilson_95": null,
+      "individual_runs": [
+        {
+          "seed": 1101,
+          "paths": 12,
+          "predicate_object_evaluations": 1280,
+          "success": false,
+          "first_valid_visit": null,
+          "shortest_path_edges": null,
+          "minimum_static_work_units": null,
+          "search_ns": 3147600,
+          "successful_candidates": 0,
+          "frontier_remaining": 20
+        }
+      ]
+    },
+    {
+      "task": "B018-DIV",
+      "strategy": "exhaustive",
+      "successes": 1,
+      "runs": 1,
+      "random_seed_success_wilson_95": null,
+      "individual_runs": [
+        {
+          "seed": 1101,
+          "paths": 39,
+          "predicate_object_evaluations": 8704,
+          "success": true,
+          "first_valid_visit": 15,
+          "shortest_path_edges": 1,
+          "minimum_static_work_units": 1,
+          "search_ns": 16231700,
+          "successful_candidates": 2,
+          "frontier_remaining": 0
+        }
+      ]
+    },
+    {
+      "task": "B018-DIV",
+      "strategy": "random",
+      "successes": 7,
+      "runs": 10,
+      "random_seed_success_wilson_95": [
+        0.39677814746114537,
+        0.8922087325936989
+      ],
+      "individual_runs": [
+        {
+          "seed": 1101,
+          "paths": 12,
+          "predicate_object_evaluations": 1792,
+          "success": true,
+          "first_valid_visit": 2,
+          "shortest_path_edges": 1,
+          "minimum_static_work_units": 1,
+          "search_ns": 3466500,
+          "successful_candidates": 1,
+          "frontier_remaining": 18
+        },
+        {
+          "seed": 1102,
+          "paths": 12,
+          "predicate_object_evaluations": 2432,
+          "success": true,
+          "first_valid_visit": 11,
+          "shortest_path_edges": 1,
+          "minimum_static_work_units": 1,
+          "search_ns": 4335600,
+          "successful_candidates": 1,
+          "frontier_remaining": 15
+        },
+        {
+          "seed": 1103,
+          "paths": 12,
+          "predicate_object_evaluations": 2560,
+          "success": false,
+          "first_valid_visit": null,
+          "shortest_path_edges": null,
+          "minimum_static_work_units": null,
+          "search_ns": 3850600,
+          "successful_candidates": 0,
+          "frontier_remaining": 14
+        },
+        {
+          "seed": 1104,
+          "paths": 12,
+          "predicate_object_evaluations": 2752,
+          "success": true,
+          "first_valid_visit": 9,
+          "shortest_path_edges": 1,
+          "minimum_static_work_units": 1,
+          "search_ns": 4079200,
+          "successful_candidates": 1,
+          "frontier_remaining": 14
+        },
+        {
+          "seed": 1105,
+          "paths": 12,
+          "predicate_object_evaluations": 1920,
+          "success": false,
+          "first_valid_visit": null,
+          "shortest_path_edges": null,
+          "minimum_static_work_units": null,
+          "search_ns": 4001800,
+          "successful_candidates": 0,
+          "frontier_remaining": 17
+        },
+        {
+          "seed": 1106,
+          "paths": 12,
+          "predicate_object_evaluations": 1792,
+          "success": true,
+          "first_valid_visit": 2,
+          "shortest_path_edges": 1,
+          "minimum_static_work_units": 1,
+          "search_ns": 2938400,
+          "successful_candidates": 1,
+          "frontier_remaining": 19
+        },
+        {
+          "seed": 1107,
+          "paths": 12,
+          "predicate_object_evaluations": 2432,
+          "success": true,
+          "first_valid_visit": 2,
+          "shortest_path_edges": 1,
+          "minimum_static_work_units": 1,
+          "search_ns": 3588200,
+          "successful_candidates": 1,
+          "frontier_remaining": 16
+        },
+        {
+          "seed": 1108,
+          "paths": 12,
+          "predicate_object_evaluations": 2432,
+          "success": true,
+          "first_valid_visit": 8,
+          "shortest_path_edges": 1,
+          "minimum_static_work_units": 1,
+          "search_ns": 3622300,
+          "successful_candidates": 1,
+          "frontier_remaining": 15
+        },
+        {
+          "seed": 1109,
+          "paths": 12,
+          "predicate_object_evaluations": 1600,
+          "success": false,
+          "first_valid_visit": null,
+          "shortest_path_edges": null,
+          "minimum_static_work_units": null,
+          "search_ns": 4786600,
+          "successful_candidates": 0,
+          "frontier_remaining": 18
+        },
+        {
+          "seed": 1110,
+          "paths": 12,
+          "predicate_object_evaluations": 2752,
+          "success": true,
+          "first_valid_visit": 12,
+          "shortest_path_edges": 1,
+          "minimum_static_work_units": 1,
+          "search_ns": 7060800,
+          "successful_candidates": 1,
+          "frontier_remaining": 15
+        }
+      ]
+    },
+    {
+      "task": "B018-DYN",
+      "strategy": "adaptive",
+      "successes": 1,
+      "runs": 1,
+      "random_seed_success_wilson_95": null,
+      "individual_runs": [
+        {
+          "seed": 1101,
+          "paths": 12,
+          "predicate_object_evaluations": 3712,
+          "success": true,
+          "first_valid_visit": 5,
+          "shortest_path_edges": 1,
+          "minimum_static_work_units": 1,
+          "search_ns": 4779500,
+          "successful_candidates": 1,
+          "frontier_remaining": 12
+        }
+      ]
+    },
+    {
+      "task": "B018-DYN",
+      "strategy": "beam",
+      "successes": 0,
+      "runs": 1,
+      "random_seed_success_wilson_95": null,
+      "individual_runs": [
+        {
+          "seed": 1101,
+          "paths": 7,
+          "predicate_object_evaluations": 1600,
+          "success": false,
+          "first_valid_visit": null,
+          "shortest_path_edges": null,
+          "minimum_static_work_units": null,
+          "search_ns": 2769100,
+          "successful_candidates": 0,
+          "frontier_remaining": 0
+        }
+      ]
+    },
+    {
+      "task": "B018-DYN",
+      "strategy": "bfs",
+      "successes": 1,
+      "runs": 1,
+      "random_seed_success_wilson_95": null,
+      "individual_runs": [
+        {
+          "seed": 1101,
+          "paths": 12,
+          "predicate_object_evaluations": 1472,
+          "success": true,
+          "first_valid_visit": 6,
+          "shortest_path_edges": 1,
+          "minimum_static_work_units": 1,
+          "search_ns": 3727600,
+          "successful_candidates": 1,
+          "frontier_remaining": 20
+        }
+      ]
+    },
+    {
+      "task": "B018-DYN",
+      "strategy": "exhaustive",
+      "successes": 1,
+      "runs": 1,
+      "random_seed_success_wilson_95": null,
+      "individual_runs": [
+        {
+          "seed": 1101,
+          "paths": 39,
+          "predicate_object_evaluations": 8704,
+          "success": true,
+          "first_valid_visit": 6,
+          "shortest_path_edges": 1,
+          "minimum_static_work_units": 1,
+          "search_ns": 14685900,
+          "successful_candidates": 2,
+          "frontier_remaining": 0
+        }
+      ]
+    },
+    {
+      "task": "B018-DYN",
+      "strategy": "random",
+      "successes": 8,
+      "runs": 10,
+      "random_seed_success_wilson_95": [
+        0.49016247153664183,
+        0.9433178485456247
+      ],
+      "individual_runs": [
+        {
+          "seed": 1101,
+          "paths": 12,
+          "predicate_object_evaluations": 1792,
+          "success": true,
+          "first_valid_visit": 7,
+          "shortest_path_edges": 1,
+          "minimum_static_work_units": 1,
+          "search_ns": 3500000,
+          "successful_candidates": 1,
+          "frontier_remaining": 18
+        },
+        {
+          "seed": 1102,
+          "paths": 12,
+          "predicate_object_evaluations": 2432,
+          "success": true,
+          "first_valid_visit": 2,
+          "shortest_path_edges": 1,
+          "minimum_static_work_units": 1,
+          "search_ns": 7664400,
+          "successful_candidates": 1,
+          "frontier_remaining": 15
+        },
+        {
+          "seed": 1103,
+          "paths": 12,
+          "predicate_object_evaluations": 2752,
+          "success": true,
+          "first_valid_visit": 4,
+          "shortest_path_edges": 1,
+          "minimum_static_work_units": 1,
+          "search_ns": 5172000,
+          "successful_candidates": 1,
+          "frontier_remaining": 14
+        },
+        {
+          "seed": 1104,
+          "paths": 12,
+          "predicate_object_evaluations": 2752,
+          "success": true,
+          "first_valid_visit": 12,
+          "shortest_path_edges": 1,
+          "minimum_static_work_units": 1,
+          "search_ns": 5679900,
+          "successful_candidates": 1,
+          "frontier_remaining": 14
+        },
+        {
+          "seed": 1105,
+          "paths": 12,
+          "predicate_object_evaluations": 2112,
+          "success": true,
+          "first_valid_visit": 5,
+          "shortest_path_edges": 1,
+          "minimum_static_work_units": 1,
+          "search_ns": 3266000,
+          "successful_candidates": 1,
+          "frontier_remaining": 17
+        },
+        {
+          "seed": 1106,
+          "paths": 12,
+          "predicate_object_evaluations": 1792,
+          "success": true,
+          "first_valid_visit": 11,
+          "shortest_path_edges": 1,
+          "minimum_static_work_units": 1,
+          "search_ns": 2919400,
+          "successful_candidates": 1,
+          "frontier_remaining": 19
+        },
+        {
+          "seed": 1107,
+          "paths": 12,
+          "predicate_object_evaluations": 2240,
+          "success": false,
+          "first_valid_visit": null,
+          "shortest_path_edges": null,
+          "minimum_static_work_units": null,
+          "search_ns": 3679900,
+          "successful_candidates": 0,
+          "frontier_remaining": 16
+        },
+        {
+          "seed": 1108,
+          "paths": 12,
+          "predicate_object_evaluations": 2432,
+          "success": true,
+          "first_valid_visit": 12,
+          "shortest_path_edges": 1,
+          "minimum_static_work_units": 1,
+          "search_ns": 3939300,
+          "successful_candidates": 1,
+          "frontier_remaining": 15
+        },
+        {
+          "seed": 1109,
+          "paths": 12,
+          "predicate_object_evaluations": 1600,
+          "success": false,
+          "first_valid_visit": null,
+          "shortest_path_edges": null,
+          "minimum_static_work_units": null,
+          "search_ns": 3321700,
+          "successful_candidates": 0,
+          "frontier_remaining": 18
+        },
+        {
+          "seed": 1110,
+          "paths": 12,
+          "predicate_object_evaluations": 2752,
+          "success": true,
+          "first_valid_visit": 10,
+          "shortest_path_edges": 1,
+          "minimum_static_work_units": 1,
+          "search_ns": 3968500,
+          "successful_candidates": 1,
+          "frontier_remaining": 15
+        }
+      ]
+    },
+    {
+      "task": "B018-INT",
+      "strategy": "adaptive",
+      "successes": 1,
+      "runs": 1,
+      "random_seed_success_wilson_95": null,
+      "individual_runs": [
+        {
+          "seed": 1101,
+          "paths": 12,
+          "predicate_object_evaluations": 3712,
+          "success": true,
+          "first_valid_visit": 3,
+          "shortest_path_edges": 1,
+          "minimum_static_work_units": 1,
+          "search_ns": 5677300,
+          "successful_candidates": 1,
+          "frontier_remaining": 12
+        }
+      ]
+    },
+    {
+      "task": "B018-INT",
+      "strategy": "beam",
+      "successes": 1,
+      "runs": 1,
+      "random_seed_success_wilson_95": null,
+      "individual_runs": [
+        {
+          "seed": 1101,
+          "paths": 7,
+          "predicate_object_evaluations": 1984,
+          "success": true,
+          "first_valid_visit": 3,
+          "shortest_path_edges": 1,
+          "minimum_static_work_units": 1,
+          "search_ns": 3719400,
+          "successful_candidates": 2,
+          "frontier_remaining": 0
+        }
+      ]
+    },
+    {
+      "task": "B018-INT",
+      "strategy": "bfs",
+      "successes": 1,
+      "runs": 1,
+      "random_seed_success_wilson_95": null,
+      "individual_runs": [
+        {
+          "seed": 1101,
+          "paths": 12,
+          "predicate_object_evaluations": 1472,
+          "success": true,
+          "first_valid_visit": 4,
+          "shortest_path_edges": 1,
+          "minimum_static_work_units": 1,
+          "search_ns": 2825200,
+          "successful_candidates": 1,
+          "frontier_remaining": 20
+        }
+      ]
+    },
+    {
+      "task": "B018-INT",
+      "strategy": "exhaustive",
+      "successes": 1,
+      "runs": 1,
+      "random_seed_success_wilson_95": null,
+      "individual_runs": [
+        {
+          "seed": 1101,
+          "paths": 39,
+          "predicate_object_evaluations": 8704,
+          "success": true,
+          "first_valid_visit": 4,
+          "shortest_path_edges": 1,
+          "minimum_static_work_units": 1,
+          "search_ns": 13827500,
+          "successful_candidates": 2,
+          "frontier_remaining": 0
+        }
+      ]
+    },
+    {
+      "task": "B018-INT",
+      "strategy": "random",
+      "successes": 7,
+      "runs": 10,
+      "random_seed_success_wilson_95": [
+        0.39677814746114537,
+        0.8922087325936989
+      ],
+      "individual_runs": [
+        {
+          "seed": 1101,
+          "paths": 12,
+          "predicate_object_evaluations": 1600,
+          "success": false,
+          "first_valid_visit": null,
+          "shortest_path_edges": null,
+          "minimum_static_work_units": null,
+          "search_ns": 4091600,
+          "successful_candidates": 0,
+          "frontier_remaining": 18
+        },
+        {
+          "seed": 1102,
+          "paths": 12,
+          "predicate_object_evaluations": 2240,
+          "success": false,
+          "first_valid_visit": null,
+          "shortest_path_edges": null,
+          "minimum_static_work_units": null,
+          "search_ns": 3511900,
+          "successful_candidates": 0,
+          "frontier_remaining": 15
+        },
+        {
+          "seed": 1103,
+          "paths": 12,
+          "predicate_object_evaluations": 2752,
+          "success": true,
+          "first_valid_visit": 6,
+          "shortest_path_edges": 1,
+          "minimum_static_work_units": 1,
+          "search_ns": 4425900,
+          "successful_candidates": 1,
+          "frontier_remaining": 14
+        },
+        {
+          "seed": 1104,
+          "paths": 12,
+          "predicate_object_evaluations": 2752,
+          "success": true,
+          "first_valid_visit": 7,
+          "shortest_path_edges": 1,
+          "minimum_static_work_units": 1,
+          "search_ns": 4643000,
+          "successful_candidates": 1,
+          "frontier_remaining": 14
+        },
+        {
+          "seed": 1105,
+          "paths": 12,
+          "predicate_object_evaluations": 2112,
+          "success": true,
+          "first_valid_visit": 2,
+          "shortest_path_edges": 1,
+          "minimum_static_work_units": 1,
+          "search_ns": 3905700,
+          "successful_candidates": 1,
+          "frontier_remaining": 17
+        },
+        {
+          "seed": 1106,
+          "paths": 12,
+          "predicate_object_evaluations": 1600,
+          "success": false,
+          "first_valid_visit": null,
+          "shortest_path_edges": null,
+          "minimum_static_work_units": null,
+          "search_ns": 3622100,
+          "successful_candidates": 0,
+          "frontier_remaining": 19
+        },
+        {
+          "seed": 1107,
+          "paths": 12,
+          "predicate_object_evaluations": 2432,
+          "success": true,
+          "first_valid_visit": 7,
+          "shortest_path_edges": 1,
+          "minimum_static_work_units": 1,
+          "search_ns": 3470000,
+          "successful_candidates": 1,
+          "frontier_remaining": 16
+        },
+        {
+          "seed": 1108,
+          "paths": 12,
+          "predicate_object_evaluations": 2432,
+          "success": true,
+          "first_valid_visit": 9,
+          "shortest_path_edges": 1,
+          "minimum_static_work_units": 1,
+          "search_ns": 5305400,
+          "successful_candidates": 1,
+          "frontier_remaining": 15
+        },
+        {
+          "seed": 1109,
+          "paths": 12,
+          "predicate_object_evaluations": 1792,
+          "success": true,
+          "first_valid_visit": 2,
+          "shortest_path_edges": 1,
+          "minimum_static_work_units": 1,
+          "search_ns": 3816200,
+          "successful_candidates": 1,
+          "frontier_remaining": 18
+        },
+        {
+          "seed": 1110,
+          "paths": 12,
+          "predicate_object_evaluations": 2944,
+          "success": true,
+          "first_valid_visit": 5,
+          "shortest_path_edges": 1,
+          "minimum_static_work_units": 1,
+          "search_ns": 3930300,
+          "successful_candidates": 2,
+          "frontier_remaining": 15
+        }
+      ]
+    },
+    {
+      "task": "B018-SEQ",
+      "strategy": "adaptive",
+      "successes": 1,
+      "runs": 1,
+      "random_seed_success_wilson_95": null,
+      "individual_runs": [
+        {
+          "seed": 1101,
+          "paths": 8,
+          "predicate_object_evaluations": 176,
+          "success": true,
+          "first_valid_visit": 3,
+          "shortest_path_edges": 2,
+          "minimum_static_work_units": 2,
+          "search_ns": 751200,
+          "successful_candidates": 1,
+          "frontier_remaining": 0
+        }
+      ]
+    },
+    {
+      "task": "B018-SEQ",
+      "strategy": "beam",
+      "successes": 1,
+      "runs": 1,
+      "random_seed_success_wilson_95": null,
+      "individual_runs": [
+        {
+          "seed": 1101,
+          "paths": 6,
+          "predicate_object_evaluations": 176,
+          "success": true,
+          "first_valid_visit": 5,
+          "shortest_path_edges": 2,
+          "minimum_static_work_units": 2,
+          "search_ns": 450700,
+          "successful_candidates": 1,
+          "frontier_remaining": 0
+        }
+      ]
+    },
+    {
+      "task": "B018-SEQ",
+      "strategy": "bfs",
+      "successes": 1,
+      "runs": 1,
+      "random_seed_success_wilson_95": null,
+      "individual_runs": [
+        {
+          "seed": 1101,
+          "paths": 8,
+          "predicate_object_evaluations": 176,
+          "success": true,
+          "first_valid_visit": 6,
+          "shortest_path_edges": 2,
+          "minimum_static_work_units": 2,
+          "search_ns": 643600,
+          "successful_candidates": 1,
+          "frontier_remaining": 0
+        }
+      ]
+    },
+    {
+      "task": "B018-SEQ",
+      "strategy": "exhaustive",
+      "successes": 1,
+      "runs": 1,
+      "random_seed_success_wilson_95": null,
+      "individual_runs": [
+        {
+          "seed": 1101,
+          "paths": 8,
+          "predicate_object_evaluations": 176,
+          "success": true,
+          "first_valid_visit": 6,
+          "shortest_path_edges": 2,
+          "minimum_static_work_units": 2,
+          "search_ns": 586100,
+          "successful_candidates": 1,
+          "frontier_remaining": 0
+        }
+      ]
+    },
+    {
+      "task": "B018-SEQ",
+      "strategy": "random",
+      "successes": 10,
+      "runs": 10,
+      "random_seed_success_wilson_95": [
+        0.7224672001371107,
+        0.9999999999999999
+      ],
+      "individual_runs": [
+        {
+          "seed": 1101,
+          "paths": 8,
+          "predicate_object_evaluations": 176,
+          "success": true,
+          "first_valid_visit": 7,
+          "shortest_path_edges": 2,
+          "minimum_static_work_units": 2,
+          "search_ns": 1386000,
+          "successful_candidates": 1,
+          "frontier_remaining": 0
+        },
+        {
+          "seed": 1102,
+          "paths": 8,
+          "predicate_object_evaluations": 176,
+          "success": true,
+          "first_valid_visit": 7,
+          "shortest_path_edges": 2,
+          "minimum_static_work_units": 2,
+          "search_ns": 651700,
+          "successful_candidates": 1,
+          "frontier_remaining": 0
+        },
+        {
+          "seed": 1103,
+          "paths": 8,
+          "predicate_object_evaluations": 176,
+          "success": true,
+          "first_valid_visit": 7,
+          "shortest_path_edges": 2,
+          "minimum_static_work_units": 2,
+          "search_ns": 783800,
+          "successful_candidates": 1,
+          "frontier_remaining": 0
+        },
+        {
+          "seed": 1104,
+          "paths": 8,
+          "predicate_object_evaluations": 176,
+          "success": true,
+          "first_valid_visit": 5,
+          "shortest_path_edges": 2,
+          "minimum_static_work_units": 2,
+          "search_ns": 1165800,
+          "successful_candidates": 1,
+          "frontier_remaining": 0
+        },
+        {
+          "seed": 1105,
+          "paths": 8,
+          "predicate_object_evaluations": 176,
+          "success": true,
+          "first_valid_visit": 7,
+          "shortest_path_edges": 2,
+          "minimum_static_work_units": 2,
+          "search_ns": 643400,
+          "successful_candidates": 1,
+          "frontier_remaining": 0
+        },
+        {
+          "seed": 1106,
+          "paths": 8,
+          "predicate_object_evaluations": 176,
+          "success": true,
+          "first_valid_visit": 8,
+          "shortest_path_edges": 2,
+          "minimum_static_work_units": 2,
+          "search_ns": 638400,
+          "successful_candidates": 1,
+          "frontier_remaining": 0
+        },
+        {
+          "seed": 1107,
+          "paths": 8,
+          "predicate_object_evaluations": 176,
+          "success": true,
+          "first_valid_visit": 6,
+          "shortest_path_edges": 2,
+          "minimum_static_work_units": 2,
+          "search_ns": 738200,
+          "successful_candidates": 1,
+          "frontier_remaining": 0
+        },
+        {
+          "seed": 1108,
+          "paths": 8,
+          "predicate_object_evaluations": 176,
+          "success": true,
+          "first_valid_visit": 5,
+          "shortest_path_edges": 2,
+          "minimum_static_work_units": 2,
+          "search_ns": 1585600,
+          "successful_candidates": 1,
+          "frontier_remaining": 0
+        },
+        {
+          "seed": 1109,
+          "paths": 8,
+          "predicate_object_evaluations": 176,
+          "success": true,
+          "first_valid_visit": 3,
+          "shortest_path_edges": 2,
+          "minimum_static_work_units": 2,
+          "search_ns": 989400,
+          "successful_candidates": 1,
+          "frontier_remaining": 0
+        },
+        {
+          "seed": 1110,
+          "paths": 8,
+          "predicate_object_evaluations": 176,
+          "success": true,
+          "first_valid_visit": 8,
+          "shortest_path_edges": 2,
+          "minimum_static_work_units": 2,
+          "search_ns": 641000,
+          "successful_candidates": 1,
+          "frontier_remaining": 0
+        }
+      ]
+    }
+  ],
+  "uncertainty_note": "Wilson intervals quantify variability over registered seeds conditional on this fixed graph and task, not across benchmark families."
+}
