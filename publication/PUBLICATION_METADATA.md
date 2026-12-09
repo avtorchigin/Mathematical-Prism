@@ -1,0 +1,8 @@
+# Publication metadata and file verification
+
+- First preprint: A. V. Torchigin, *The A. V. Torchigin Conjectures: Binary Population Count Dynamics, Attractors, and Prefix Symmetries*. DOI [10.5281/zenodo.24958234](https://doi.org/10.5281/zenodo.24958234).
+- Second preprint: A. V. Torchigin, *Mathematical Prism: Systematic Discovery of Mathematical Structures Through Representation Search*. Zenodo, 2026-12-10, article version 1.0.0. DOI [10.5281/zenodo.25025040](https://doi.org/10.5281/zenodo.25025040); ORCID [0009-0001-8021-1929](https://orcid.org/0009-0001-8021-1929). Its supplementary GitHub release is [v1.1.0](https://github.com/avtorchigin/Mathematical-Prism/releases/tag/v1.1.0). Zenodo and DataCite list the creator as “Torchigin, Alexandr”; A. V. Torchigin is the author's chosen published name.
+
+Recommended citation: Torchigin, A. V. (2026). *Mathematical Prism: Systematic Discovery of Mathematical Structures Through Representation Search* (Version 1.0.0) [Preprint]. Zenodo. https://doi.org/10.5281/zenodo.25025040
+
+Zenodo lists the PDF as `Mathematical_Prism_final_candidate.pdf`, while the accompanying `SHA256SUMS` uses the GitHub asset name `Mathematical_Prism_Methodology_v1.1.0.pdf` for the same content. Verify it by matching the file's SHA-256 to `d9cbbbb72d04e8b40fba7bba29d1bbc69593b7163651aceb211d7b89b10fdf37`; do not rely on filename-based manifest verification without accounting for the difference. The GitHub manifest lists the PDF and two companion ZIP archives; it does not cover the two additional Zenodo repository snapshot archives. The six Zenodo file downloads matched their Zenodo-listed MD5 checksums during the publication-finalization check. Independent peer review remains outstanding.

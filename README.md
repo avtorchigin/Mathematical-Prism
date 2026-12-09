@@ -2,9 +2,13 @@
 
 ## Research articles
 
-The second preprint, [Mathematical Prism: Systematic Discovery of Mathematical Structures Through Representation Search](publication/methodology_v1.1.0/publication/methodology_article_v3/ARTICLE_MANUSCRIPT.md), presents a proposed research methodology and its bounded experiments, including negative findings. Its [reproducibility package](publication/methodology_v1.1.0/README.md) contains selected evidence and limitations. The author is A. V. Torchigin, Independent Researcher ([ORCID](https://orcid.org/0009-0001-8021-1929)). Independent external peer review remains outstanding; no DOI has been assigned to the second preprint.
+The second preprint, [Mathematical Prism: Systematic Discovery of Mathematical Structures Through Representation Search](https://doi.org/10.5281/zenodo.25025040), presents a proposed research methodology and its bounded experiments, including negative findings. Its [reproducibility package](publication/methodology_v1.1.0/README.md) contains selected evidence and limitations. The author is A. V. Torchigin, Independent Researcher ([ORCID](https://orcid.org/0009-0001-8021-1929)). Article version 1.0.0 was published on 10 December 2026; the supplementary GitHub release is v1.1.0. Independent external peer review remains outstanding.
+
+Recommended citation: Torchigin, A. V. (2026). *Mathematical Prism: Systematic Discovery of Mathematical Structures Through Representation Search* (Version 1.0.0) [Preprint]. Zenodo. https://doi.org/10.5281/zenodo.25025040
 
 The first preprint, [The A. V. Torchigin Conjectures: Binary Population Count Dynamics, Attractors, and Prefix Symmetries](publication/manuscript/ARTICLE.md), has the author-confirmed DOI [10.5281/zenodo.24958234](https://doi.org/10.5281/zenodo.24958234). See the [publication index](publication/INDEX.md).
+
+The methodology publication phase is complete; current limitations and possible future research are summarized in [project status](PROJECT_STATUS.md) and the [scientific roadmap](SCIENTIFIC_ROADMAP.md).
 
 Mathematical Prism is an open scientific research project. Its first research direction studies the provisional A. V. Torchigin Map and five explicitly open conjectures concerning its known basins and binary structure; these do not define the limits of the project. The proposed names are author-assigned, not established terminology or a claim of priority.
 

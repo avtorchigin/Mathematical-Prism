@@ -17,5 +17,7 @@ preferred-citation:
       affiliation: Independent Researcher
       orcid: "https://orcid.org/0009-0001-8021-1929"
   year: 2026
-  version: "1.1.0"
-  notes: "Scientific preprint; independent external peer review remains outstanding; no DOI assigned."
+  version: "1.0.0"
+  doi: "10.5281/zenodo.25025040"
+  date-published: "2026-12-10"
+  notes: "Scientific preprint; independent external peer review remains outstanding. The supplementary software release is v1.1.0."
